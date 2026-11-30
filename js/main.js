@@ -165,6 +165,8 @@ function initClickTracking() {
     const toolUrl  = link.href;
     const toolName =
       link.closest('[data-tool-name]')?.dataset.toolName ||
+      // /best/ и /ai-for/: у кнопки есть slug, иначе записался бы заголовок страницы
+      link.dataset.tool ||
       link.closest('.tf3-card, .tool-card, .result-card')?.querySelector('.tf3-name, .tool-name')?.textContent?.trim() ||
       document.querySelector('h1.tool-title, h1')?.textContent?.trim() ||
       null;

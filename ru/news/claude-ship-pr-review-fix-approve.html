@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anthropic запустила Claude Ship: ревью кода, PR… — AItoolFit</title>
+<meta name="description" content="23 ноября Anthropic представила Claude Ship — набор, который проводит пул-реквест через ревью, исправления и решение об одобрении. Code Review вышел из…">
+<link rel="canonical" href="https://aitoolfit.ai/ru/news/claude-ship-pr-review-fix-approve.html">
+<meta name="robots" content="max-image-preview:large">
+<link rel="alternate" hreflang="en" href="https://aitoolfit.ai/news/claude-ship-pr-review-fix-approve.html">
+<link rel="alternate" hreflang="es" href="https://aitoolfit.ai/es/news/claude-ship-pr-review-fix-approve.html">
+<link rel="alternate" hreflang="de" href="https://aitoolfit.ai/de/news/claude-ship-pr-review-fix-approve.html">
+<link rel="alternate" hreflang="ru" href="https://aitoolfit.ai/ru/news/claude-ship-pr-review-fix-approve.html">
+<link rel="alternate" hreflang="uk" href="https://aitoolfit.ai/ua/news/claude-ship-pr-review-fix-approve.html">
+<link rel="alternate" hreflang="he" href="https://aitoolfit.ai/he/news/claude-ship-pr-review-fix-approve.html">
+<link rel="alternate" hreflang="fr" href="https://aitoolfit.ai/fr/news/claude-ship-pr-review-fix-approve.html">
+<link rel="alternate" hreflang="pt" href="https://aitoolfit.ai/pt/news/claude-ship-pr-review-fix-approve.html">
+<link rel="alternate" hreflang="x-default" href="https://aitoolfit.ai/news/claude-ship-pr-review-fix-approve.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon-192.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aitoolfit.ai/ru/news/claude-ship-pr-review-fix-approve.html">
+<meta property="og:title" content="Anthropic запустила Claude Ship: ревью кода, PR Steward чинит CI, а одобрения — по политике из репозитория">
+<meta property="og:description" content="23 ноября Anthropic представила Claude Ship — набор, который проводит пул-реквест через ревью, исправления и решение об одобрении. Code Review вышел из…">
+<meta property="og:site_name" content="AItoolFit">
+<meta property="og:image" content="https://aitoolfit.ai/media/news/claude-ship-pr-review-fix-approve.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anthropic запустила Claude Ship: ревью кода, PR Steward чинит CI, а одобрения — по политике из репозитория">
+<meta name="twitter:description" content="23 ноября Anthropic представила Claude Ship — набор, который проводит пул-реквест через ревью, исправления и решение об одобрении. Code Review вышел из…">
+<meta name="twitter:image" content="https://aitoolfit.ai/media/news/claude-ship-pr-review-fix-approve.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Anthropic запустила Claude Ship: ревью кода, PR Steward чинит CI, а одобрения — по политике из репозитория", "description": "23 ноября Anthropic представила Claude Ship — набор, который проводит пул-реквест через ревью, исправления и решение об одобрении. Code Review вышел из…", "datePublished": "2026-11-23", "inLanguage": "ru", "publisher": {"@type": "Organization", "name": "AItoolFit", "url": "https://aitoolfit.ai"}, "mainEntityOfPage": "https://aitoolfit.ai/ru/news/claude-ship-pr-review-fix-approve.html", "image": ["https://aitoolfit.ai/media/news/claude-ship-pr-review-fix-approve.jpg"]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WW59K11Y2Z"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-WW59K11Y2Z");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<style>
+  .article-wrap{max-width:720px;margin:0 auto;padding:2rem 1.5rem 4rem}
+  .article-title{font-family:var(--font-display);font-size:clamp(22px,4vw,34px);font-weight:600;line-height:1.25;margin-bottom:1.25rem}
+  .article-meta{display:flex;align-items:center;gap:1rem;font-size:13px;color:var(--text3);margin-bottom:2rem;flex-wrap:wrap}
+  .article-meta-dot{opacity:.4}
+  .article-body{font-size:15.5px;line-height:1.75;color:var(--text2)}
+  .article-body p{margin-bottom:1.25rem}
+  .article-body h2{font-family:var(--font-display);font-size:20px;font-weight:600;color:var(--text);margin:2rem 0 .75rem}
+  .article-body h3{font-family:var(--font-display);font-size:16px;font-weight:500;color:var(--text);margin:1.5rem 0 .5rem}
+  .article-body strong{color:var(--text);font-weight:500}
+  .article-body a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+  .article-divider{border:none;border-top:1px solid var(--border);margin:2.5rem 0}
+  .related-title{font-family:var(--font-display);font-size:16px;font-weight:600;margin-bottom:1.25rem}
+  .related-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .related-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;transition:border-color .15s,background .15s;display:block}
+  .related-card:hover{border-color:var(--border2);background:var(--bg3)}
+  .related-cat{font-size:11px;font-weight:500;margin-bottom:.5rem}
+  .related-name{font-family:var(--font-display);font-size:13px;font-weight:500;line-height:1.4;color:var(--text)}
+  .related-date{font-size:11px;color:var(--text3);margin-top:.5rem}
+  .breadcrumb{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--text3);margin-bottom:2rem;flex-wrap:wrap}
+  .breadcrumb a{color:var(--text3);transition:color .15s}
+  .breadcrumb a:hover{color:var(--text)}
+  .news-tag{display:inline-flex;align-items:center;font-size:11px;font-weight:500;padding:2px 10px;border-radius:20px}
+  @media(max-width:600px){.related-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/ru/" class="logo"><svg class="logo-mark" width="26" height="26" viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="#7c6af7"/><text x="13" y="18" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="14">AI</text></svg>AItoolFit</a>
+    <nav class="nav-links">
+      <a href="/ru/" class="nav-link" data-i18n="nav.home">Найти ИИ</a>
+      <a href="/ru/directory.html" class="nav-link" data-i18n="nav.directory">Лучшие AI-инструменты</a>
+      <a href="/ru/ai-for.html"    class="nav-link" data-i18n="nav.aifor">ИИ для…</a>
+      <a href="/ru/compare.html" class="nav-link" data-i18n="nav.compare">Сравнение</a>
+      <a href="/ru/news.html" class="nav-link active" data-i18n="nav.news">Новости</a>
+    </nav>
+    <div class="lang-picker">
+      <button class="lang-btn" id="langBtn" onclick="toggleLangMenu()">&#127468;&#127463; EN <span style="opacity:.5;font-size:10px">&#9660;</span></button>
+      <div class="lang-menu" id="langMenu"></div>
+    </div>
+    <button class="btn-hamburger" onclick="toggleMenu()">&#9776;</button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="/ru/" class="nav-link" data-i18n="nav.home">Найти ИИ</a>
+    <a href="/ru/directory.html" class="nav-link" data-i18n="nav.directory">Лучшие AI-инструменты</a>
+    <a href="/ru/ai-for.html"    class="nav-link" data-i18n="nav.aifor">ИИ для…</a>
+    <a href="/ru/compare.html" class="nav-link" data-i18n="nav.compare">Сравнение</a>
+    <a href="/ru/news.html" class="nav-link" data-i18n="nav.news">Новости</a>
+  </nav>
+</header>
+
+<div class="article-wrap">
+  <nav class="breadcrumb">
+    <a href="/ru/">Home</a> <span>&#8250;</span>
+    <a href="/ru/news.html">News</a> <span>&#8250;</span>
+    <a href="/ru/news.html">Инструменты</a> <span>&#8250;</span>
+    <span>Anthropic запустила Claude Ship: ревью кода, PR St…</span>
+  </nav>
+  <picture><source srcset="https://aitoolfit.ai/media/news/claude-ship-pr-review-fix-approve.webp" type="image/webp"><img src="https://aitoolfit.ai/media/news/claude-ship-pr-review-fix-approve.jpg" width="1280" height="720" fetchpriority="high" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:1.5rem" alt="Anthropic запустила Claude Ship: ревью кода, PR Steward чинит CI, а одобрения — по политике из репозитория"></picture>
+  <h1 class="article-title">Anthropic запустила Claude Ship: ревью кода, PR Steward чинит CI, а одобрения — по политике из репозитория</h1>
+  <div class="article-meta">
+    <span class="news-tag" style="background:#2dd4a022;color:#2dd4a0;border:1px solid #2dd4a044">Инструменты</span>
+    <span>Nov 23, 2026</span><span class="article-meta-dot">&middot;</span><span><a href="https://claude.com/resources/articles/introducing-claude-ship" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Anthropic (claude.com)</a></span>
+  </div>
+  <div class="article-body">
+    <p>23 ноября Anthropic представила <strong>Claude Ship</strong> — инструменты, которые ведут пул-реквест от ревью через исправления до решения об одобрении. Команда сама задаёт правила, решает, где всё это работает и какие изменения по-прежнему требуют человека. Одна из частей, <a href="/ru/news/claude-code-review-ga.html">Code Review</a>, о которой мы уже писали, теперь доступна всем; две другие — в бете.</p>
+<h2>Из чего состоит</h2>
+<p><strong>Code Review</strong> проверяет пул-реквест с оглядкой на всю кодовую базу и с нескольких сторон, перепроверяет найденное, раскладывает по категориям и публикует в PR. Для каждого репозитория можно выбрать уровень: Quick, Standard или Deep. В команде Claude Code с июня по сентябрь число смёрженных пул-реквестов выросло более чем вдвое, а доля откатанных изменений снизилась больше чем на 40%.</p>
+<p><strong>PR Steward</strong> следит, чтобы пул-реквест оставался зелёным. Он реагирует на упавшие проверки CI, конфликты слияния и замечания ревью — от Code Review, других инструментов или коллег. После каждого пуша оставляет комментарий: что поменял и как это откатить. Направить его можно через @claude, остановить — командой @claude stop. Одобрять и мёржить пул-реквесты он не может — так задумано.</p>
+<p><strong>Claude Approvals</strong> применяет политику одобрения, которую команда пишет файлом прямо в репозитории. Рутинные изменения можно одобрять автоматически, а чувствительные — отправлять на более глубокую проверку людьми. Anthropic сравнивает это с «умным» CODEOWNERS: политика может опираться на выводы Code Review или на собственные классификаторы, описанные обычным языком. Начинать компания советует с режима наблюдения и только потом делать одобрение обязательным через защиту веток.</p>
+<h2>Как начать и сколько стоит</h2>
+<p>Разработчику достаточно набрать /ship в <a href="/ru/tools/claude-code.html">Claude Code</a> или в десктопном приложении: команда запушит изменения, откроет пул-реквест, запустит ревью и будет разбирать замечания и упавшие проверки. Что в итоге сольётся, по-прежнему зависит от прав разработчика и правил веток в репозитории. Администратор может включить Claude Ship для репозитория целиком — тогда он сам запускается на всех PR команды; там же выбираются уровень и момент ревью и лимиты расходов.</p>
+<p>Claude Ship доступен на тарифах Claude Team и Enterprise для репозиториев на GitHub. Оплата идёт по токенам: цена зависит от числа и размера пул-реквестов, уровня ревью и того, насколько активно работает PR Steward; запуск /ship считается обычным использованием Claude Code. Организациям с Zero Data Retention, конфигурацией HIPAA или собственными ключами шифрования сервис недоступен. Подходящие организации на Enterprise до 15 января 2027 года могут получить кредиты на Claude Ship от $10,000; потратить их нужно в течение 30 дней после активации.</p>
+<p>Кому это интересно: командам разработки на GitHub, которые уже платят за Claude и тратят много времени на возню с пул-реквестами. Команды на GitLab и других платформах, а также со строгими требованиями к хранению данных, пока остаются за бортом. Если вы ещё выбираете ИИ-ассистента для кода, посмотрите наше сравнение <a href="/ru/compare/claude-code-vs-github-copilot.html">Claude Code и GitHub Copilot</a> — ближайшей альтернативы внутри экосистемы GitHub.</p>
+  </div>
+    <hr class="article-divider">
+    <div class="related-title">Похожие статьи</div>
+    <div class="related-grid">
+      <a class="related-card" href="https://aitoolfit.ai/ru/news/gemini-tasks-free-computer-use-mac.html">
+        <div class="related-cat" style="color:#2dd4a0">Инструменты</div>
+        <div class="related-name">«Задачи в Gemini» стали бесплатными, научились звонить в компании и платить через Google Pay; Gemini для Mac управляет компьютером</div>
+        <div class="related-date">Nov 19, 2026</div>
+      </a>
+      <a class="related-card" href="https://aitoolfit.ai/ru/news/microsoft-ignite-2026-copilot.html">
+        <div class="related-cat" style="color:#2dd4a0">Инструменты</div>
+        <div class="related-name">Microsoft Ignite 2026: Word, Excel и PowerPoint переехали внутрь Copilot, а Copilot Code и Autopilot пока в раннем доступе</div>
+        <div class="related-date">Nov 17, 2026</div>
+      </a>
+      <a class="related-card" href="https://aitoolfit.ai/ru/news/fireworks-breach-notion-cursor.html">
+        <div class="related-cat" style="color:#2dd4a0">Инструменты</div>
+        <div class="related-name">Утечка у подрядчика Fireworks задела Notion AI и Cursor, поддельный Claude Code получили до 5000 человек</div>
+        <div class="related-date">Nov 13, 2026</div>
+      </a>
+      <a class="related-card" href="https://aitoolfit.ai/ru/news/adobe-max-2026-firefly-creative-agent.html">
+        <div class="related-cat" style="color:#2dd4a0">Инструменты</div>
+        <div class="related-name">Adobe MAX 2026: в Firefly появился ИИ-агент и модели OpenAI, Google и Kling</div>
+        <div class="related-date">Nov 10, 2026</div>
+      </a>
+      <a class="related-card" href="https://aitoolfit.ai/ru/news/claude-whiteboards-sheets-meetings.html">
+        <div class="related-cat" style="color:#2dd4a0">Инструменты</div>
+        <div class="related-name">В Claude появились доски, таблицы и Claude Data, а сам Claude теперь приходит на созвоны в Google Meet</div>
+        <div class="related-date">Nov 10, 2026</div>
+      </a>
+      <a class="related-card" href="https://aitoolfit.ai/ru/news/cursor-live-apps-voice-chat.html">
+        <div class="related-cat" style="color:#2dd4a0">Инструменты</div>
+        <div class="related-name">Cursor теперь собирает и размещает приложения со ссылкой, а с его агентами можно говорить голосом</div>
+        <div class="related-date">Nov 6, 2026</div>
+      </a>
+    </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner" style="grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px">
+    <div>
+      <div class="logo"><svg class="logo-mark" width="26" height="26" viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="#7c6af7"/><text x="13" y="18" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="14">AI</text></svg>AItoolFit</div>
+      <p class="footer-desc">Your AI tool finder.<br>Updated daily.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">PRODUCT</div>
+      <div class="footer-col-links">
+        <a href="/ru/">Find AI</a>
+        <a href="/ru/directory.html">Best AI Tools</a>
+        <a href="/ru/compare.html">Compare</a>
+        <a href="/ru/news.html">News</a>
+        <a href="/ru/newsletter.html">Newsletter</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">NEWS CATEGORIES</div>
+      <div class="footer-col-links">
+        <a href="/ru/news.html#models">Models</a>
+        <a href="/ru/news.html#tools">Tools</a>
+        <a href="/ru/news.html#business">Business</a>
+        <a href="/ru/news.html#research">Research</a>
+        <a href="/ru/news.html#regulation">Regulation</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">LANGUAGES</div>
+      <div class="footer-col-links">
+        <a href="/">&#127468;&#127463; English</a>
+        <a href="/es/">&#127466;&#127480; Espa&ntilde;ol</a>
+        <a href="/de/">&#127465;&#127466; Deutsch</a>
+        <a href="/ru/">&#127479;&#127482; &#1056;&#1091;&#1089;&#1089;&#1082;&#1080;&#1081;</a>
+        <a href="/ua/">&#127482;&#127462; &#1059;&#1082;&#1088;&#1072;&#1111;&#1085;&#1089;&#1100;&#1082;&#1072;</a>
+        <a href="/he/">&#127470;&#127473; &#1506;&#1489;&#1512;&#1497;&#1514;</a>
+        <a href="/fr/">&#127467;&#127479; Fran&ccedil;ais</a>
+        <a href="/pt/">&#127463;&#127479; Portugu&ecirc;s</a>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;font-size:12px;color:rgba(255,255,255,0.45);padding:16px 1.5rem;margin-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08)">
+    Built by humans, curated with AI. No paid placements &mdash; recommendations ranked by relevance and community reviews.
+  </div>
+  <div class="footer-bottom" style="flex-direction:column;gap:6px;align-items:flex-start">
+    <div style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:8px">
+      <div style="display:flex;gap:16px;font-size:12px"><a href="/ru/privacy.html" style="color:var(--text3)">Privacy</a><a href="/ru/terms.html" style="color:var(--text3)">Terms</a><a href="/ru/contact.html" style="color:var(--text3)">Contact</a></div>
+      <span style="font-size:12px;color:var(--text3)">&copy; 2026 AItoolFit.ai</span>
+    </div>
+    <span style="font-size:11px;color:var(--text3);opacity:0.6">Made with &hearts; by Leondan &amp; Claude</span>
+  </div>
+</footer>
+
+<script>localStorage.setItem("lang","ru");</script>
+<script src="/js/i18n.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>
