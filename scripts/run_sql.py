@@ -22,7 +22,7 @@ import datetime, decimal, json, os, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 # subscribers не копируем намеренно: там почты подписчиков, а скрипты контента
 # эту таблицу не трогают. Если файл всё же её меняет — остановимся.
-SAFE_TABLES = {'tools', 'news', 'comments', 'comparisons', 'toolbox', 'ai_for', 'categories'}
+SAFE_TABLES = {'tools', 'news', 'comments', 'comparisons', 'toolbox', 'ai_for', 'categories', 'pricing'}
 
 
 def load_env():
@@ -68,7 +68,7 @@ def tables_in(sql):
     body = re.sub(r'\$(\w*)\$.*?\$\1\$', "''", body, flags=re.S)
     body = re.sub(r"'(?:[^']|'')*'", "''", body)
     found = set(re.findall(r'\b(?:UPDATE|INSERT\s+INTO|DELETE\s+FROM)\s+([a-z_]+)', body, re.I))
-    return {t.lower() for t in found}
+    return {t.lower() for t in found} - {'set'}   # ON CONFLICT … DO UPDATE SET
 
 
 def _json(v):

@@ -50,6 +50,15 @@ python3 scripts/review_export.py <rev> slug1 slug2 …   # cards/src_<slug>.json
   в иврите нет транслитерации названий (קלוד и т.п.);
 - в базу не писать, файлы проекта не трогать, не коммитить.
 
+### Страница цен (/ai-pricing.html)
+Инструменты из `scripts/drafts/prices/prices.json` — это ~65 самых популярных. Для каждого
+сверенного в этом прогоне:
+- цена не изменилась → `checked` = сегодня;
+- изменилась → поправить `plans` (числа, как у вендора) и `checked`, а в `history` добавить
+  `{date, plan, old, new, source_url}` — дата и ссылка из объявления вендора; наши
+  исправления собственных ошибок в history не пишем;
+- в отчёте субагента — и текст карточки, и тарифы для prices.json, чтобы они не разошлись.
+
 ## 3. В базу и на сайт
 
 ```bash
@@ -58,6 +67,7 @@ python3 scripts/run_sql.py --dry-run scripts/tools_update_<дата>.sql
 python3 scripts/run_sql.py scripts/tools_update_<дата>.sql        # с резервной копией
 python3 scripts/apply_seo_patches.py '<rev>/patches/seo_*.json' --dry-run
 python3 scripts/apply_seo_patches.py '<rev>/patches/seo_*.json'
+python3 scripts/prices.py sql && python3 scripts/run_sql.py scripts/prices_<дата>.sql   # если правился prices.json
 ```
 Если инструмент закрылся или передан другому — `published = false` (не удалять) и
 `generate-retired-pages.py`. Если в `COMPARISONS` (`scripts/generate-compare-pages.py`)

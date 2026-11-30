@@ -195,6 +195,7 @@ entries.append(url(f'{BASE_URL}/terms.html',       'yearly',  0.3))
 entries.append(url(f'{BASE_URL}/contact.html',     'yearly',  0.3))
 
 add_if_exists(entries, 'ai-for.html', f'{BASE_URL}/ai-for.html', 'weekly', 0.9)
+add_if_exists(entries, 'ai-pricing.html', f'{BASE_URL}/ai-pricing.html', 'weekly', 0.9)
 for slug in ai_for_slugs:
     entries.append(url(f'{BASE_URL}/ai-for/{slug}.html', 'weekly', 0.9))
 for slug in best_slugs:
@@ -235,6 +236,7 @@ for lang in LANGS_ACTIVE:
                   f'{BASE_URL}/{lang}/contact.html', 'yearly', 0.2)
 
     add_if_exists(entries, f'{lang}/ai-for.html', f'{BASE_URL}/{lang}/ai-for.html', 'weekly', 0.8)
+    add_if_exists(entries, f'{lang}/ai-pricing.html', f'{BASE_URL}/{lang}/ai-pricing.html', 'weekly', 0.8)
     for slug in ai_for_slugs:
         rel = f'{lang}/ai-for/{slug}.html'
         if os.path.exists(os.path.join(ROOT_DIR, rel)):

@@ -49,7 +49,7 @@ Site runs in 8 active languages. Every content update MUST be applied to ALL 8:
 
 ---
 
-## Supabase Database — 9 tables
+## Supabase Database — 10 tables
 
 ### 1. tools (PK: slug + lang)
 ~115 tools × 8 languages = ~920 rows
@@ -83,7 +83,7 @@ pricing must update them too, not just `description` / `description_long` /
 `pros`. They are rendered into the static tool pages, so stale claims there are
 indexed like any other text.
 
-**A tool's facts live in four places, not one.** When a version, name or price
+**A tool's facts live in five places, not one.** When a version, name or price
 changes, check all of them:
 1. `tools` table — card fields above.
 2. `scripts/seo_missing_tools.json`, `seo_all_languages.json`, `seo_fr_pt.json` —
@@ -93,6 +93,8 @@ changes, check all of them:
    `faq` on every comparison that includes the tool.
 4. `COMPARISONS` list hardcoded in `scripts/generate-compare-pages.py` — which
    slug each comparison page uses.
+5. `pricing` table (via `scripts/drafts/prices/prices.json`) — plans and prices on
+   /ai-pricing.html; a price change also gets a `history` entry.
 
 ### 2. news (PK: id)
 | Field | Type |
@@ -162,6 +164,14 @@ FAQ, comparisons and AI-for links are built from the DB by
 The catalog filter `directory.html?cat=` is JS-only and disallowed in robots.txt —
 all category links (footer, breadcrumbs, homepage tiles) point to `/best/`.
 
+### 10. pricing (PK: slug) — page «AI subscription prices» (/ai-pricing.html)
+One row per tool, not per language (prices are the same everywhere): `plans` JSONB
+[{name, usd, unit: mo|user_mo|usage, annual_usd?, from?, cur?, usage?, note?}], `history`
+JSONB [{date, plan, old, new, source_url}] — only vendor changes with the vendor's date and
+link, never our own corrections; `source_url` (vendor pricing page), `checked`, `sort`.
+Source of truth: `scripts/drafts/prices/prices.json` → `scripts/prices.py sql` → run_sql →
+`generate-prices-page.py`. Tool pages and /best/ pages link to it (`scripts/prices_links.py`).
+
 ### 7. toolbox (10 utilities)
 IDs: token-counter, json-formatter, case-converter, text-diff, word-counter, regex-tester, csv-json, markdown-preview, password-generator, base64
 Fields: id, lang, title, description, description_long
@@ -198,6 +208,7 @@ GitHub Action `Rebuild site from database` exists only as a manual fallback.
 | Tool unpublished | the above + `generate-retired-pages.py` |
 | A page/URL removed (comparison, utility, language) | add it to `MOVED` in `generate-redirects.py` (redirect stub, so Google gets no 404) |
 | AI for… page (new or edited) | `scripts/ai_for.py draft/translate/sql` → run_sql → `generate-ai-for-pages.py` |
+| Prices (/ai-pricing.html) | edit `scripts/drafts/prices/prices.json` → `scripts/prices.py sql` → run_sql → `generate-prices-page.py` (+ `generate-pages.py`, `generate-lang-tool-pages.py`, `generate-category-pages.py` if a tool was added or removed) |
 | Category page text / category order | edit `scripts/drafts/categories/<lang>.json` → `scripts/categories.py sql` → run_sql → `generate-category-pages.py`; order lives in `category_order.json` (also rerun `gen_data_js.py`, `generate-static-content.py`) |
 | News (new or edited) | `generate-news-pages.py`, `generate-news-snapshot.py` (news lists + homepage block) |
 | Comparison content | `generate-compare-pages.py` |

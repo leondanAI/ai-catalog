@@ -11,6 +11,7 @@ Usage:
 
 import urllib.request, json, os, sys, re
 import ai_for_links
+import prices_links
 
 # Карточки, снятые с публикации как дубли: старый слаг → актуальный.
 # Список продублирован в generate-pages.py — при правке менять оба файла.
@@ -803,7 +804,7 @@ textarea.form-input{{resize:vertical;min-height:90px}}
   <div style="text-align:center;margin:1.5rem 0">
     <a class="btn-visit" href="{esc(url)}" target="_blank" rel="noopener">{ui['visit']} {esc(name)} {arrow}</a>
   </div>
-  {choose_if_html}
+  {prices_links.tool_link(lang, slug, name)}{choose_if_html}
   {faq_html}
   {ai_for_links.block(lang, slug)}<div class="section-title-sm">{ui['also']}</div>
   <div class="also-grid">{also_html}</div>

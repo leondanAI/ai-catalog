@@ -1,0 +1,2444 @@
+[
+ {
+  "slug": "chatgpt",
+  "source_url": "https://chatgpt.com/pricing/",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Go",
+    "usd": 8,
+    "unit": "mo"
+   },
+   {
+    "name": "Plus",
+    "usd": 20,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro 100",
+    "usd": 100,
+    "unit": "mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Pro 200",
+    "usd": 200,
+    "unit": "mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Pro 500",
+    "usd": 500,
+    "unit": "mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Business Standard seat",
+    "usd": 25,
+    "unit": "user_mo",
+    "annual_usd": 20,
+    "note": "min_seats"
+   },
+   {
+    "name": "Business Premium seat",
+    "usd": 125,
+    "unit": "user_mo",
+    "annual_usd": 100,
+    "note": "min_seats"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-29",
+    "plan": "Pro 500",
+    "old": null,
+    "new": "$500/mo",
+    "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   }
+  ]
+ },
+ {
+  "slug": "gemini",
+  "source_url": "https://gemini.google/us/subscriptions/?hl=en",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Google AI Plus",
+    "usd": 4.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Google AI Pro",
+    "usd": 19.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Google AI Ultra (5x)",
+    "usd": 99.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Google AI Ultra (20x)",
+    "usd": 199.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Gemini with Google Workspace",
+    "usd": 14,
+    "unit": "user_mo",
+    "from": true
+   },
+   {
+    "name": "Gemini Enterprise",
+    "usd": 30,
+    "unit": "user_mo",
+    "from": true
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "claude",
+  "source_url": "https://claude.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 17
+   },
+   {
+    "name": "Max",
+    "usd": 100,
+    "unit": "mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Ultra",
+    "usd": 200,
+    "unit": "mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Team Standard seat",
+    "usd": 25,
+    "unit": "user_mo",
+    "annual_usd": 20,
+    "note": "min_seats"
+   },
+   {
+    "name": "Team Premium seat",
+    "usd": 125,
+    "unit": "user_mo",
+    "annual_usd": 100,
+    "note": "min_seats"
+   },
+   {
+    "name": "Enterprise",
+    "usd": 20,
+    "unit": "user_mo",
+    "note": "annual_only"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-10-30",
+    "plan": "Ultra",
+    "renamed_from": "Max 20x",
+    "old": "$200/mo",
+    "new": "$200/mo",
+    "source_url": "https://x.com/claudeai/status/2116220869479428500"
+   },
+   {
+    "date": "2026-10-30",
+    "plan": "Max",
+    "renamed_from": "Max 5x",
+    "old": "$100/mo",
+    "new": "$100/mo",
+    "source_url": "https://x.com/claudeai/status/2116220869479428500"
+   }
+  ]
+ },
+ {
+  "slug": "grok",
+  "source_url": "https://x.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Plus",
+    "usd": 8,
+    "unit": "mo",
+    "annual_usd": 7
+   },
+   {
+    "name": "Premium",
+    "usd": 30,
+    "unit": "mo",
+    "annual_usd": 25
+   },
+   {
+    "name": "Super",
+    "usd": 100,
+    "unit": "mo",
+    "annual_usd": 84
+   },
+   {
+    "name": "Ultra",
+    "usd": 200,
+    "unit": "mo",
+    "annual_usd": 167
+   },
+   {
+    "name": "Teams",
+    "usd": 30,
+    "unit": "user_mo",
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-10-12",
+    "plan": "Plus",
+    "old": null,
+    "new": "$8/mo",
+    "source_url": "https://x.ai/news/x-subscription"
+   },
+   {
+    "date": "2026-10-12",
+    "plan": "Premium",
+    "old": null,
+    "new": "$30/mo",
+    "source_url": "https://x.ai/news/x-subscription"
+   },
+   {
+    "date": "2026-10-12",
+    "plan": "Super",
+    "old": null,
+    "new": "$100/mo",
+    "source_url": "https://x.ai/news/x-subscription"
+   },
+   {
+    "date": "2026-10-12",
+    "plan": "Ultra",
+    "old": null,
+    "new": "$200/mo",
+    "source_url": "https://x.ai/news/x-subscription"
+   }
+  ]
+ },
+ {
+  "slug": "perplexity",
+  "source_url": "https://www.perplexity.ai/pro",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 17
+   },
+   {
+    "name": "Max",
+    "usd": 200,
+    "unit": "mo",
+    "annual_usd": 167
+   },
+   {
+    "name": "Education Pro",
+    "usd": 10,
+    "unit": "mo",
+    "note": "student"
+   },
+   {
+    "name": "Enterprise Pro",
+    "usd": 40,
+    "unit": "user_mo",
+    "annual_usd": 33.33
+   },
+   {
+    "name": "Enterprise Max",
+    "usd": 325,
+    "unit": "user_mo",
+    "annual_usd": 270.83
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "microsoft-copilot",
+  "source_url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Microsoft 365 Personal",
+    "usd": 9.99,
+    "unit": "mo",
+    "annual_usd": 8.33
+   },
+   {
+    "name": "Microsoft 365 Family",
+    "usd": 12.99,
+    "unit": "mo",
+    "annual_usd": 10.83
+   },
+   {
+    "name": "Microsoft 365 Premium",
+    "usd": 19.99,
+    "unit": "mo",
+    "annual_usd": 16.67
+   },
+   {
+    "name": "Microsoft 365 Pro",
+    "usd": 99.99,
+    "unit": "mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Microsoft 365 Copilot Business (add-on)",
+    "usd": 25.2,
+    "unit": "user_mo",
+    "annual_usd": 21
+   },
+   {
+    "name": "Microsoft 365 Business Standard with Copilot",
+    "usd": 28.2,
+    "unit": "user_mo",
+    "annual_usd": 23.5
+   },
+   {
+    "name": "Microsoft 365 Business Premium with Copilot",
+    "usd": 38.4,
+    "unit": "user_mo",
+    "annual_usd": 32
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "mistral-le-chat",
+  "source_url": "https://mistral.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 14.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro (Education plan)",
+    "usd": 5.99,
+    "unit": "mo",
+    "note": "student"
+   },
+   {
+    "name": "Team",
+    "usd": 24.99,
+    "unit": "user_mo"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "claude-code",
+  "source_url": "https://claude.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Pro",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 17
+   },
+   {
+    "name": "Max",
+    "usd": 100,
+    "unit": "mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Ultra",
+    "usd": 200,
+    "unit": "mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Team Standard",
+    "usd": 25,
+    "unit": "user_mo",
+    "annual_usd": 20,
+    "note": "min_seats"
+   },
+   {
+    "name": "Team Premium",
+    "usd": 125,
+    "unit": "user_mo",
+    "annual_usd": 100,
+    "note": "min_seats"
+   },
+   {
+    "name": "Enterprise",
+    "usd": 20,
+    "unit": "user_mo",
+    "note": "annual_only"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "github-copilot",
+  "source_url": "https://github.com/features/copilot/plans",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 10,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro+",
+    "usd": 39,
+    "unit": "mo"
+   },
+   {
+    "name": "Max",
+    "usd": 100,
+    "unit": "mo"
+   },
+   {
+    "name": "Business",
+    "usd": 19,
+    "unit": "user_mo"
+   },
+   {
+    "name": "Enterprise",
+    "usd": 39,
+    "unit": "user_mo"
+   },
+   {
+    "name": "Copilot Standalone",
+    "usd": 10,
+    "unit": "user_mo"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-06-01",
+    "plan": "Max",
+    "old": null,
+    "new": "$100/mo",
+    "source_url": "https://github.blog/changelog/2026-06-01-updates-to-github-copilot-billing-and-plans/"
+   },
+   {
+    "date": "2026-10-28",
+    "plan": "Copilot Standalone",
+    "old": null,
+    "new": "$10/user/mo",
+    "source_url": "https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot/"
+   }
+  ]
+ },
+ {
+  "slug": "openai-codex",
+  "source_url": "https://learn.chatgpt.com/docs/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Go",
+    "usd": 8,
+    "unit": "mo"
+   },
+   {
+    "name": "Plus",
+    "usd": 20,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 100,
+    "unit": "mo",
+    "from": true
+   },
+   {
+    "name": "Business Standard seat",
+    "usd": 25,
+    "unit": "user_mo",
+    "annual_usd": 20,
+    "note": "min_seats"
+   },
+   {
+    "name": "Business Premium seat",
+    "usd": 125,
+    "unit": "user_mo",
+    "annual_usd": 100
+   },
+   {
+    "name": "Enterprise & Edu",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-08-25",
+    "plan": "Business Premium seat",
+    "old": null,
+    "new": "$125/user/mo",
+    "source_url": "https://openai.com/index/premium-seats-chatgpt-business/"
+   }
+  ]
+ },
+ {
+  "slug": "cursor",
+  "source_url": "https://cursor.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Plus",
+    "usd": 8,
+    "unit": "mo",
+    "annual_usd": 6.67
+   },
+   {
+    "name": "Premium",
+    "usd": 30,
+    "unit": "mo",
+    "annual_usd": 25
+   },
+   {
+    "name": "Super",
+    "usd": 100,
+    "unit": "mo",
+    "annual_usd": 83.33
+   },
+   {
+    "name": "Ultra",
+    "usd": 200,
+    "unit": "mo",
+    "annual_usd": 166.67
+   },
+   {
+    "name": "Teams",
+    "usd": 30,
+    "unit": "user_mo",
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-10-12",
+    "plan": "Plus",
+    "old": null,
+    "new": "$8/mo",
+    "source_url": "https://x.ai/news/x-subscription"
+   },
+   {
+    "date": "2026-10-12",
+    "plan": "Premium",
+    "renamed_from": "Pro",
+    "old": "$20/mo",
+    "new": "$30/mo",
+    "source_url": "https://x.ai/news/x-subscription"
+   },
+   {
+    "date": "2026-10-12",
+    "plan": "Super",
+    "renamed_from": "Pro+",
+    "old": "$60/mo",
+    "new": "$100/mo",
+    "source_url": "https://x.ai/news/x-subscription"
+   },
+   {
+    "date": "2026-10-12",
+    "plan": "Teams",
+    "old": "$40/user/mo",
+    "new": "$30/user/mo",
+    "source_url": "https://x.ai/news/x-subscription"
+   }
+  ]
+ },
+ {
+  "slug": "replit",
+  "source_url": "https://replit.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Core",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 18
+   },
+   {
+    "name": "Pro",
+    "usd": 100,
+    "unit": "mo",
+    "annual_usd": 90,
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "opencode",
+  "source_url": "https://opencode.ai/docs/go/",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "OpenCode",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Go",
+    "usd": 10,
+    "unit": "mo"
+   },
+   {
+    "name": "Go Plus",
+    "usd": 40,
+    "unit": "mo"
+   },
+   {
+    "name": "Go Teams",
+    "usd": 20,
+    "unit": "user_mo",
+    "note": "min_seats"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-28",
+    "plan": "Go Plus",
+    "old": null,
+    "new": "$40/mo",
+    "source_url": "https://x.com/opencode/status/2104548294718296064"
+   },
+   {
+    "date": "2026-10-28",
+    "plan": "Go Teams",
+    "old": null,
+    "new": "$20/user/mo",
+    "source_url": "https://opencode.ai/console/changelog/go-teams"
+   }
+  ]
+ },
+ {
+  "slug": "windsurf",
+  "source_url": "https://devin.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 20,
+    "unit": "mo"
+   },
+   {
+    "name": "Max",
+    "usd": 200,
+    "unit": "mo"
+   },
+   {
+    "name": "Teams",
+    "usd": 80,
+    "unit": "mo"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-11-12",
+    "plan": "Teams",
+    "old": "$80/mo + $40/user/mo",
+    "new": "$80/mo",
+    "source_url": "https://devin.ai/blog/devin-teams-plan"
+   }
+  ]
+ },
+ {
+  "slug": "cline",
+  "source_url": "https://cline.bot/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Open Source",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "ClinePass",
+    "usd": 9.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-06-29",
+    "plan": "ClinePass",
+    "old": null,
+    "new": "$9.99/mo",
+    "source_url": "https://cline.bot/blog/clinepass-best-of-value-for-open-weight-models"
+   }
+  ]
+ },
+ {
+  "slug": "midjourney",
+  "source_url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Basic",
+    "usd": 10,
+    "unit": "mo",
+    "annual_usd": 8
+   },
+   {
+    "name": "Standard",
+    "usd": 30,
+    "unit": "mo",
+    "annual_usd": 24
+   },
+   {
+    "name": "Pro",
+    "usd": 60,
+    "unit": "mo",
+    "annual_usd": 48
+   },
+   {
+    "name": "Mega",
+    "usd": 120,
+    "unit": "mo",
+    "annual_usd": 96
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "leonardo-ai",
+  "source_url": "https://leonardo.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Essential",
+    "usd": 12,
+    "unit": "mo",
+    "annual_usd": 10
+   },
+   {
+    "name": "Premium",
+    "usd": 30,
+    "unit": "mo",
+    "annual_usd": 24
+   },
+   {
+    "name": "Ultimate",
+    "usd": 60,
+    "unit": "mo",
+    "annual_usd": 48
+   },
+   {
+    "name": "Starter",
+    "usd": 24,
+    "unit": "user_mo",
+    "note": "min_seats"
+   },
+   {
+    "name": "Growth",
+    "usd": 48,
+    "unit": "user_mo",
+    "note": "min_seats"
+   },
+   {
+    "name": "Custom",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "ideogram",
+  "source_url": "https://ideogram.ai/pricing/",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Plus",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 15
+   },
+   {
+    "name": "Pro",
+    "usd": 60,
+    "unit": "mo",
+    "annual_usd": 42
+   },
+   {
+    "name": "Team",
+    "usd": 30,
+    "unit": "user_mo",
+    "annual_usd": 20,
+    "note": "min_seats"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "recraft-ai",
+  "source_url": "https://www.recraft.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Basic",
+    "usd": 12,
+    "unit": "mo",
+    "annual_usd": 10
+   },
+   {
+    "name": "Pro",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 16,
+    "from": true
+   },
+   {
+    "name": "Teams",
+    "usd": 22,
+    "unit": "user_mo",
+    "annual_usd": 17.58,
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "kling-ai",
+  "source_url": "https://kling.ai/app/membership/membership-plan",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Basic",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Standard",
+    "usd": 10,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 37,
+    "unit": "mo"
+   },
+   {
+    "name": "Premier",
+    "usd": 92,
+    "unit": "mo",
+    "from": true
+   },
+   {
+    "name": "Ultra+",
+    "usd": 619,
+    "unit": "mo"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "higgsfield",
+  "source_url": "https://higgsfield.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Starter",
+    "usd": 19,
+    "unit": "mo"
+   },
+   {
+    "name": "Plus",
+    "usd": 59,
+    "unit": "mo"
+   },
+   {
+    "name": "Ultra",
+    "usd": 129,
+    "unit": "mo",
+    "from": true
+   },
+   {
+    "name": "Team",
+    "usd": 79,
+    "unit": "user_mo",
+    "note": "min_seats"
+   },
+   {
+    "name": "Scale",
+    "usd": 215,
+    "unit": "user_mo",
+    "note": "min_seats"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "heygen",
+  "source_url": "https://www.heygen.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Creator",
+    "usd": 29,
+    "unit": "mo",
+    "annual_usd": 24
+   },
+   {
+    "name": "Pro",
+    "usd": 49,
+    "unit": "mo",
+    "annual_usd": 41,
+    "from": true
+   },
+   {
+    "name": "Business",
+    "usd": 149,
+    "unit": "mo",
+    "annual_usd": 119
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "synthesia",
+  "source_url": "https://www.synthesia.io/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Basic",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Starter",
+    "usd": 29,
+    "unit": "mo",
+    "annual_usd": 18
+   },
+   {
+    "name": "Pro",
+    "usd": 89,
+    "unit": "mo",
+    "from": true
+   },
+   {
+    "name": "Team",
+    "usd": 99,
+    "unit": "mo"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-10-01",
+    "plan": "Pro",
+    "renamed_from": "Creator",
+    "old": "$89/mo",
+    "new": "$89/mo",
+    "source_url": "https://help.synthesia.io/en/articles/17217419-what-s-changing-in-synthesia-plans-on-october-1-2026"
+   }
+  ]
+ },
+ {
+  "slug": "runway",
+  "source_url": "https://runway.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Standard",
+    "usd": 15,
+    "unit": "mo",
+    "annual_usd": 12
+   },
+   {
+    "name": "Pro",
+    "usd": 35,
+    "unit": "mo",
+    "annual_usd": 28
+   },
+   {
+    "name": "Max",
+    "usd": 95,
+    "unit": "mo",
+    "annual_usd": 76
+   },
+   {
+    "name": "Team",
+    "usd": 69,
+    "unit": "user_mo",
+    "annual_usd": 55,
+    "note": "min_seats"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-09-04",
+    "plan": "Team",
+    "old": null,
+    "new": "$69/user/mo",
+    "source_url": "https://runway.com/news/company-news/introducing-team-plan"
+   }
+  ]
+ },
+ {
+  "slug": "luma-ai",
+  "source_url": "https://lumalabs.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Plus",
+    "usd": 30,
+    "unit": "mo",
+    "annual_usd": 25
+   },
+   {
+    "name": "Pro",
+    "usd": 90,
+    "unit": "mo",
+    "annual_usd": 75
+   },
+   {
+    "name": "Ultra",
+    "usd": 300,
+    "unit": "mo",
+    "annual_usd": 250
+   },
+   {
+    "name": "Team",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "pika",
+  "source_url": "https://pika.art/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Starter",
+    "usd": 10,
+    "unit": "mo",
+    "annual_usd": 8
+   },
+   {
+    "name": "Creator",
+    "usd": 35,
+    "unit": "mo",
+    "annual_usd": 28
+   },
+   {
+    "name": "Fancy",
+    "usd": 95,
+    "unit": "mo",
+    "annual_usd": 76,
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "elevenlabs",
+  "source_url": "https://elevenlabs.io/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Starter",
+    "usd": 6,
+    "unit": "mo",
+    "annual_usd": 5
+   },
+   {
+    "name": "Creator",
+    "usd": 22,
+    "unit": "mo",
+    "annual_usd": 18.33
+   },
+   {
+    "name": "Pro",
+    "usd": 99,
+    "unit": "mo",
+    "annual_usd": 82.5
+   },
+   {
+    "name": "Scale",
+    "usd": 299,
+    "unit": "mo",
+    "annual_usd": 249.17
+   },
+   {
+    "name": "Business",
+    "usd": 990,
+    "unit": "mo",
+    "annual_usd": 825
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "suno",
+  "source_url": "https://suno.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 10,
+    "unit": "mo",
+    "annual_usd": 8
+   },
+   {
+    "name": "Premier",
+    "usd": 30,
+    "unit": "mo",
+    "annual_usd": 24
+   },
+   {
+    "name": "Platinum",
+    "usd": 120,
+    "unit": "mo",
+    "annual_usd": 100
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "descript",
+  "source_url": "https://www.descript.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Hobbyist",
+    "usd": 24,
+    "unit": "user_mo",
+    "annual_usd": 16
+   },
+   {
+    "name": "Creator",
+    "usd": 35,
+    "unit": "user_mo",
+    "annual_usd": 24
+   },
+   {
+    "name": "Business",
+    "usd": 65,
+    "unit": "user_mo",
+    "annual_usd": 50
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "speechify",
+  "source_url": "https://speechify.com/pricing/",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Premium",
+    "usd": 29,
+    "unit": "mo",
+    "annual_usd": 11.58
+   },
+   {
+    "name": "Studio Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Studio Starter",
+    "usd": 8.33,
+    "unit": "mo",
+    "note": "annual_only"
+   },
+   {
+    "name": "Studio Creator",
+    "usd": 25,
+    "unit": "mo",
+    "note": "annual_only"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "murf-ai",
+  "source_url": "https://murf.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Creator",
+    "usd": 29,
+    "unit": "mo",
+    "annual_usd": 19
+   },
+   {
+    "name": "Business",
+    "usd": 99,
+    "unit": "mo",
+    "annual_usd": 66
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "udio",
+  "source_url": "https://www.udio.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Standard",
+    "usd": 10,
+    "unit": "mo",
+    "annual_usd": 8
+   },
+   {
+    "name": "Pro",
+    "usd": 30,
+    "unit": "mo",
+    "annual_usd": 24
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "canva-ai",
+  "source_url": "https://www.canva.com/pricing/",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 15,
+    "unit": "mo",
+    "annual_usd": 10
+   },
+   {
+    "name": "Business",
+    "usd": 21,
+    "unit": "user_mo",
+    "annual_usd": 17.5
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "figma-ai",
+  "source_url": "https://www.figma.com/pricing/",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Starter",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Professional Full seat",
+    "usd": 20,
+    "unit": "user_mo",
+    "annual_usd": 16
+   },
+   {
+    "name": "Professional Dev seat",
+    "usd": 15,
+    "unit": "user_mo",
+    "annual_usd": 12
+   },
+   {
+    "name": "Professional Collab seat",
+    "usd": 5,
+    "unit": "user_mo",
+    "annual_usd": 3
+   },
+   {
+    "name": "Organization Full seat",
+    "usd": 55,
+    "unit": "user_mo",
+    "note": "annual_only"
+   },
+   {
+    "name": "Enterprise Full seat",
+    "usd": 90,
+    "unit": "user_mo",
+    "note": "annual_only"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "adobe-firefly",
+  "source_url": "https://www.adobe.com/products/firefly/plans.html?country=US",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Firefly Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Firefly Standard",
+    "usd": 9.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Firefly Pro",
+    "usd": 19.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Firefly Pro Plus",
+    "usd": 49.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Firefly Premium",
+    "usd": 199.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Firefly Pro for teams",
+    "usd": 19.99,
+    "unit": "user_mo",
+    "note": "annual_only"
+   },
+   {
+    "name": "Firefly Premium for teams",
+    "usd": 199.99,
+    "unit": "user_mo",
+    "note": "annual_only"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "photoroom",
+  "source_url": "https://www.photoroom.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Pro",
+    "usd": 12.99,
+    "unit": "mo",
+    "annual_usd": 7.5
+   },
+   {
+    "name": "Max",
+    "usd": 34.99,
+    "unit": "mo",
+    "annual_usd": 20.83
+   },
+   {
+    "name": "Ultra",
+    "usd": 99,
+    "unit": "mo",
+    "annual_usd": 82.5
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "framer-ai",
+  "source_url": "https://www.framer.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Basic",
+    "usd": 15,
+    "unit": "mo",
+    "annual_usd": 10,
+    "from": true
+   },
+   {
+    "name": "Pro",
+    "usd": 45,
+    "unit": "mo",
+    "annual_usd": 30,
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-06-16",
+    "plan": "Editor seat",
+    "old": "$40/mo",
+    "new": "$20/mo",
+    "source_url": "https://www.framer.com/blog/ai-credits-simpler-plans-and-lower-prices/"
+   }
+  ]
+ },
+ {
+  "slug": "deepl",
+  "source_url": "https://www.deepl.com/en/pro",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Individual",
+    "usd": 10.49,
+    "unit": "mo",
+    "annual_usd": 8.74
+   },
+   {
+    "name": "Team",
+    "usd": 34.49,
+    "unit": "user_mo",
+    "annual_usd": 28.74
+   },
+   {
+    "name": "Business",
+    "usd": 68.99,
+    "unit": "user_mo",
+    "annual_usd": 57.49
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "grammarly",
+  "source_url": "https://www.grammarly.com/pro",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 30,
+    "unit": "user_mo",
+    "annual_usd": 12
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "quillbot",
+  "source_url": "https://quillbot.com/premium",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Premium",
+    "usd": 19.95,
+    "unit": "mo",
+    "annual_usd": 8.33
+   },
+   {
+    "name": "Team Plan",
+    "usd": 7.5,
+    "unit": "user_mo",
+    "note": "annual_only"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "jasper",
+  "source_url": "https://www.jasper.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Pro",
+    "usd": 69,
+    "unit": "user_mo",
+    "annual_usd": 59
+   },
+   {
+    "name": "Business",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "notion-ai",
+  "source_url": "https://www.notion.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "user_mo"
+   },
+   {
+    "name": "Plus",
+    "usd": 12,
+    "unit": "user_mo",
+    "annual_usd": 10
+   },
+   {
+    "name": "Business",
+    "usd": 24,
+    "unit": "user_mo",
+    "annual_usd": 20
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "otter-ai",
+  "source_url": "https://otter.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Basic",
+    "usd": 0,
+    "unit": "user_mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 16.99,
+    "unit": "user_mo",
+    "annual_usd": 8.33
+   },
+   {
+    "name": "Business",
+    "usd": 30,
+    "unit": "user_mo",
+    "annual_usd": 19.99
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "granola",
+  "source_url": "https://www.granola.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Basic",
+    "usd": 0,
+    "unit": "user_mo"
+   },
+   {
+    "name": "Business",
+    "usd": 14,
+    "unit": "user_mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Enterprise",
+    "usd": 35,
+    "unit": "user_mo"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "zapier-ai",
+  "source_url": "https://zapier.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Professional",
+    "usd": 29.99,
+    "unit": "mo",
+    "annual_usd": 19.99,
+    "from": true
+   },
+   {
+    "name": "Team",
+    "usd": 103.5,
+    "unit": "mo",
+    "annual_usd": 69,
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "fireflies-ai",
+  "source_url": "https://fireflies.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "user_mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 18,
+    "unit": "user_mo",
+    "annual_usd": 10
+   },
+   {
+    "name": "Business",
+    "usd": 29,
+    "unit": "user_mo",
+    "annual_usd": 19
+   },
+   {
+    "name": "Enterprise",
+    "usd": 39,
+    "unit": "user_mo",
+    "note": "annual_only"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "gamma",
+  "source_url": "https://gamma.app/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Plus",
+    "usd": 12,
+    "unit": "mo",
+    "annual_usd": 9
+   },
+   {
+    "name": "Pro",
+    "usd": 25,
+    "unit": "mo",
+    "annual_usd": 18
+   },
+   {
+    "name": "Ultra",
+    "usd": 100,
+    "unit": "mo",
+    "annual_usd": 90
+   },
+   {
+    "name": "Business",
+    "usd": 40,
+    "unit": "user_mo",
+    "note": "annual_only"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "consensus",
+  "source_url": "https://consensus.app/pricing/",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 12
+   },
+   {
+    "name": "Deep",
+    "usd": 65,
+    "unit": "mo",
+    "annual_usd": 45
+   },
+   {
+    "name": "Teams",
+    "usd": 30,
+    "unit": "user_mo",
+    "annual_usd": 20
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "elicit",
+  "source_url": "https://elicit.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Basic",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 75,
+    "unit": "user_mo",
+    "annual_usd": 49
+   },
+   {
+    "name": "Scale",
+    "usd": 375,
+    "unit": "user_mo",
+    "annual_usd": 229
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   },
+   {
+    "name": "Plus (Academic)",
+    "usd": 19,
+    "unit": "user_mo",
+    "annual_usd": 11
+   },
+   {
+    "name": "Pro (Academic)",
+    "usd": 69,
+    "unit": "user_mo",
+    "annual_usd": 39
+   },
+   {
+    "name": "Scale (Academic)",
+    "usd": 149,
+    "unit": "user_mo",
+    "annual_usd": 89
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "n8n",
+  "source_url": "https://n8n.io/pricing/",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Community Edition",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Starter",
+    "usd": 24,
+    "cur": "EUR",
+    "unit": "mo",
+    "annual_usd": 20
+   },
+   {
+    "name": "Pro",
+    "usd": 60,
+    "cur": "EUR",
+    "unit": "mo",
+    "annual_usd": 50
+   },
+   {
+    "name": "Business",
+    "usd": 800,
+    "cur": "EUR",
+    "unit": "mo",
+    "annual_usd": 667
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "manus",
+  "source_url": "https://manus.im/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 17,
+    "from": true
+   },
+   {
+    "name": "Max",
+    "usd": 200,
+    "unit": "mo",
+    "annual_usd": 166.67
+   },
+   {
+    "name": "Team",
+    "usd": 20,
+    "unit": "user_mo",
+    "annual_usd": 16.67,
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "devin",
+  "source_url": "https://devin.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 20,
+    "unit": "mo"
+   },
+   {
+    "name": "Max",
+    "usd": 200,
+    "unit": "mo"
+   },
+   {
+    "name": "Teams",
+    "usd": 80,
+    "unit": "mo"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-11-12",
+    "plan": "Teams",
+    "old": "$80/mo + $40/user/mo",
+    "new": "$80/mo",
+    "source_url": "https://devin.ai/blog/devin-teams-plan"
+   }
+  ]
+ },
+ {
+  "slug": "make",
+  "source_url": "https://www.make.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Core",
+    "usd": 16,
+    "unit": "mo",
+    "annual_usd": 11,
+    "from": true
+   },
+   {
+    "name": "Pro",
+    "usd": 28,
+    "unit": "mo",
+    "annual_usd": 20,
+    "from": true
+   },
+   {
+    "name": "Teams",
+    "usd": 51,
+    "unit": "mo",
+    "annual_usd": 36,
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "lindy",
+  "source_url": "https://www.lindy.ai/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Team",
+    "usd": 49.99,
+    "unit": "user_mo",
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "lovable",
+  "source_url": "https://lovable.dev/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 25,
+    "unit": "mo",
+    "annual_usd": 21,
+    "from": true
+   },
+   {
+    "name": "Business",
+    "usd": 50,
+    "unit": "mo",
+    "annual_usd": 42,
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "base44",
+  "source_url": "https://base44.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Starter",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 16
+   },
+   {
+    "name": "Builder",
+    "usd": 50,
+    "unit": "mo",
+    "annual_usd": 40
+   },
+   {
+    "name": "Pro",
+    "usd": 100,
+    "unit": "mo",
+    "annual_usd": 80
+   },
+   {
+    "name": "Elite",
+    "usd": 200,
+    "unit": "mo",
+    "annual_usd": 160
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "webflow",
+  "source_url": "https://webflow.com/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Starter",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Basic",
+    "usd": 25,
+    "unit": "mo",
+    "annual_usd": 15
+   },
+   {
+    "name": "Premium",
+    "usd": 39,
+    "unit": "mo",
+    "annual_usd": 25
+   },
+   {
+    "name": "Team",
+    "usd": 2500,
+    "unit": "mo",
+    "note": "annual_only"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "bubble",
+  "source_url": "https://bubble.io/pricing",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Starter",
+    "usd": 39,
+    "unit": "mo",
+    "annual_usd": 32
+   },
+   {
+    "name": "Growth",
+    "usd": 134,
+    "unit": "mo",
+    "annual_usd": 119
+   },
+   {
+    "name": "Team",
+    "usd": 399,
+    "unit": "mo",
+    "annual_usd": 349
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": [
+   {
+    "date": "2026-10-20",
+    "plan": "Starter",
+    "old": "$29/mo",
+    "new": "$32/mo",
+    "yearly": true,
+    "source_url": "https://bubble.io/blog/agent-2/"
+   }
+  ]
+ },
+ {
+  "slug": "semrush",
+  "source_url": "https://www.semrush.com/prices/",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "SEO",
+    "usd": 139,
+    "unit": "mo",
+    "annual_usd": 117.33
+   },
+   {
+    "name": "Starter",
+    "usd": 199,
+    "unit": "mo",
+    "annual_usd": 165.17
+   },
+   {
+    "name": "Pro+",
+    "usd": 299,
+    "unit": "mo",
+    "annual_usd": 248.17
+   },
+   {
+    "name": "Advanced",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "surferseo",
+  "source_url": "https://surfer.ai/pricing/",
+  "checked": "2026-11-30",
+  "plans": [
+   {
+    "name": "AI Search Analytics",
+    "usd": 95,
+    "unit": "mo",
+    "annual_usd": 82
+   },
+   {
+    "name": "Standard",
+    "usd": 119,
+    "unit": "mo",
+    "annual_usd": 99
+   },
+   {
+    "name": "Pro",
+    "usd": 219,
+    "unit": "mo",
+    "annual_usd": 182
+   },
+   {
+    "name": "Peace of Mind",
+    "usd": 359,
+    "unit": "mo",
+    "annual_usd": 299
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ }
+]

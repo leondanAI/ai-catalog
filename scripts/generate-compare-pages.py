@@ -128,9 +128,9 @@ COMPARISONS = [
     {'slug': 'softr-vs-bubble',                      'a': 'softr',                  'b': 'bubble',                'cat': 'nocode',    'label': 'Softr vs Bubble'},
     {'slug': 'webflow-vs-framer-ai',                 'a': 'webflow',                'b': 'framer-ai',             'cat': 'nocode',    'label': 'Webflow vs Framer AI'},
     # ── Education (leader: Photomath, #2: Duolingo Max) ──────────────────────
-    {'slug': 'photomath-vs-duolingo-max',            'a': 'photomath',              'b': 'duolingo-max',          'cat': 'education', 'label': 'Photomath vs Duolingo Max'},
+    {'slug': 'photomath-vs-duolingo-max',            'a': 'photomath',              'b': 'duolingo-max',          'cat': 'education', 'label': 'Photomath vs Duolingo Super'},
     {'slug': 'khanmigo-vs-photomath',                'a': 'khanmigo',               'b': 'photomath',             'cat': 'education', 'label': 'Khanmigo vs Photomath'},
-    {'slug': 'duolingo-max-vs-khanmigo',             'a': 'duolingo-max',           'b': 'khanmigo',              'cat': 'education', 'label': 'Duolingo Max vs Khanmigo'},
+    {'slug': 'duolingo-max-vs-khanmigo',             'a': 'duolingo-max',           'b': 'khanmigo',              'cat': 'education', 'label': 'Duolingo Super vs Khanmigo'},
     {'slug': 'youlearn-vs-notebooklm',               'a': 'youlearn',               'b': 'notebooklm',            'cat': 'education', 'label': 'YouLearn vs Gemini Notebook (NotebookLM)'},
     {'slug': 'synthesis-vs-khanmigo',                'a': 'synthesis',              'b': 'khanmigo',              'cat': 'education', 'label': 'Synthesis vs Khanmigo'},
     # ── Presentations (leader: Gamma, #2: Slidesgo) ──────────────────────────

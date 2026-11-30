@@ -23,6 +23,7 @@ ROOT = os.path.abspath(os.path.join(HERE, '..'))
 sys.path.insert(0, HERE)
 import sbread
 import compare_links
+import prices_links
 
 
 def _load(name):
@@ -183,6 +184,7 @@ def category_page(c, lang, tools, cats, labels, comps, tasks, header, footer, al
   <p class="cat-lead">{esc(c['intro'])}</p>
   <div class="af-meta">{esc(a['picked'].format(date=checked))}</div>
   {''.join(cards)}
+  {prices_links.cat_link(lang, slug, [t['slug'] for t in tools])}
   {sec(u['compare_h'], comp_html)}
   {sec(u['tasks_h'], task_html)}
   <div class="finder-box">
