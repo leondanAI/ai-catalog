@@ -178,6 +178,7 @@ UI = {
 
 CSS = """
 .pr-page{max-width:980px}
+.pr-page [id^="t-"],.pr-page [id^="cat-"]{scroll-margin-top:84px}
 .pr-lead{color:var(--text2);font-size:16px;line-height:1.65;margin-bottom:.75rem;max-width:760px}
 .pr-jump{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 1.5rem}
 .pr-changes{list-style:none;margin:0;padding:0;background:var(--bg2);border:1px solid var(--border);border-radius:14px}
