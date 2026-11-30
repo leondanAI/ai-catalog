@@ -254,7 +254,7 @@ def loc(s, u):
 def change_line(h, name, u):
     """HTML строки журнала. Названия и цены — в <bdi>: на иврите латиница и «$80/חודש»
     без изоляции перемешивались с соседними словами."""
-    b = lambda v: f'<bdi>{esc(v)}</bdi>' if v else ''
+    b = lambda v: f'<bdi dir="ltr">{esc(v)}</bdi>' if v else ''
     yr = esc(u['yr']) if h.get('yearly') else ''
     old, new = loc(h.get('old'), u), loc(h.get('new'), u)
     v = dict(tool=b(name), plan=b(h['plan']), old=b(old), new=b(new), from_=b(h.get('renamed_from')))
@@ -283,7 +283,7 @@ def page(lang, rows, T, labels, header, footer):
 
     # журнал изменений: свежие сверху, первые 8 видны, остальные под «Более ранние»
     hist = sorted(((h, r['slug']) for r in rows for h in r.get('history') or []), key=lambda x: x[0]['date'], reverse=True)
-    li = [f'<li><time datetime="{h["date"]}">{h["date"]}</time>{change_line(h, T[s]["name"], u)}'
+    li = [f'<li><time datetime="{h["date"]}">{h["date"]}</time> {change_line(h, T[s]["name"], u)}'
           f'<a href="{esc(h["source_url"])}" target="_blank" rel="noopener">{esc(u["src"])}</a></li>' for h, s in hist]
     changes = ''
     if li:
@@ -311,14 +311,14 @@ def page(lang, rows, T, labels, header, footer):
                             f'<div class="pr-meta">{esc(u["checked_on"].format(date=r["checked"]))}<br>'
                             f'<a href="{esc(r["source_url"])}" target="_blank" rel="noopener">{esc(u["official"])}</a></div></div></div></td>')
                 pr = price(pl, u)
-                pr_html = f'<span class="pr-free">{esc(pr)}</span>' if pl.get('usd') == 0 and pl.get('unit') != 'usage' else esc(pr)
+                pr_html = f'<span class="pr-free">{esc(pr)}</span>' if pl.get('usd') == 0 and pl.get('unit') != 'usage' else f'<bdi dir="ltr">{esc(pr)}</bdi>'
                 note = u['notes'].get(pl.get('note') or '', '')
                 if note:
                     pr_html += f'<span class="pr-note">{esc(note)}</span>'
                 if yearly(pl, u):   # на телефоне колонка «за год» скрыта — показываем под ценой
-                    pr_html += f'<span class="pr-note pr-yr-m">{esc(u["th_year"])}: {esc(yearly(pl, u))}</span>'
+                    pr_html += f'<span class="pr-note pr-yr-m">{esc(u["th_year"])}: <bdi dir="ltr">{esc(yearly(pl, u))}</bdi></span>'
                 body.append(f'<tr{cls}>{tool}<td class="pr-plan">{esc(pl["name"])}</td><td class="pr-price">{pr_html}</td>'
-                            f'<td class="pr-price pr-yr">{esc(yearly(pl, u))}</td></tr>')
+                            f'<td class="pr-price pr-yr"><bdi dir="ltr">{esc(yearly(pl, u))}</bdi></td></tr>')
         sections.append(f'''
   <h2 class="sec" id="cat-{c}">{esc(labels.get(c, c))}</h2>
   <div class="pr-wrap"><table class="pr">
