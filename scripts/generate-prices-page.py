@@ -14,6 +14,7 @@ generate-pages.py и generate-lang-tool-pages.py.
 import importlib.util
 import json
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -251,16 +252,23 @@ def loc(s, u):
 
 
 def change_line(h, name, u):
-    yr = u['yr'] if h.get('yearly') else ''
-    h = dict(h, old=loc(h.get('old'), u), new=loc(h.get('new'), u))
+    """HTML строки журнала. Названия и цены — в <bdi>: на иврите латиница и «$80/חודש»
+    без изоляции перемешивались с соседними словами."""
+    b = lambda v: f'<bdi>{esc(v)}</bdi>' if v else ''
+    yr = esc(u['yr']) if h.get('yearly') else ''
+    old, new = loc(h.get('old'), u), loc(h.get('new'), u)
+    v = dict(tool=b(name), plan=b(h['plan']), old=b(old), new=b(new), from_=b(h.get('renamed_from')))
     if h.get('renamed_from'):
-        t = u['ch_ren'] if h['old'] == h['new'] else u['ch_ren_price']
-        return t.format(tool=name, from_=h['renamed_from'], plan=h['plan'], old=h['old'], new=h['new']) + yr
-    if h.get('old') is None:
-        return u['ch_new'].format(tool=name, plan=h['plan'], new=h['new'])
-    if h.get('new') is None:
-        return u['ch_gone'].format(tool=name, plan=h['plan'], old=h['old'])
-    return u['ch_price'].format(tool=name, plan=h['plan'], old=h['old'], new=h['new']) + yr
+        t = u['ch_ren'] if old == new else u['ch_ren_price']
+    elif old is None:
+        t = u['ch_new']
+    elif new is None:
+        t = u['ch_gone']
+    else:
+        t = u['ch_price']
+    # шаблон экранируем по частям, подставленные значения уже в <bdi>
+    parts = re.split(r'(\{\w+\})', t)
+    return ''.join(v[p[1:-1]] if re.fullmatch(r'\{\w+\}', p) else esc(p) for p in parts) + (yr if not old is None and not new is None or h.get('renamed_from') else '')
 
 
 def page(lang, rows, T, labels, header, footer):
@@ -275,7 +283,7 @@ def page(lang, rows, T, labels, header, footer):
 
     # журнал изменений: свежие сверху, первые 8 видны, остальные под «Более ранние»
     hist = sorted(((h, r['slug']) for r in rows for h in r.get('history') or []), key=lambda x: x[0]['date'], reverse=True)
-    li = [f'<li><time datetime="{h["date"]}">{h["date"]}</time>{esc(change_line(h, T[s]["name"], u))}'
+    li = [f'<li><time datetime="{h["date"]}">{h["date"]}</time>{change_line(h, T[s]["name"], u)}'
           f'<a href="{esc(h["source_url"])}" target="_blank" rel="noopener">{esc(u["src"])}</a></li>' for h, s in hist]
     changes = ''
     if li:
