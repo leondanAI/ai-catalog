@@ -25,6 +25,9 @@ MOVED = {
     'compare/amazon-q-developer-vs-github-copilot.html': 'compare/kiro-vs-github-copilot.html',
     'compare/continue-dev-vs-github-copilot.html': 'compare/cline-vs-github-copilot.html',
     'compare/elevenlabs-vs-playht.html': 'tools/playht.html',
+    # remove.bg закрыт 2026-12-01 → страница альтернатив
+    'compare/remove-bg-vs-canva-ai.html': 'tools/remove-bg.html',
+    'compare/photoroom-vs-remove-bg.html': 'tools/remove-bg.html',
     'compare/rows-vs-hex.html': 'tools/hex.html',
     'compare/socratic-vs-khanmigo.html': 'tools/khanmigo.html',
     'compare/uptrends-ai-vs-koyfin.html': 'tools/koyfin.html',

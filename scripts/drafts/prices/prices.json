@@ -549,8 +549,8 @@
  },
  {
   "slug": "cursor",
-  "source_url": "https://cursor.com/pricing",
-  "checked": "2026-11-30",
+  "source_url": "https://grok.com/pricing",
+  "checked": "2026-12-03",
   "plans": [
    {
     "name": "Free",
@@ -749,7 +749,7 @@
  {
   "slug": "cline",
   "source_url": "https://cline.bot/pricing",
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "plans": [
    {
     "name": "Open Source",
@@ -1193,7 +1193,7 @@
  {
   "slug": "pika",
   "source_url": "https://pika.art/pricing",
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "plans": [
    {
     "name": "Free",
@@ -1384,7 +1384,7 @@
  {
   "slug": "murf-ai",
   "source_url": "https://murf.ai/pricing",
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "plans": [
    {
     "name": "Free",
@@ -1770,7 +1770,7 @@
  {
   "slug": "otter-ai",
   "source_url": "https://otter.ai/pricing",
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "plans": [
    {
     "name": "Basic",
@@ -1969,7 +1969,7 @@
  {
   "slug": "elicit",
   "source_url": "https://elicit.com/pricing",
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "plans": [
    {
     "name": "Basic",
@@ -2139,7 +2139,7 @@
  {
   "slug": "make",
   "source_url": "https://www.make.com/pricing",
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "plans": [
    {
     "name": "Free",
@@ -2317,7 +2317,7 @@
  {
   "slug": "bubble",
   "source_url": "https://bubble.io/pricing",
-  "checked": "2026-11-30",
+  "checked": "2026-12-03",
   "plans": [
    {
     "name": "Free",
@@ -2362,8 +2362,8 @@
  },
  {
   "slug": "semrush",
-  "source_url": "https://www.semrush.com/prices/",
-  "checked": "2026-11-30",
+  "source_url": "https://www.semrush.com/pricing/seo-ai-search/",
+  "checked": "2026-12-03",
   "plans": [
    {
     "name": "Free",
@@ -2390,9 +2390,9 @@
    },
    {
     "name": "Advanced",
-    "usd": null,
+    "usd": 549,
     "unit": "mo",
-    "note": "contact_sales"
+    "annual_usd": 455.67
    },
    {
     "name": "Enterprise",
@@ -2431,6 +2431,51 @@
     "usd": 359,
     "unit": "mo",
     "annual_usd": 299
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "krea-ai",
+  "source_url": "https://www.krea.ai/pricing",
+  "checked": "2026-12-03",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Basic",
+    "usd": 9,
+    "unit": "mo",
+    "annual_usd": 5.25
+   },
+   {
+    "name": "Pro",
+    "usd": 35,
+    "unit": "mo",
+    "annual_usd": 21
+   },
+   {
+    "name": "Max",
+    "usd": 70,
+    "unit": "mo",
+    "annual_usd": 42,
+    "from": true
+   },
+   {
+    "name": "Business",
+    "usd": 50,
+    "unit": "mo",
+    "annual_usd": 40,
+    "from": true
    },
    {
     "name": "Enterprise",
