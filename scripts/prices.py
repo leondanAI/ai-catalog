@@ -3,7 +3,7 @@
 
 Черновик: scripts/drafts/prices/prices.json — массив
   {slug, source_url, checked: "YYYY-MM-DD", plans: [...], history: [...]}
-plans:   {name, usd (число | null), unit: mo | user_mo | usage, annual_usd?, from?, cur?, usage?, note?}
+plans:   {name, usd (число | null), unit: mo | user_mo | sec | mtok | usage, annual_usd?, from?, cur?, usage?, note?}
          note — одно из NOTES; названия тарифов латиницей, как у вендора.
 history: {date, plan, old, new, source_url} — только изменения у вендора с датой
          и ссылкой на первоисточник (не наши правки карточек).
@@ -23,7 +23,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DRAFT = os.path.join(HERE, 'drafts', 'prices', 'prices.json')
-UNITS = {'mo', 'user_mo', 'usage'}
+UNITS = {'mo', 'user_mo', 'sec', 'mtok', 'usage'}   # sec — секунда видео, mtok — 1 млн токенов API
 NOTES = {'annual_only', 'monthly_only', 'contact_sales', 'min_seats', 'student'}
 DATE = re.compile(r'^20\d\d-\d\d-\d\d$')
 LATIN = re.compile(r'^[\x20-\x7eÀ-ɏ’]+$')

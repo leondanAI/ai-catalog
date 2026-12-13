@@ -166,11 +166,13 @@ all category links (footer, breadcrumbs, homepage tiles) point to `/best/`.
 
 ### 10. pricing (PK: slug) — page «AI subscription prices» (/ai-pricing.html)
 One row per tool, not per language (prices are the same everywhere): `plans` JSONB
-[{name, usd, unit: mo|user_mo|usage, annual_usd?, from?, cur?, usage?, note?}], `history`
+[{name, usd, unit: mo|user_mo|sec|mtok|usage, annual_usd?, from?, cur?, usage?, note?}], `history`
 JSONB [{date, plan, old, new, source_url}] — only vendor changes with the vendor's date and
 link, never our own corrections; `source_url` (vendor pricing page), `checked`, `sort`.
 Source of truth: `scripts/drafts/prices/prices.json` → `scripts/prices.py sql` → run_sql →
 `generate-prices-page.py`. Tool pages and /best/ pages link to it (`scripts/prices_links.py`).
+`prices_links.offer_price` also feeds schema.org `offers` on tool and comparison pages: after a price change rerun
+`generate-pages.py`, `generate-lang-tool-pages.py`, `generate-compare-pages.py`.
 
 ### 7. toolbox (10 utilities)
 IDs: token-counter, json-formatter, case-converter, text-diff, word-counter, regex-tester, csv-json, markdown-preview, password-generator, base64

@@ -12,6 +12,7 @@ import os, re, json, html as _html, hashlib, socket, time
 import urllib.request, urllib.parse, urllib.error
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import prices_links
 from nav_i18n import bake as bake_nav
 
 ROOT     = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
@@ -811,27 +812,12 @@ def comparison_table_html(a, b, lang):
         f'</div></td></tr></thead><tbody>{rows_html_with_rating}</tbody></table></div>'
     )
 
-# Verified starting price (USD/month) for paid tools without a price in `users`.
-# Fill with real, checked prices only; unlisted paid tools omit offers rather
-# than guess. Keep in sync with generate-lang-tool-pages.py / generate-pages.py.
-PAID_PRICES = {
-    # 'beautiful-ai': '12',
-}
-
 def _sw_app_schema(t):
     """SoftwareApplication node enriched with a verified offer + editorial review
     so it satisfies Google's Software App rich-result requirements."""
     node = {"@type": "SoftwareApplication", "name": t.get('name'), "url": t.get('url')}
-    badge = t.get('badge')
-    price = None
-    if badge in ('free', 'freemium'):
-        price = "0"
-    elif badge == 'paid':
-        m = re.search(r'\$([0-9]+(?:\.[0-9]{1,2})?)', t.get('users') or '')
-        if m:
-            price = m.group(1)
-        elif t.get('slug') in PAID_PRICES:
-            price = PAID_PRICES[t['slug']]
+    # 0 у бесплатных, у платных цена из таблицы pricing.
+    price = prices_links.offer_price(t.get('slug'), t.get('badge'), t.get('users'))
     if price is not None:
         node["offers"] = {"@type": "Offer", "price": price, "priceCurrency": "USD"}
     try:

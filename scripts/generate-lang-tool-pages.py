@@ -243,15 +243,6 @@ RTL_LANGS = {'he'}
 
 ACTIVE_NON_EN_LANGS = ['es', 'de', 'ru', 'ua', 'he', 'fr', 'pt']
 
-# Verified starting price (USD/month) for paid tools whose `users` field carries
-# no price. Fill with real, checked prices only — a paid tool left out of this map
-# simply omits schema `offers` rather than assert a guessed price.
-# Needed: beautiful-ai, clearscope, copy-ai, frase, jasper, motion, surferseo,
-#         synthesis, tableau-ai, tickeron
-PAID_PRICES = {
-    # 'beautiful-ai': '12',
-}
-
 def sb_get(path):
     req = urllib.request.Request(
         f'{SB_URL}/rest/v1/{path}',
@@ -611,18 +602,8 @@ def render_page(tool, all_tools, lang, L, trans, ratings):
         f'"reviewRating":{{"@type":"Rating","ratingValue":"{_ed}","bestRating":"5","worstRating":"1"}}}}'
     ) if _ed > 0 else ''
 
-    # Offer — free tier (price 0) for free/freemium; a verified starting price for
-    # paid tools (parsed from the maintained `users` string, else PAID_PRICES).
-    # Paid tools without a verified price omit offers rather than guess.
-    _price = None
-    if badge in ('free', 'freemium'):
-        _price = '0'
-    elif badge == 'paid':
-        _m = re.search(r'\$([0-9]+(?:\.[0-9]{1,2})?)', users or '')
-        if _m:
-            _price = _m.group(1)
-        elif slug in PAID_PRICES:
-            _price = PAID_PRICES[slug]
+    # Offer: 0 у бесплатных, у платных цена из таблицы pricing (prices_links.offer_price).
+    _price = prices_links.offer_price(slug, badge, users)
     jsonld_offer = (
         f',"offers":{{"@type":"Offer","price":"{_price}","priceCurrency":"USD"}}'
     ) if _price is not None else ''

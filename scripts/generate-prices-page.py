@@ -47,7 +47,7 @@ UI = {
         checked='Last checked {date}', changes_h='Recent price changes', more_changes='Earlier changes',
         ch_new='{tool}: new plan {plan}, {new}', ch_gone='{tool}: plan {plan} removed (was {old})', ch_price='{tool} {plan}: {old} → {new}',
         src='source', th_tool='Tool', th_plan='Plan', th_price='Price', th_year='Billed yearly',
-        free='Free', from_='from {p}', mo='/mo', user_mo='/user/mo', custom='Custom pricing',
+        free='Free', from_='from {p}', mo='/mo', user_mo='/user/mo', sec='/sec', mtok='/1M tokens', custom='Custom pricing',
         notes=dict(annual_only='billed yearly only', monthly_only='monthly only', min_seats='minimum seats', student='students'),
         official='Official pricing ↗', checked_on='checked {date}', jump='Jump to',
         cite_h='Using these prices', cite_p='You can quote this table in articles, posts and research. Please link to this page as the source:',
@@ -64,7 +64,7 @@ UI = {
         checked='Проверено {date}', changes_h='Последние изменения цен', more_changes='Более ранние изменения',
         ch_new='{tool}: новый тариф {plan}, {new}', ch_gone='{tool}: тариф {plan} убран (был {old})', ch_price='{tool} {plan}: {old} → {new}',
         src='источник', th_tool='Инструмент', th_plan='Тариф', th_price='Цена', th_year='При оплате за год',
-        free='Бесплатно', from_='от {p}', mo='/мес', user_mo='/польз./мес', custom='Цена по запросу',
+        free='Бесплатно', from_='от {p}', mo='/мес', user_mo='/польз./мес', sec='/сек', mtok='/1 млн токенов', custom='Цена по запросу',
         notes=dict(annual_only='только оплата за год', monthly_only='только помесячно', min_seats='есть минимум мест', student='для студентов'),
         official='Цены на сайте ↗', checked_on='проверено {date}', jump='Перейти к разделу',
         cite_h='Как использовать эти цены', cite_p='Таблицу можно цитировать в статьях, постах и исследованиях. Пожалуйста, указывайте ссылку на эту страницу как на источник:',
@@ -81,7 +81,7 @@ UI = {
         checked='Перевірено {date}', changes_h='Останні зміни цін', more_changes='Раніші зміни',
         ch_new='{tool}: новий тариф {plan}, {new}', ch_gone='{tool}: тариф {plan} прибрано (був {old})', ch_price='{tool} {plan}: {old} → {new}',
         src='джерело', th_tool='Інструмент', th_plan='Тариф', th_price='Ціна', th_year='При оплаті за рік',
-        free='Безкоштовно', from_='від {p}', mo='/міс', user_mo='/корист./міс', custom='Ціна за запитом',
+        free='Безкоштовно', from_='від {p}', mo='/міс', user_mo='/корист./міс', sec='/с', mtok='/1 млн токенів', custom='Ціна за запитом',
         notes=dict(annual_only='лише оплата за рік', monthly_only='лише помісячно', min_seats='є мінімум місць', student='для студентів'),
         official='Ціни на сайті ↗', checked_on='перевірено {date}', jump='Перейти до розділу',
         cite_h='Як використовувати ці ціни', cite_p='Таблицю можна цитувати в статтях, дописах і дослідженнях. Будь ласка, вказуйте посилання на цю сторінку як на джерело:',
@@ -98,7 +98,7 @@ UI = {
         checked='Verificado el {date}', changes_h='Cambios de precio recientes', more_changes='Cambios anteriores',
         ch_new='{tool}: nuevo plan {plan}, {new}', ch_gone='{tool}: se retira el plan {plan} (costaba {old})', ch_price='{tool} {plan}: {old} → {new}',
         src='fuente', th_tool='Herramienta', th_plan='Plan', th_price='Precio', th_year='Pago anual',
-        free='Gratis', from_='desde {p}', mo='/mes', user_mo='/usuario/mes', custom='Precio a consultar',
+        free='Gratis', from_='desde {p}', mo='/mes', user_mo='/usuario/mes', sec='/s', mtok='/1 M de tokens', custom='Precio a consultar',
         notes=dict(annual_only='solo pago anual', monthly_only='solo mensual', min_seats='mínimo de usuarios', student='estudiantes'),
         official='Precios oficiales ↗', checked_on='verificado el {date}', jump='Ir a',
         cite_h='Cómo usar estos precios', cite_p='Puedes citar esta tabla en artículos, publicaciones e investigaciones. Enlaza esta página como fuente:',
@@ -115,7 +115,7 @@ UI = {
         checked='Geprüft am {date}', changes_h='Aktuelle Preisänderungen', more_changes='Frühere Änderungen',
         ch_new='{tool}: neuer Tarif {plan}, {new}', ch_gone='{tool}: Tarif {plan} entfällt (vorher {old})', ch_price='{tool} {plan}: {old} → {new}',
         src='Quelle', th_tool='Tool', th_plan='Tarif', th_price='Preis', th_year='Bei jährlicher Zahlung',
-        free='Kostenlos', from_='ab {p}', mo='/Monat', user_mo='/Nutzer/Monat', custom='Preis auf Anfrage',
+        free='Kostenlos', from_='ab {p}', mo='/Monat', user_mo='/Nutzer/Monat', sec='/Sek.', mtok='/1 Mio. Tokens', custom='Preis auf Anfrage',
         notes=dict(annual_only='nur jährlich', monthly_only='nur monatlich', min_seats='Mindestanzahl Nutzer', student='für Studierende'),
         official='Offizielle Preise ↗', checked_on='geprüft am {date}', jump='Springen zu',
         cite_h='Diese Preise verwenden', cite_p='Du kannst diese Tabelle in Artikeln, Beiträgen und Analysen zitieren. Bitte verlinke diese Seite als Quelle:',
@@ -132,7 +132,7 @@ UI = {
         checked='Vérifié le {date}', changes_h='Derniers changements de prix', more_changes='Changements plus anciens',
         ch_new='{tool} : nouvelle offre {plan}, {new}', ch_gone='{tool} : offre {plan} supprimée (était à {old})', ch_price='{tool} {plan} : {old} → {new}',
         src='source', th_tool='Outil', th_plan='Offre', th_price='Prix', th_year='Paiement annuel',
-        free='Gratuit', from_='à partir de {p}', mo='/mois', user_mo='/utilisateur/mois', custom='Sur devis',
+        free='Gratuit', from_='à partir de {p}', mo='/mois', user_mo='/utilisateur/mois', sec='/s', mtok='/1 M de tokens', custom='Sur devis',
         notes=dict(annual_only='paiement annuel uniquement', monthly_only='mensuel uniquement', min_seats="nombre minimum d'utilisateurs", student='étudiants'),
         official='Tarifs officiels ↗', checked_on='vérifié le {date}', jump='Aller à',
         cite_h='Utiliser ces prix', cite_p='Vous pouvez citer ce tableau dans vos articles, publications et études. Merci de mettre un lien vers cette page comme source :',
@@ -149,7 +149,7 @@ UI = {
         checked='Conferido em {date}', changes_h='Mudanças de preço recentes', more_changes='Mudanças anteriores',
         ch_new='{tool}: novo plano {plan}, {new}', ch_gone='{tool}: plano {plan} removido (custava {old})', ch_price='{tool} {plan}: {old} → {new}',
         src='fonte', th_tool='Ferramenta', th_plan='Plano', th_price='Preço', th_year='Pagamento anual',
-        free='Grátis', from_='a partir de {p}', mo='/mês', user_mo='/usuário/mês', custom='Preço sob consulta',
+        free='Grátis', from_='a partir de {p}', mo='/mês', user_mo='/usuário/mês', sec='/s', mtok='/1 M de tokens', custom='Preço sob consulta',
         notes=dict(annual_only='só pagamento anual', monthly_only='só mensal', min_seats='mínimo de usuários', student='estudantes'),
         official='Preços oficiais ↗', checked_on='conferido em {date}', jump='Ir para',
         cite_h='Como usar estes preços', cite_p='Você pode citar esta tabela em artigos, posts e pesquisas. Coloque um link para esta página como fonte:',
@@ -166,7 +166,7 @@ UI = {
         checked='נבדק ב־{date}', changes_h='שינויי מחיר אחרונים', more_changes='שינויים קודמים',
         ch_new='{tool}: תוכנית חדשה {plan}, {new}', ch_gone='{tool}: התוכנית {plan} הוסרה (עלתה {old})', ch_price='{tool} {plan}: {old} ← {new}',
         src='מקור', th_tool='כלי', th_plan='תוכנית', th_price='מחיר', th_year='בתשלום שנתי',
-        free='חינם', from_='החל מ־{p}', mo='/חודש', user_mo='/משתמש/חודש', custom='מחיר לפי פנייה',
+        free='חינם', from_='החל מ־{p}', mo='/חודש', user_mo='/משתמש/חודש', sec='/שנייה', mtok='/מיליון טוקנים', custom='מחיר לפי פנייה',
         notes=dict(annual_only='תשלום שנתי בלבד', monthly_only='חודשי בלבד', min_seats='מינימום משתמשים', student='לסטודנטים'),
         official='מחירים רשמיים ↗', checked_on='נבדק ב־{date}', jump='מעבר אל',
         cite_h='שימוש במחירים האלה', cite_p='אפשר לצטט את הטבלה בכתבות, בפוסטים ובמחקרים. נשמח לקישור לעמוד הזה כמקור:',
@@ -235,7 +235,7 @@ def price(p, u, compact=False):
         return u['custom']
     if p['usd'] == 0:
         return u['free']
-    s = money(p['usd'], p.get('cur')) + u['user_mo' if p['unit'] == 'user_mo' else 'mo']
+    s = money(p['usd'], p.get('cur')) + u[p['unit']]
     return u['from_'].format(p=s) if p.get('from') else s
 
 
@@ -243,7 +243,7 @@ def yearly(p, u):
     a = p.get('annual_usd')
     if a is None or p.get('usd') in (None, 0):
         return ''
-    return money(a, p.get('cur')) + u['user_mo' if p['unit'] == 'user_mo' else 'mo']
+    return money(a, p.get('cur')) + u[p['unit']]
 
 
 def loc(s, u):

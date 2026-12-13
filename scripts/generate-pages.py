@@ -8,16 +8,6 @@ import urllib.request, json, os, re
 import ai_for_links
 import prices_links
 
-# Verified starting price (USD/month) for paid tools whose `users` field carries
-# no price. Fill with real, checked prices only; a paid tool left out simply
-# omits schema `offers` rather than assert a guessed price. Keep in sync with the
-# same map in generate-lang-tool-pages.py.
-# Needed: beautiful-ai, clearscope, copy-ai, frase, jasper, motion, surferseo,
-#         synthesis, tableau-ai, tickeron
-PAID_PRICES = {
-    # 'beautiful-ai': '12',
-}
-
 # Load SEO overrides — unified from all 3 source files
 def _load_seo_overrides():
     base = os.path.dirname(__file__)
@@ -315,18 +305,8 @@ def build_jsonld(name, desc, url, badge, slug, rating_data, last_updated='', use
             "url": "https://aitoolfit.ai"
         }
     }
-    # Offer: free tier (0) for free/freemium; a verified price for paid (parsed
-    # from the maintained `users` string, else PAID_PRICES). Never assert an
-    # empty or guessed price — paid tools without one simply omit offers.
-    price = None
-    if badge in ('free', 'freemium'):
-        price = "0"
-    elif badge == 'paid':
-        m = re.search(r'\$([0-9]+(?:\.[0-9]{1,2})?)', users or '')
-        if m:
-            price = m.group(1)
-        elif slug in PAID_PRICES:
-            price = PAID_PRICES[slug]
+    # Offer: 0 у бесплатных, у платных цена из таблицы pricing (prices_links.offer_price).
+    price = prices_links.offer_price(slug, badge, users)
     if price is not None:
         schema["offers"] = {"@type": "Offer", "price": price, "priceCurrency": "USD"}
     if rating_data and slug in rating_data:
