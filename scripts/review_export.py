@@ -10,7 +10,7 @@
           <папка>/cards/src_cmp_<slug>.json   {comparison_slug: {lang: {поля}}}
           <папка>/cards/src_seo_<slug>.json   [{file, lang, title, meta}] — записи
           из scripts/seo_*.json (на сайте берётся первый файл, где есть slug:
-          seo_missing_tools.json → seo_all_languages.json → seo_fr_pt.json).
+          seo_all_languages.json → seo_fr_pt.json → seo_missing_tools.json).
 
 Правки потом пишутся в <папка>/patches/ (см. .claude/commands/review-cards.md)
 и превращаются в SQL через scripts/card_patches_sql.py.
@@ -25,7 +25,7 @@ TOOL_FIELDS = ['name', 'url', 'badge', 'users', 'best_for', 'description', 'desc
                'pros', 'cons', 'choose_if', 'faq', 'also_consider']
 CMP_FIELDS = ['tool_a', 'tool_b', 'tool_a_slug', 'tool_b_slug', 'title', 'meta_desc', 'intro',
               'table_data', 'best_a', 'best_b', 'verdict_a', 'verdict_b', 'choose_a', 'choose_b', 'faq']
-SEO_FILES = ['seo_missing_tools.json', 'seo_all_languages.json', 'seo_fr_pt.json']
+SEO_FILES = ['seo_all_languages.json', 'seo_fr_pt.json', 'seo_missing_tools.json']
 
 
 def plain(v):

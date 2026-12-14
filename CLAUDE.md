@@ -86,7 +86,7 @@ indexed like any other text.
 **A tool's facts live in five places, not one.** When a version, name or price
 changes, check all of them:
 1. `tools` table — card fields above.
-2. `scripts/seo_missing_tools.json`, `seo_all_languages.json`, `seo_fr_pt.json` —
+2. `scripts/seo_all_languages.json` (then `seo_fr_pt.json`, `seo_missing_tools.json`) —
    `<title>` and meta description per tool and language. The first file that has
    the slug wins.
 3. `comparisons` table — `tool_a`/`tool_b` display names, `choose_a`/`choose_b`,
