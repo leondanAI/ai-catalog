@@ -424,7 +424,7 @@ async function tfFind() {
     if (!res.ok || data.error) throw new Error(data.detail || data.error || 'Server error');
     tfRender(data);
     // Главная метрика проекта. Текст запроса в GA не уходит — только длина.
-    if (window.gtag) gtag('event', 'prompt_submit', { lang: document.documentElement.lang || 'en', task_length: task.length, source: window.tfSource || 'home' });
+    if (window.gtag) gtag('event', 'prompt_submit', { lang: document.documentElement.lang || 'en', task_length: task.length, form_location: window.tfSource || 'home' }); // не «source»: GA4 принимает его за источник визита
   } catch(err) {
     if (window.gtag) gtag('event', 'prompt_error', { lang: document.documentElement.lang || 'en' });
     errBox.textContent = t('ui.errGeneric') + ': ' + err.message;

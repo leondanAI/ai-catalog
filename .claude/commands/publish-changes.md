@@ -13,7 +13,7 @@
 | Сравнение | `generate-compare-pages.py` |
 | Страница «ИИ для…» | `generate-ai-for-pages.py` |
 | Текст категории (`categories`) | `scripts/categories.py sql` → run_sql → `generate-category-pages.py` |
-| Шаблон (index/news/directory/compare.html, css, js) | `generate-lang-pages.py`, затем `generate-static-content.py`, `generate-news-snapshot.py` |
+| Шаблон (index/news/directory/compare.html, css, js) | `generate-lang-pages.py`, затем `generate-static-content.py`, `generate-news-snapshot.py`, `generate-ai-for-pages.py` (блок на главной), `generate-redirects.py` |
 | Много всего / не уверен | `python3 scripts/sync.py` (все шаги по порядку, ~22 мин) |
 
 **После `generate-pages.py` / `generate-lang-tool-pages.py` / `generate-compare-pages.py` всегда

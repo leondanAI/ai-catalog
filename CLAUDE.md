@@ -198,6 +198,8 @@ Supabase by `scripts/sync.py`. Pages do not re-fetch or re-draw content in
 the browser. Only interactive features talk to the DB at runtime: the AI
 finder (worker), `compare.html?a=&b=` (any pair), comments and ratings,
 newsletter signup, click tracking.
+GA4 event parameters must not be named `source`, `medium`, `campaign`, `term` or
+`content`: GA4 reads them as the traffic source of the visit.
 
 **Rule: after ANY content change in the DB, rebuild the affected pages in the
 same session, then deploy and verify.** Content changes about once a week and
@@ -215,7 +217,7 @@ GitHub Action `Rebuild site from database` exists only as a manual fallback.
 | News (new or edited) | `generate-news-pages.py`, `generate-news-snapshot.py` (news lists + homepage block) |
 | Comparison content | `generate-compare-pages.py` |
 | Comment approved or unapproved (`aggregateRating` is embedded at build time) | `generate-pages.py`, `generate-lang-tool-pages.py` |
-| Templates (`index.html`, `news.html`, …) | `generate-lang-pages.py`, then `generate-static-content.py`, `generate-news-snapshot.py` |
+| Templates (`index.html`, `news.html`, …) | `generate-lang-pages.py`, then `generate-static-content.py`, `generate-news-snapshot.py`, `generate-ai-for-pages.py` (homepage block), `generate-redirects.py` (the first script overwrites both) |
 | Unsure / many things | `python3 scripts/sync.py` (all steps, ~22 min) |
 
 **Indexing rules (2026-11-26).** Google crawls ~36 pages/day, 98% of it refresh,
