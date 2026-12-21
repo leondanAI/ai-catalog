@@ -342,7 +342,7 @@
  {
   "slug": "microsoft-copilot",
   "source_url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
-  "checked": "2026-12-17",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Microsoft 365 Personal",
@@ -667,7 +667,7 @@
  {
   "slug": "replit",
   "source_url": "https://replit.com/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Core",
@@ -694,7 +694,7 @@
  {
   "slug": "opencode",
   "source_url": "https://opencode.ai/docs/go/",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "OpenCode",
@@ -704,18 +704,19 @@
    {
     "name": "Go",
     "usd": 10,
-    "unit": "mo"
+    "unit": "mo",
+    "annual_usd": 9
    },
    {
     "name": "Go Plus",
     "usd": 40,
-    "unit": "mo"
+    "unit": "mo",
+    "annual_usd": 36
    },
    {
     "name": "Go Teams",
     "usd": 20,
-    "unit": "user_mo",
-    "note": "min_seats"
+    "unit": "user_mo"
    },
    {
     "name": "Enterprise",
@@ -854,7 +855,7 @@
  {
   "slug": "manus",
   "source_url": "https://manus.im/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -975,7 +976,7 @@
  {
   "slug": "lindy",
   "source_url": "https://www.lindy.ai/pricing",
-  "checked": "2026-12-17",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -1052,7 +1053,7 @@
  {
   "slug": "leonardo-ai",
   "source_url": "https://leonardo.ai/pricing",
-  "checked": "2026-12-07",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -1146,7 +1147,7 @@
  {
   "slug": "ideogram",
   "source_url": "https://ideogram.ai/pricing/",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Plus",
@@ -1185,7 +1186,7 @@
  {
   "slug": "recraft-ai",
   "source_url": "https://www.recraft.ai/pricing",
-  "checked": "2026-12-17",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -1258,7 +1259,7 @@
  {
   "slug": "higgsfield",
   "source_url": "https://higgsfield.ai/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -1331,7 +1332,7 @@
  {
   "slug": "heygen",
   "source_url": "https://www.heygen.com/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -1369,7 +1370,7 @@
  {
   "slug": "synthesia",
   "source_url": "https://www.synthesia.io/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Basic",
@@ -1416,7 +1417,7 @@
  {
   "slug": "runway",
   "source_url": "https://runway.com/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -1468,7 +1469,7 @@
  {
   "slug": "luma-ai",
   "source_url": "https://lumalabs.ai/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Plus",
@@ -1593,7 +1594,7 @@
  {
   "slug": "suno",
   "source_url": "https://suno.com/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -1624,7 +1625,7 @@
  {
   "slug": "descript",
   "source_url": "https://www.descript.com/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -1661,7 +1662,7 @@
  {
   "slug": "speechify",
   "source_url": "https://speechify.com/pricing/",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -1753,7 +1754,7 @@
  {
   "slug": "canva-ai",
   "source_url": "https://www.canva.com/pricing/",
-  "checked": "2026-12-07",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -2038,7 +2039,7 @@
  {
   "slug": "jasper",
   "source_url": "https://www.jasper.ai/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Pro",
@@ -2058,22 +2059,22 @@
  {
   "slug": "writesonic",
   "source_url": "https://writesonic.com/pricing",
-  "checked": "2026-12-13",
+  "checked": "2026-12-21",
   "plans": [
    {
-    "name": "Starter",
+    "name": "Essentials",
     "usd": 99,
     "unit": "mo",
     "annual_usd": 79
    },
    {
-    "name": "Basic",
+    "name": "Pro",
     "usd": 249,
     "unit": "mo",
     "annual_usd": 199
    },
    {
-    "name": "Growth",
+    "name": "Scale",
     "usd": 499,
     "unit": "mo",
     "annual_usd": 399
@@ -2316,7 +2317,7 @@
  {
   "slug": "beautiful-ai",
   "source_url": "https://www.beautiful.ai/pricing",
-  "checked": "2026-12-13",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Pro",
@@ -2336,7 +2337,7 @@
  {
   "slug": "consensus",
   "source_url": "https://consensus.app/pricing/",
-  "checked": "2026-12-07",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -2525,7 +2526,7 @@
  {
   "slug": "base44",
   "source_url": "https://base44.com/pricing",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Free",
@@ -2694,7 +2695,7 @@
  {
   "slug": "copy-ai",
   "source_url": "https://www.copy.ai/prices",
-  "checked": "2026-12-13",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Chat",
@@ -2834,7 +2835,7 @@
  {
   "slug": "clearscope",
   "source_url": "https://www.clearscope.io/pricing",
-  "checked": "2026-12-13",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Essentials",
@@ -2858,7 +2859,7 @@
  {
   "slug": "coursera-coach",
   "source_url": "https://www.coursera.org/courseraplus",
-  "checked": "2026-12-13",
+  "checked": "2026-12-21",
   "plans": [
    {
     "name": "Coursera Plus",
