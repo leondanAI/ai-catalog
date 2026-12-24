@@ -623,27 +623,38 @@ def pick_cat_desc(slug, cat, lang, a_name, b_name, a=None):
     return raw[:157] + '...' if len(raw) > 160 else raw
 
 # ── HTTP / data ───────────────────────────────────────────────────────────────
+_BULK = {}
+
+def sb_bulk(table, lang, select):
+    """Все строки таблицы на одном языке одним запросом: {slug: строка}.
+
+    Раньше каждая страница делала по 3 запроса (1 000 страниц — 15–20 минут).
+    Ошибка сети после 4 попыток останавливает сборку: страница без вердикта и
+    FAQ хуже, чем несобранная.
+    """
+    if (table, lang) not in _BULK:
+        qs = urllib.parse.urlencode({'lang': f'eq.{lang}', 'select': select, 'limit': 1000})
+        req = urllib.request.Request(
+            f'{SB_URL}/rest/v1/{table}?{qs}',
+            headers={'apikey': SB_ANON, 'Authorization': f'Bearer {SB_ANON}'}
+        )
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    rows = json.load(resp)
+                break
+            except (urllib.error.URLError, socket.timeout, TimeoutError):
+                if attempt == 3:
+                    raise
+                time.sleep(1.5 * (attempt + 1))
+        _BULK[table, lang] = {r['slug']: r for r in rows}
+    return _BULK[table, lang]
+
 def sb_get(slug, lang):
-    """Fetch a single tool by slug+lang from Supabase. Returns dict or None."""
-    qs = urllib.parse.urlencode({
-        'slug': f'eq.{slug}',
-        'lang': f'eq.{lang}',
-        'select': 'slug,name,description,best_for,pros,cons,badge,url,domain,users,rating,last_updated',
-    })
-    req = urllib.request.Request(
-        f'{SB_URL}/rest/v1/tools?{qs}',
-        headers={'apikey': SB_ANON, 'Authorization': f'Bearer {SB_ANON}'}
-    )
-    last_err = None
-    for attempt in range(4):
-        try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                rows = json.load(resp)
-            return rows[0] if rows else None
-        except (urllib.error.URLError, socket.timeout, TimeoutError) as e:
-            last_err = e
-            time.sleep(1.5 * (attempt + 1))
-    raise last_err
+    """A single tool by slug+lang. Returns dict or None."""
+    row = sb_bulk('tools', lang,
+                  'slug,name,description,best_for,pros,cons,badge,url,domain,users,rating,last_updated').get(slug)
+    return dict(row) if row else None
 
 def fetch_tool(slug, lang):
     """Fetch with EN fallback if requested lang has no row."""
@@ -653,24 +664,11 @@ def fetch_tool(slug, lang):
     return row
 
 def fetch_comparison(slug, lang):
-    """Fetch verdict + FAQ from comparisons table. Falls back to EN."""
+    """Verdict + FAQ from comparisons table. Falls back to EN."""
     for l in ([lang] if lang == 'en' else [lang, 'en']):
-        qs = urllib.parse.urlencode({
-            'slug': f'eq.{slug}',
-            'lang': f'eq.{l}',
-            'select': 'choose_a,choose_b,faq',
-        })
-        req = urllib.request.Request(
-            f'{SB_URL}/rest/v1/comparisons?{qs}',
-            headers={'apikey': SB_ANON, 'Authorization': f'Bearer {SB_ANON}'}
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=10) as resp:
-                rows = json.load(resp)
-            if rows and (rows[0].get('choose_a') or rows[0].get('faq')):
-                return rows[0]
-        except Exception:
-            pass
+        row = sb_bulk('comparisons', l, 'slug,choose_a,choose_b,faq').get(slug)
+        if row and (row.get('choose_a') or row.get('faq')):
+            return dict(row)
     return None
 
 def build_verdict_faq_html(comp, a_name, b_name, lang='en', L=None):
