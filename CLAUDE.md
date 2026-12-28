@@ -52,7 +52,9 @@ Site runs in 8 active languages. Every content update MUST be applied to ALL 8:
 ## Supabase Database — 10 tables
 
 ### 1. tools (PK: slug + lang)
-~115 tools × 8 languages = ~920 rows
+134 tools × 8 languages (Dec 2026), 17 categories. What stays: the strongest in each category by
+number of users and by user reviews — reasons, numbers and the reserve list are in
+`scripts/category_order.md`. Full review once a quarter (last: 2026-12-28).
 
 | Field | Type | Notes |
 |---|---|---|
@@ -209,7 +211,9 @@ GitHub Action `Rebuild site from database` exists only as a manual fallback.
 | Changed | Run |
 |---|---|
 | Tool card (any field) | `generate-pages.py`, `generate-lang-tool-pages.py`, `gen_data_js.py`, `generate-lang-pages.py`, `generate-static-content.py`, `generate-compare-pages.py` (comparisons embed tool data), `generate-ai-for-pages.py` (AI for… pages embed tool data), `generate-category-pages.py` |
-| Tool unpublished | the above + `generate-retired-pages.py` |
+| New tools / comparisons | JSON in a folder → `scripts/import_cards.py <folder> <file>.sql --seo --prices` → run_sql; add slugs to `category_order.json` and pairs to `COMPARISONS` first |
+| Tool unpublished | the above + `generate-retired-pages.py` (service closed → `ALTS`; service works but we dropped it → `DROPPED`, the text then says it is our choice, not a shutdown) |
+| New category | `cat.<slug>` in `js/i18n.js`, empty block in `js/data.js`, `category_order.json`, `categories.py` ORDER, and the category lists in `generate-pages.py`, `generate-lang-tool-pages.py`, `generate-prices-page.py`, `generate-static-content.py`, `generate-compare-pages.py` |
 | A page/URL removed (comparison, utility, language) | add it to `MOVED` in `generate-redirects.py` (redirect stub, so Google gets no 404) |
 | AI for… page (new or edited) | `scripts/ai_for.py draft/translate/sql` → run_sql → `generate-ai-for-pages.py` |
 | Prices (/ai-pricing.html) | edit `scripts/drafts/prices/prices.json` → `scripts/prices.py sql` → run_sql → `generate-prices-page.py` (+ `generate-pages.py`, `generate-lang-tool-pages.py`, `generate-category-pages.py` if a tool was added or removed) |
