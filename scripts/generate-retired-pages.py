@@ -32,7 +32,7 @@ SKIP = {'recraft'}   # дубль, у него переход на recraft-ai (R
 ALTS = {
     'playht': ['elevenlabs', 'murf-ai', 'speechify'],     # озвучка текста
     'rows':   ['julius-ai', 'looker-studio', 'hex'],       # таблицы и анализ данных без кода
-    'obviously-ai': ['julius-ai', 'akkio', 'hex'],         # аналитика и прогнозы без кода
+    'obviously-ai': ['julius-ai', 'power-bi', 'hex'],        # аналитика и прогнозы без кода
     # remove.bg закрывается 1 декабря 2026: фон удаляют Photoroom (крупнейший специализированный),
     # Canva (туда переезжает сам remove.bg) и Recraft (бесплатный инструмент, API $0.01)
     'remove-bg': ['photoroom', 'canva-ai', 'recraft-ai'],
@@ -81,6 +81,63 @@ T = {
                review='Ler análise', find='Encontre uma ferramenta para sua tarefa', home='Início', dir='Diretório IA', aifor='IA para…', news='Notícias', cmp='Comparar'),
 }
 
+# Сняты по нашему решению (обзор 2026-12-28: мало пользователей или слабые отзывы), сервисы
+# при этом работают. Писать про них «закрыт» — неправда, поэтому у них свой текст DROPPED_T
+# и свои альтернативы. Новый снятый, но живой сервис добавлять сюда.
+DROPPED = {
+    'aider': ['claude-code', 'opencode', 'cline'],
+    'autogpt': ['n8n', 'manus', 'make'],
+    'relevance-ai': ['n8n', 'lindy', 'microsoft-copilot-studio'],
+    'uizard': ['google-stitch', 'figma-ai', 'uxpilot'],
+    'relume': ['webflow', 'framer-ai', 'figma-ai'],
+    'pika': ['kling-ai', 'higgsfield', 'runway'],
+    'luma-ai': ['kling-ai', 'google-veo-3', 'runway'],
+    'udio': ['suno', 'google-flow-music', 'elevenlabs'],
+    'humata': ['notebooklm', 'scispace', 'chatgpt'],
+    'motion': ['reclaim-ai', 'clickup', 'notion-ai'],
+    'clearscope': ['semrush', 'ahrefs', 'surferseo'],
+    'frase': ['semrush', 'ahrefs', 'surferseo'],
+    'copy-ai': ['jasper', 'claude', 'chatgpt'],
+    'akkio': ['julius-ai', 'power-bi', 'hex'],
+    'tickeron': ['tradingview', 'seeking-alpha', 'tipranks'],
+    'synthesis': ['khanmigo', 'photomath', 'duolingo-max'],
+    'youlearn': ['notebooklm', 'quizlet', 'khanmigo'],
+}
+DROPPED_T = {
+    'en': dict(title='{n} alternatives in 2026: 3 stronger tools',
+               desc='Looking at {n}? Compare 3 AI tools for the same tasks that we chose by number of users and reviews, with verified pricing.',
+               h1='{n} alternatives',
+               sub='We removed {n} from the AItoolFit catalog in our December 2026 review. This is our editorial choice, not news of a shutdown: we keep only the strongest tools in each category by number of users and reviews. For the same tasks, start with these:'),
+    'es': dict(title='Alternativas a {n} en 2026: 3 opciones más fuertes',
+               desc='¿Estás mirando {n}? Compara 3 herramientas de IA para las mismas tareas, elegidas por número de usuarios y reseñas, con precios verificados.',
+               h1='Alternativas a {n}',
+               sub='Retiramos {n} del catálogo de AItoolFit en nuestra revisión de diciembre de 2026. Es una decisión editorial, no un aviso de cierre: en cada categoría dejamos solo las herramientas más fuertes por usuarios y reseñas. Para las mismas tareas, empieza por estas:'),
+    'de': dict(title='{n}-Alternativen 2026: 3 stärkere Tools',
+               desc='Du schaust dir {n} an? Vergleiche 3 KI-Tools für dieselben Aufgaben, ausgewählt nach Nutzerzahl und Bewertungen, mit geprüften Preisen.',
+               h1='Alternativen zu {n}',
+               sub='Wir haben {n} bei unserer Überprüfung im Dezember 2026 aus dem AItoolFit-Katalog genommen. Das ist eine redaktionelle Entscheidung, keine Meldung über eine Einstellung: In jeder Kategorie behalten wir nur die stärksten Tools nach Nutzerzahl und Bewertungen. Für dieselben Aufgaben empfehlen wir:'),
+    'ru': dict(title='{n}: чем заменить в 2026, 3 варианта сильнее',
+               desc='Присматриваетесь к {n}? Сравните 3 ИИ-инструмента для тех же задач: выбрали по числу пользователей и отзывам, цены проверены.',
+               h1='Чем заменить {n}',
+               sub='Мы убрали {n} из каталога AItoolFit в обзоре за декабрь 2026 года. Это наше редакционное решение, а не новость о закрытии: в каждой категории мы оставляем только самые сильные инструменты по числу пользователей и отзывам. Для тех же задач начните с этих:'),
+    'ua': dict(title='{n}: чим замінити у 2026, 3 сильніші варіанти',
+               desc='Придивляєтеся до {n}? Порівняйте 3 ШІ-інструменти для тих самих завдань: обрали за кількістю користувачів і відгуками, ціни перевірені.',
+               h1='Чим замінити {n}',
+               sub='Ми прибрали {n} з каталогу AItoolFit в огляді за грудень 2026 року. Це наше редакційне рішення, а не новина про закриття: у кожній категорії ми залишаємо лише найсильніші інструменти за кількістю користувачів і відгуками. Для тих самих завдань почніть із цих:'),
+    'he': dict(title='חלופות ל-{n} ב-2026: 3 כלים חזקים יותר',
+               desc='מתעניינים ב-{n}? השוו 3 כלי AI לאותן משימות, שבחרנו לפי מספר המשתמשים והביקורות, עם מחירים מאומתים.',
+               h1='חלופות ל-{n}',
+               sub='הסרנו את {n} מהקטלוג של AItoolFit בסקירה של דצמבר 2026. זו החלטה של המערכת ולא הודעה על סגירה: בכל קטגוריה אנחנו משאירים רק את הכלים החזקים ביותר לפי מספר המשתמשים והביקורות. לאותן משימות, התחילו מאלה:'),
+    'fr': dict(title='Alternatives à {n} en 2026 : 3 outils plus solides',
+               desc="Vous regardez {n} ? Comparez 3 outils d'IA pour les mêmes tâches, choisis selon le nombre d'utilisateurs et les avis, avec des prix vérifiés.",
+               h1='Alternatives à {n}',
+               sub="Nous avons retiré {n} du catalogue AItoolFit lors de notre revue de décembre 2026. C'est un choix éditorial, pas l'annonce d'une fermeture : dans chaque catégorie, nous ne gardons que les outils les plus solides selon le nombre d'utilisateurs et les avis. Pour les mêmes tâches, commencez par ceux-ci :"),
+    'pt': dict(title='Alternativas ao {n} em 2026: 3 opções mais fortes',
+               desc='De olho no {n}? Compare 3 ferramentas de IA para as mesmas tarefas, escolhidas por número de usuários e avaliações, com preços verificados.',
+               h1='Alternativas ao {n}',
+               sub='Retiramos o {n} do catálogo AItoolFit na nossa revisão de dezembro de 2026. É uma decisão editorial, não um aviso de encerramento: em cada categoria mantemos apenas as ferramentas mais fortes em número de usuários e avaliações. Para as mesmas tarefas, comece por estas:'),
+}
+
 GA = ('<script async src="https://www.googletagmanager.com/gtag/js?id=G-WW59K11Y2Z"></script>\n'
       '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
       'gtag("js",new Date());gtag("config","G-WW59K11Y2Z");</script>')
@@ -91,7 +148,7 @@ def url(lang, path):
 
 
 def page(lang, slug, name, alts):
-    s = {k: v.replace('{n}', name) for k, v in T[lang].items()}
+    s = {k: v.replace('{n}', name) for k, v in {**T[lang], **(DROPPED_T[lang] if slug in DROPPED else {})}.items()}
     e = html.escape
     pre = '' if lang == 'en' else f'/{lang}'
     hreflang = '\n'.join(
@@ -193,7 +250,7 @@ def main():
     n = 0
     for slug, name, cat, also in retired:
         # Сначала «смотрите также» из самой карточки, затем лучшие по рейтингу в категории.
-        picks = [s for s in ALTS.get(slug, also or []) if s in live]
+        picks = [s for s in DROPPED.get(slug) or ALTS.get(slug, also or []) if s in live]
         rest = sorted((s for s, v in live.items() if v['en']['category'] == cat and s not in picks),
                       key=lambda s: (-(float(live[s]['en']['rating'] or 0)), s))
         picks = (picks + rest)[:3]

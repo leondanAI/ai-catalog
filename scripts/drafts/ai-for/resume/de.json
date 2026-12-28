@@ -1,0 +1,63 @@
+{
+ "title": "Beste KI für Lebenslauf und Anschreiben",
+ "tile": "Lebenslauf und Anschreiben erstellen",
+ "meta_desc": "Lebenslauf und Anschreiben mit KI schreiben oder verbessern: Kickresume für den schnellen Entwurf, Enhancv für Design und ChatGPT für bessere Texte.",
+ "answer": "Nimm <b>Kickresume</b>, wenn du noch keinen Lebenslauf hast und eine Vorlage mit KI-Entwurf suchst, <b>Enhancv</b>, wenn du einen gut gestalteten Lebenslauf passend zu einer bestimmten Stellenanzeige willst, und <b>ChatGPT</b>, um deine Erfahrung besser zu formulieren oder ein Anschreiben zu entwerfen.",
+ "picks": [
+  {
+   "slug": "kickresume",
+   "label": "Am schnellsten von null",
+   "why": "Du gibst eine Berufsbezeichnung ein, und Kickresume entwirft einen Lebenslauf, den du Abschnitt für Abschnitt in einer Vorlage bearbeitest. Es schreibt auch Anschreiben, passt den Lebenslauf an eine Stellenanzeige an und übersetzt ihn; dazu gibt es Apps für iPhone und Android. Die Prüfung für ATS, also die Software, mit der Arbeitgeber Bewerbungen sortieren, und die meisten KI-Funktionen brauchen einen bezahlten Plan."
+  },
+  {
+   "slug": "enhancv",
+   "label": "Gut gestaltet, passend zur Stelle",
+   "why": "Enhancv verbindet hochwertige Vorlagen mit einer KI, die Kurzprofile und Stichpunkte schreibt. Du fügst eine Stellenanzeige ein und bekommst Änderungen vorgeschlagen, die du freigibst, und der Resume Checker prüft Inhalt, Layout, Grammatik und Keywords. Die kostenlose Version ist nur eine kurze Testphase: Danach kannst du deinen Lebenslauf öffnen, aber ohne Bezahlung nicht mehr bearbeiten."
+  },
+  {
+   "slug": "chatgpt",
+   "label": "Stark bei Formulierungen und Anschreiben",
+   "why": "Füge deinen Lebenslauf und die Stellenanzeige ein und bitte ChatGPT, deine Erfahrung umzuformulieren, zu kürzen oder ein Anschreiben im gewünschten Ton zu entwerfen. Im selben Chat kannst du den Text weiter verfeinern. ChatGPT ist ein allgemeiner Assistent und kein Lebenslauf-Editor, und es kann überzeugend klingen und trotzdem falschliegen, also prüfe jede Zeile."
+  }
+ ],
+ "choose": [
+  {
+   "icon": "📄",
+   "text": "Du hast noch keinen Lebenslauf und willst heute einen brauchbaren Entwurf",
+   "slug": "kickresume"
+  },
+  {
+   "icon": "🎯",
+   "text": "Du hast Berufserfahrung und willst einen gut gestalteten Lebenslauf für eine bestimmte Stellenanzeige",
+   "slug": "enhancv"
+  },
+  {
+   "icon": "✍️",
+   "text": "Du hast schon einen Lebenslauf und brauchst nur bessere Formulierungen oder ein Anschreiben",
+   "slug": "chatgpt"
+  },
+  {
+   "icon": "📋",
+   "text": "Du bewirbst dich auf viele Stellen und verlierst den Überblick über den Stand",
+   "slug": "teal"
+  }
+ ],
+ "steps": [
+  "Sammle zuerst die Fakten: Stationen, Zeiträume, Aufgaben und Ergebnisse, die du belegen kannst.",
+  "Such dir eine konkrete Stellenanzeige und notiere, welche Fähigkeiten und Begriffe sich wiederholen.",
+  "Lass die KI einen Entwurf schreiben oder deinen bisherigen Lebenslauf an diese Anzeige anpassen.",
+  "Prüfe jede Zeile: Streiche, was nicht stimmt, und korrigiere Zeiträume, Jobtitel und Übertreibungen.",
+  "Speichere die Datei, lies sie noch einmal aus Sicht des Arbeitgebers und schreib ein kurzes Anschreiben für dieselbe Stelle."
+ ],
+ "faq": [
+  {
+   "q": "Merken Arbeitgeber, dass ein Lebenslauf von einer KI stammt?",
+   "a": "Sie können es vermuten, wenn der Text austauschbar klingt. Lass die KI den Entwurf schreiben und ergänze dann eigene Beispiele, echte Ergebnisse und Formulierungen, die du auch im Gespräch verwenden würdest."
+  },
+  {
+   "q": "Was ist ein ATS, und muss mein Lebenslauf dafür geeignet sein?",
+   "a": "Ein ATS ist eine Software, mit der viele Arbeitgeber Bewerbungen sammeln und sortieren. Ein einfacher Aufbau und Begriffe aus der Anzeige machen den Lebenslauf dafür leichter lesbar. Kickresume und Enhancv haben eine eigene Prüfung, aber ein guter Wert garantiert keine Einladung."
+  }
+ ],
+ "query": "Hilf mir, meinen Lebenslauf für eine Stelle als Marketing Manager zu überarbeiten und ein Anschreiben zu schreiben"
+}

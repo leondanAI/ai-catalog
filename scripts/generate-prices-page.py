@@ -35,7 +35,7 @@ sc = _load('generate-static-content')
 SITE, LANGS, esc, pre = af.SITE, af.LANGS, af.esc, af.pre
 PATH = 'ai-pricing.html'
 CAT_ORDER = ['chat', 'code', 'image', 'video', 'voice', 'design', 'writing', 'productivity', 'presentations',
-             'research', 'agents', 'nocode', 'data', 'marketing', 'education', 'business-investment']
+             'research', 'agents', 'nocode', 'data', 'marketing', 'education', 'jobs', 'business-investment']
 FAQ_TOOLS = ['chatgpt', 'claude', 'gemini', 'cursor', 'midjourney']
 
 UI = {

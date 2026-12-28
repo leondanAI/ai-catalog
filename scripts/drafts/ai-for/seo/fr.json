@@ -1,8 +1,8 @@
 {
  "title": "Meilleure IA pour le SEO",
  "tile": "Gagner du trafic depuis Google et l'IA",
- "meta_desc": "Boostez votre référencement Google et votre visibilité dans l'IA avec Semrush, Surfer SEO et Frase : données SEO, scoring de contenu et suivi IA.",
- "answer": "Utilisez <b>Semrush</b> si vous voulez une seule plateforme pour la recherche de mots-clés, le suivi des positions et la visibilité dans l'IA, choisissez <b>Surfer SEO</b> pour rédiger des pages notées à la fois par rapport aux pages bien classées et aux moteurs de réponse IA, et optez pour <b>Frase</b> si vous voulez un agent qui recherche, rédige et publie du contenu noté à la fois pour le SEO et la citation par l'IA.",
+ "meta_desc": "Améliorez votre visibilité sur Google et dans les réponses IA avec Semrush, Ahrefs et Surfer SEO : mots-clés, backlinks, scoring de contenu et suivi IA.",
+ "answer": "Utilisez <b>Semrush</b> si vous voulez la recherche de mots-clés, l'audit de site et le suivi des réponses IA sur une seule plateforme, prenez <b>Ahrefs</b> si les backlinks et l'analyse des concurrents comptent le plus, et choisissez <b>Surfer SEO</b> si vous rédigez surtout des pages et voulez les noter face à celles déjà bien classées.",
  "picks": [
   {
    "slug": "semrush",
@@ -10,14 +10,14 @@
    "why": "Semrush vous donne la recherche de mots-clés, le suivi des positions, les données de backlinks et les audits de site, en plus d'un outil qui surveille comment votre marque apparaît dans les réponses de l'IA. Vous créez un projet, lancez un audit de site, construisez des listes de mots-clés, puis consultez les rapports de visibilité IA pour voir où vous êtes mentionné. L'outil couvre beaucoup de terrain, donc prévoyez du temps pour vous familiariser avec son fonctionnement."
   },
   {
+   "slug": "ahrefs",
+   "label": "Backlinks et analyse des concurrents",
+   "why": "Ahrefs réunit données de backlinks, recherche de mots-clés, analyse des concurrents, suivi des positions et audits techniques de site. Vous regardez qui fait des liens vers vos concurrents, repérez des sujets à traiter, puis comparez votre brouillon aux pages les mieux classées dans AI Content Helper ; Brand Radar montre si les réponses IA mentionnent votre marque. Les outils IA avancés sont vendus en supplément : vérifiez ce que votre formule comprend."
+  },
+  {
    "slug": "surferseo",
    "label": "Rédigez vos pages, suivez vos mentions IA",
    "why": "Surfer SEO associe son éditeur de contenu, qui note votre texte par rapport aux pages déjà bien classées, à un suivi des mentions de marque dans les moteurs de réponse IA. Vous rédigez ou modifiez votre texte dans l'éditeur pour atteindre les objectifs on-page, puis vous consultez les rapports de visibilité IA pour voir si vos pages sont citées. Le suivi des réponses IA est encore un domaine récent, donc prenez ces chiffres comme un indicateur, pas une vérité absolue."
-  },
-  {
-   "slug": "frase",
-   "label": "Un agent rédige et publie le contenu",
-   "why": "Frase fait tourner un agent qui recherche un sujet, rédige l'article, le note à la fois pour le SEO et son potentiel de citation par l'IA, et peut le publier directement sur votre site. Vous lui donnez un sujet, le laissez construire l'article, puis vérifiez le double score avant la mise en ligne. Les limites d'articles et de pages selon la formule peuvent poser problème aux gros producteurs de contenu."
   }
  ],
  "choose": [
@@ -27,19 +27,19 @@
    "slug": "semrush"
   },
   {
+   "icon": "🔗",
+   "text": "Vous voulez savoir qui fait des liens vers votre site et vers vos concurrents",
+   "slug": "ahrefs"
+  },
+  {
    "icon": "✍️",
    "text": "Vous rédigez des pages et voulez un score face aux concurrents bien classés",
    "slug": "surferseo"
   },
   {
-   "icon": "🤖",
-   "text": "Vous voulez un agent qui recherche, rédige et publie du contenu pour vous",
-   "slug": "frase"
-  },
-  {
-   "icon": "📊",
-   "text": "Vous gérez déjà un inventaire de contenu et voulez y ajouter la visibilité dans les LLM",
-   "slug": "clearscope"
+   "icon": "📝",
+   "text": "Vous voulez faire rédiger de longs articles documentés et suivre votre marque dans les réponses IA",
+   "slug": "writesonic"
   }
  ],
  "steps": [

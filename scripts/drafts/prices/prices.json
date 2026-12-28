@@ -1310,26 +1310,33 @@
  },
  {
   "slug": "google-veo-3",
-  "source_url": "https://cloud.google.com/model-garden/pricing",
+  "source_url": "https://gemini.google/us/subscriptions/?hl=en",
   "checked": "2026-12-28",
   "plans": [
    {
-    "name": "Veo 3.1 (video + audio)",
-    "usd": 0.4,
-    "unit": "sec",
-    "from": true
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
    },
    {
-    "name": "Veo 3.1 Fast (video + audio)",
-    "usd": 0.1,
-    "unit": "sec",
-    "from": true
+    "name": "Google AI Plus",
+    "usd": 4.99,
+    "unit": "mo"
    },
    {
-    "name": "Veo 3.1 Lite (video + audio)",
-    "usd": 0.05,
-    "unit": "sec",
-    "from": true
+    "name": "Google AI Pro",
+    "usd": 19.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Google AI Ultra (5x)",
+    "usd": 99.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Google AI Ultra (20x)",
+    "usd": 199.99,
+    "unit": "mo"
    }
   ],
   "history": []
@@ -1470,82 +1477,6 @@
     "source_url": "https://runway.com/news/company-news/introducing-team-plan"
    }
   ]
- },
- {
-  "slug": "luma-ai",
-  "source_url": "https://lumalabs.ai/pricing",
-  "checked": "2026-12-24",
-  "plans": [
-   {
-    "name": "Plus",
-    "usd": 30,
-    "unit": "mo",
-    "annual_usd": 25
-   },
-   {
-    "name": "Pro",
-    "usd": 90,
-    "unit": "mo",
-    "annual_usd": 75
-   },
-   {
-    "name": "Ultra",
-    "usd": 300,
-    "unit": "mo",
-    "annual_usd": 250
-   },
-   {
-    "name": "Team",
-    "usd": null,
-    "unit": "mo",
-    "note": "contact_sales"
-   },
-   {
-    "name": "Enterprise",
-    "usd": null,
-    "unit": "mo",
-    "note": "contact_sales"
-   }
-  ],
-  "history": []
- },
- {
-  "slug": "pika",
-  "source_url": "https://pika.art/pricing",
-  "checked": "2026-12-17",
-  "plans": [
-   {
-    "name": "Free",
-    "usd": 0,
-    "unit": "mo"
-   },
-   {
-    "name": "Starter",
-    "usd": 10,
-    "unit": "mo",
-    "annual_usd": 8
-   },
-   {
-    "name": "Creator",
-    "usd": 35,
-    "unit": "mo",
-    "annual_usd": 28
-   },
-   {
-    "name": "Fancy",
-    "usd": 95,
-    "unit": "mo",
-    "annual_usd": 76,
-    "from": true
-   },
-   {
-    "name": "Enterprise",
-    "usd": null,
-    "unit": "mo",
-    "note": "contact_sales"
-   }
-  ],
-  "history": []
  },
  {
   "slug": "elevenlabs",
@@ -1727,31 +1658,6 @@
     "usd": null,
     "unit": "mo",
     "note": "contact_sales"
-   }
-  ],
-  "history": []
- },
- {
-  "slug": "udio",
-  "source_url": "https://www.udio.com/pricing",
-  "checked": "2026-12-28",
-  "plans": [
-   {
-    "name": "Free",
-    "usd": 0,
-    "unit": "mo"
-   },
-   {
-    "name": "Standard",
-    "usd": 10,
-    "unit": "mo",
-    "annual_usd": 8
-   },
-   {
-    "name": "Pro",
-    "usd": 30,
-    "unit": "mo",
-    "annual_usd": 24
    }
   ],
   "history": []
@@ -2245,38 +2151,6 @@
   "history": []
  },
  {
-  "slug": "motion",
-  "source_url": "https://www.usemotion.com/pricing",
-  "checked": "2026-12-24",
-  "plans": [
-   {
-    "name": "Pro AI (individual)",
-    "usd": 49,
-    "unit": "mo",
-    "annual_usd": 29
-   },
-   {
-    "name": "Business AI (individual)",
-    "usd": 69,
-    "unit": "mo",
-    "annual_usd": 39
-   },
-   {
-    "name": "Pro AI (team)",
-    "usd": 29,
-    "unit": "user_mo",
-    "annual_usd": 19
-   },
-   {
-    "name": "Business AI (team)",
-    "usd": 49,
-    "unit": "user_mo",
-    "annual_usd": 29
-   }
-  ],
-  "history": []
- },
- {
   "slug": "gamma",
   "source_url": "https://gamma.app/pricing",
   "checked": "2026-12-28",
@@ -2698,44 +2572,6 @@
   "history": []
  },
  {
-  "slug": "copy-ai",
-  "source_url": "https://www.copy.ai/prices",
-  "checked": "2026-12-24",
-  "plans": [
-   {
-    "name": "Chat",
-    "usd": 29,
-    "unit": "mo",
-    "annual_usd": 24
-   },
-   {
-    "name": "Growth",
-    "usd": 1000,
-    "unit": "mo",
-    "note": "annual_only"
-   },
-   {
-    "name": "Expansion",
-    "usd": 2000,
-    "unit": "mo",
-    "note": "annual_only"
-   },
-   {
-    "name": "Scale",
-    "usd": 3000,
-    "unit": "mo",
-    "note": "annual_only"
-   },
-   {
-    "name": "Enterprise",
-    "usd": null,
-    "unit": "mo",
-    "note": "contact_sales"
-   }
-  ],
-  "history": []
- },
- {
   "slug": "adcreative-ai",
   "source_url": "https://www.adcreative.ai/",
   "checked": "2026-12-17",
@@ -2806,62 +2642,6 @@
   "history": []
  },
  {
-  "slug": "frase",
-  "source_url": "https://www.frase.io/pricing",
-  "checked": "2026-12-24",
-  "plans": [
-   {
-    "name": "Starter",
-    "usd": 69,
-    "unit": "mo",
-    "annual_usd": 55
-   },
-   {
-    "name": "Professional",
-    "usd": 159,
-    "unit": "mo",
-    "annual_usd": 127
-   },
-   {
-    "name": "Scale",
-    "usd": 449,
-    "unit": "mo",
-    "annual_usd": 359
-   },
-   {
-    "name": "Enterprise",
-    "usd": null,
-    "unit": "mo",
-    "note": "contact_sales"
-   }
-  ],
-  "history": []
- },
- {
-  "slug": "clearscope",
-  "source_url": "https://www.clearscope.io/pricing",
-  "checked": "2026-12-24",
-  "plans": [
-   {
-    "name": "Essentials",
-    "usd": 129,
-    "unit": "mo"
-   },
-   {
-    "name": "Business",
-    "usd": 399,
-    "unit": "mo"
-   },
-   {
-    "name": "Enterprise",
-    "usd": null,
-    "unit": "mo",
-    "note": "contact_sales"
-   }
-  ],
-  "history": []
- },
- {
   "slug": "coursera-coach",
   "source_url": "https://www.coursera.org/courseraplus",
   "checked": "2026-12-24",
@@ -2871,44 +2651,6 @@
     "usd": 59,
     "unit": "mo",
     "annual_usd": 33.25
-   }
-  ],
-  "history": []
- },
- {
-  "slug": "synthesis",
-  "source_url": "https://www.synthesis.com/tutor",
-  "checked": "2026-12-24",
-  "plans": [
-   {
-    "name": "Monthly",
-    "usd": 29,
-    "unit": "mo",
-    "note": "monthly_only"
-   },
-   {
-    "name": "Basic",
-    "usd": 9.92,
-    "unit": "mo",
-    "note": "annual_only"
-   },
-   {
-    "name": "Pro",
-    "usd": 19.92,
-    "unit": "mo",
-    "note": "annual_only"
-   },
-   {
-    "name": "Live",
-    "usd": 480,
-    "unit": "mo",
-    "note": "monthly_only"
-   },
-   {
-    "name": "Teams",
-    "usd": 95,
-    "unit": "mo",
-    "note": "monthly_only"
    }
   ],
   "history": []
@@ -2997,6 +2739,615 @@
     "usd": 349,
     "unit": "user_mo",
     "annual_usd": 299
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "turboscribe",
+  "source_url": "https://turboscribe.ai/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Unlimited",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 10
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "google-flow-music",
+  "source_url": "https://www.flowmusic.app/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Starter",
+    "usd": 8,
+    "unit": "mo",
+    "annual_usd": 6
+   },
+   {
+    "name": "Plus",
+    "usd": 24,
+    "unit": "mo",
+    "annual_usd": 18
+   },
+   {
+    "name": "Member",
+    "usd": 64,
+    "unit": "mo",
+    "annual_usd": 48
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "veed",
+  "source_url": "https://www.veed.io/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Creator",
+    "usd": 20,
+    "unit": "user_mo",
+    "annual_usd": 10
+   },
+   {
+    "name": "Pro",
+    "usd": 44,
+    "unit": "user_mo",
+    "annual_usd": 22
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "kickresume",
+  "source_url": "https://www.kickresume.com/en/pricing/",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Premium",
+    "usd": 24,
+    "unit": "mo",
+    "annual_usd": 8
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "google-antigravity",
+  "source_url": "https://antigravity.google/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Individual",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Google AI Pro",
+    "usd": 19.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Google AI Ultra",
+    "usd": 99.99,
+    "unit": "mo",
+    "from": true
+   },
+   {
+    "name": "Gemini Team Standard",
+    "usd": 25,
+    "unit": "user_mo",
+    "annual_usd": 20
+   },
+   {
+    "name": "Gemini Team Premium",
+    "usd": 125,
+    "unit": "user_mo",
+    "annual_usd": 100
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "gauth",
+  "source_url": "https://apps.apple.com/us/app/id1542571008",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Gauth PLUS",
+    "usd": 11.99,
+    "unit": "mo",
+    "annual_usd": 8.33
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "buffer",
+  "source_url": "https://buffer.com/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Essentials (1 channel)",
+    "usd": 6,
+    "unit": "mo",
+    "annual_usd": 5
+   },
+   {
+    "name": "Team (1 channel)",
+    "usd": 12,
+    "unit": "mo",
+    "annual_usd": 10
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "genially",
+  "source_url": "https://genially.com/compare/best-authoring-tools/",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 10,
+    "unit": "mo",
+    "from": true,
+    "note": "annual_only"
+   },
+   {
+    "name": "Team plans",
+    "usd": 25,
+    "unit": "user_mo",
+    "from": true,
+    "note": "annual_only"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "simplify",
+  "source_url": "https://help.simplify.jobs/articles/5623502-whats-included-in-simplify-features-and-pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Simplify+",
+    "usd": 39.99,
+    "unit": "mo"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "meshy",
+  "source_url": "https://www.meshy.ai/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 20,
+    "unit": "mo"
+   },
+   {
+    "name": "Premium",
+    "usd": 40,
+    "unit": "mo"
+   },
+   {
+    "name": "Ultra",
+    "usd": 100,
+    "unit": "mo"
+   },
+   {
+    "name": "Studio",
+    "usd": 70,
+    "unit": "mo",
+    "from": true
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "enhancv",
+  "source_url": "https://enhancv.com/pricing/",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Pro",
+    "usd": 39,
+    "unit": "mo"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "clickup",
+  "source_url": "https://clickup.com/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free Forever",
+    "usd": 0,
+    "unit": "user_mo"
+   },
+   {
+    "name": "Core",
+    "usd": 12,
+    "unit": "user_mo",
+    "annual_usd": 9
+   },
+   {
+    "name": "Business",
+    "usd": 25,
+    "unit": "user_mo",
+    "annual_usd": 17
+   },
+   {
+    "name": "Max",
+    "usd": 120,
+    "unit": "user_mo",
+    "annual_usd": 100
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "prowritingaid",
+  "source_url": "https://prowritingaid.com/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Premium",
+    "usd": 30,
+    "unit": "mo",
+    "annual_usd": 10
+   },
+   {
+    "name": "Premium Pro",
+    "usd": 36,
+    "unit": "mo",
+    "annual_usd": 12
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "tipranks",
+  "source_url": "https://www.tipranks.com/plans",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Basic",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Premium",
+    "usd": 30,
+    "unit": "mo",
+    "note": "annual_only"
+   },
+   {
+    "name": "Ultimate",
+    "usd": 50,
+    "unit": "mo",
+    "note": "annual_only"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "jobright",
+  "source_url": "https://jobright.ai/blog/best-ai-auto-apply-tools-2027/",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Turbo",
+    "usd": 39.99,
+    "unit": "mo"
+   },
+   {
+    "name": "Turbo Student",
+    "usd": 19.99,
+    "unit": "mo",
+    "note": "student"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "magicschool",
+  "source_url": "https://help.magicschool.ai/en/articles/9940218-what-are-the-costs-for-magicschool-enterprise-and-magicschool-plus",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "MagicSchool Plus",
+    "usd": 12.99,
+    "unit": "mo",
+    "annual_usd": 8.33
+   },
+   {
+    "name": "MagicSchool Enterprise",
+    "usd": null,
+    "unit": "user_mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "ahrefs",
+  "source_url": "https://ahrefs.com/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Starter",
+    "usd": 29,
+    "unit": "mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Lite",
+    "usd": 129,
+    "unit": "mo"
+   },
+   {
+    "name": "Standard",
+    "usd": 249,
+    "unit": "mo",
+    "annual_usd": 207.5
+   },
+   {
+    "name": "Advanced",
+    "usd": 449,
+    "unit": "mo"
+   },
+   {
+    "name": "Enterprise",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "picsart",
+  "source_url": "https://picsart.com/pricing/",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Pro",
+    "usd": 15,
+    "unit": "mo",
+    "annual_usd": 10.5
+   },
+   {
+    "name": "Ultra",
+    "usd": 75,
+    "unit": "mo",
+    "annual_usd": 60
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "seeking-alpha",
+  "source_url": "https://apps.apple.com/us/app/id552799694",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Basic",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Premium",
+    "usd": 49,
+    "unit": "mo",
+    "annual_usd": 24.92
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "opusclip",
+  "source_url": "https://www.opus.pro/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Starter",
+    "usd": 15,
+    "unit": "mo",
+    "note": "monthly_only"
+   },
+   {
+    "name": "Pro",
+    "usd": 29,
+    "unit": "mo",
+    "annual_usd": 14.5
+   },
+   {
+    "name": "Business",
+    "usd": null,
+    "unit": "mo",
+    "note": "contact_sales"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "teal",
+  "source_url": "https://www.tealhq.com/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Teal+",
+    "usd": 29,
+    "unit": "mo"
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "scispace",
+  "source_url": "https://scispace.com/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Basic",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Premium",
+    "usd": 20,
+    "unit": "mo",
+    "annual_usd": 12
+   },
+   {
+    "name": "Advanced",
+    "usd": 90,
+    "unit": "mo",
+    "annual_usd": 70
+   },
+   {
+    "name": "Max",
+    "usd": 200,
+    "unit": "mo",
+    "annual_usd": 160
+   }
+  ],
+  "history": []
+ },
+ {
+  "slug": "tripo",
+  "source_url": "https://www.tripo3d.ai/pricing",
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "name": "Free",
+    "usd": 0,
+    "unit": "mo"
+   },
+   {
+    "name": "Pro",
+    "usd": 20,
+    "unit": "mo"
+   },
+   {
+    "name": "Max",
+    "usd": 90,
+    "unit": "mo"
+   },
+   {
+    "name": "Team",
+    "usd": 110,
+    "unit": "user_mo",
+    "annual_usd": 55
    }
   ],
   "history": []

@@ -1,0 +1,63 @@
+{
+  "title": "Best AI for game assets",
+  "tile": "Create 3D models and art for a game",
+  "meta_desc": "Make game assets with AI: Meshy and Tripo AI build 3D models for Unity and Unreal Engine, Leonardo AI draws 2D art. They make assets, not a finished game.",
+  "answer": "Choose <b>Meshy</b> to go from a description or photo to a textured, rigged and animated 3D model, <b>Tripo AI</b> when you need clean, light meshes for a game engine, and <b>Leonardo AI</b> for 2D art and concepts. These tools make assets, not a finished game: for the code you need a coding assistant.",
+  "picks": [
+    {
+      "slug": "meshy",
+      "label": "From idea to animated model",
+      "why": "Describe a prop or character, or upload a photo, sketch or concept art, and Meshy builds a 3D model that you can texture, rig and animate. It can make a low-poly version for games, and plugins move models into Unity, Unreal Engine, Godot and Roblox Studio. Detailed main characters may still need cleanup in a 3D editor such as Blender."
+    },
+    {
+      "slug": "tripo",
+      "label": "Clean meshes for game engines",
+      "why": "Tripo AI turns text or images into 3D models and has a separate model for games that builds clean quad meshes, which are easier to edit, rig and animate. It can prepare several versions of one asset with different levels of detail and connects to Unity, Unreal Engine, Godot and Blender. Models made on the free plan are public and non-commercial, so a game you sell needs a paid plan."
+    },
+    {
+      "slug": "leonardo-ai",
+      "label": "2D art in one style",
+      "why": "Leonardo AI creates images for game developers and concept artists: characters, items, scenes. You can start from a rough sketch, or train a personal model on your own images to keep the same style or character across a series. The choice of models and settings takes time to learn, and on the free plan everything you create is public."
+    }
+  ],
+  "choose": [
+    {
+      "icon": "🧍",
+      "text": "You need characters or props with textures, a rig and ready animations",
+      "slug": "meshy"
+    },
+    {
+      "icon": "🧱",
+      "text": "You need light, tidy models or several detail levels of the same asset",
+      "slug": "tripo"
+    },
+    {
+      "icon": "🎨",
+      "text": "You need 2D art, concepts or a set of images in one style",
+      "slug": "leonardo-ai"
+    },
+    {
+      "icon": "💻",
+      "text": "You need the game's code, not just its assets",
+      "slug": "claude-code"
+    }
+  ],
+  "steps": [
+    "List the assets you need and settle on one style, with a short description or a few reference images.",
+    "Make 2D concepts first, then use the best one as the source for a 3D model.",
+    "Generate several versions, pick one and choose a polygon count your game can handle, especially on mobile.",
+    "Export to a format your engine reads, such as FBX or GLB, and check scale, textures and animation inside Unity or Unreal Engine.",
+    "Check the license before release, and use a coding assistant for the game logic."
+  ],
+  "faq": [
+    {
+      "q": "Can AI make a whole game for me?",
+      "a": "Not these tools. Meshy, Tripo AI and Leonardo AI make models, textures and images. You still have to put the game together in an engine, and a coding assistant such as Claude Code can help with the code."
+    },
+    {
+      "q": "Can I use AI-made assets in a game I sell?",
+      "a": "Often yes, but it depends on the tool and the plan. Meshy allows it on the free plan if you credit Meshy, while Tripo AI marks free-plan models as non-commercial, so with Tripo you need a paid plan. Read the current license and don't upload images you have no rights to."
+    }
+  ],
+  "query": "I need low-poly 3D characters and props for my mobile game in Unity"
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Beste KI für Game-Assets und 3D-Modelle",
+  "tile": "3D-Modelle und Grafiken für Spiele",
+  "meta_desc": "Game-Assets mit KI erstellen: Meshy und Tripo AI bauen 3D-Modelle für Unity und Unreal Engine, Leonardo AI zeichnet 2D-Grafiken. Kein fertiges Spiel.",
+  "answer": "Nimm <b>Meshy</b>, um aus einer Beschreibung oder einem Foto ein 3D-Modell mit Texturen, Rig und Animation zu machen, <b>Tripo AI</b>, wenn du saubere, leichte Meshes für eine Game-Engine brauchst, und <b>Leonardo AI</b> für 2D-Grafiken und Konzepte. Diese Tools erstellen Assets, kein fertiges Spiel: Für den Code brauchst du einen Coding-Assistenten.",
+  "picks": [
+    {
+      "slug": "meshy",
+      "label": "Von der Idee zum animierten Modell",
+      "why": "Beschreibe ein Objekt oder eine Figur oder lade ein Foto, eine Skizze oder Concept Art hoch, und Meshy baut ein 3D-Modell, das du texturieren, riggen und animieren kannst. Es kann eine Low-Poly-Version für Spiele erzeugen, und Plugins bringen die Modelle in Unity, Unreal Engine, Godot und Roblox Studio. Detaillierte Hauptfiguren brauchen eventuell noch Nacharbeit in einem 3D-Editor wie Blender."
+    },
+    {
+      "slug": "tripo",
+      "label": "Saubere Meshes für Game-Engines",
+      "why": "Tripo AI macht aus Text oder Bildern 3D-Modelle und hat ein eigenes Modell für Spiele, das saubere Quad-Meshes baut, die sich leichter bearbeiten, riggen und animieren lassen. Es kann mehrere Versionen eines Assets mit unterschiedlichem Detailgrad erstellen und lässt sich mit Unity, Unreal Engine, Godot und Blender verbinden. Modelle aus dem kostenlosen Plan sind öffentlich und nicht kommerziell nutzbar, für ein Spiel zum Verkauf brauchst du also einen bezahlten Plan."
+    },
+    {
+      "slug": "leonardo-ai",
+      "label": "2D-Grafiken in einem Stil",
+      "why": "Leonardo AI erstellt Bilder für Spieleentwickler und Concept Artists: Figuren, Gegenstände, Szenen. Du kannst mit einer groben Skizze starten oder ein eigenes Modell mit deinen Bildern trainieren, damit Stil oder Figur in einer ganzen Serie gleich bleiben. In die vielen Modelle und Einstellungen muss man sich einarbeiten, und im kostenlosen Plan ist alles öffentlich, was du erstellst."
+    }
+  ],
+  "choose": [
+    {
+      "icon": "🧍",
+      "text": "Du brauchst Figuren oder Objekte mit Texturen, Rig und fertigen Animationen",
+      "slug": "meshy"
+    },
+    {
+      "icon": "🧱",
+      "text": "Du brauchst leichte, saubere Modelle oder mehrere Detailstufen desselben Assets",
+      "slug": "tripo"
+    },
+    {
+      "icon": "🎨",
+      "text": "Du brauchst 2D-Grafiken, Konzepte oder eine Bilderserie in einem Stil",
+      "slug": "leonardo-ai"
+    },
+    {
+      "icon": "💻",
+      "text": "Du brauchst den Code des Spiels, nicht nur die Assets",
+      "slug": "claude-code"
+    }
+  ],
+  "steps": [
+    "Liste auf, welche Assets du brauchst, und lege einen Stil fest, mit einer kurzen Beschreibung oder ein paar Referenzbildern.",
+    "Erstelle zuerst 2D-Konzepte und nutze das beste als Vorlage für das 3D-Modell.",
+    "Generiere mehrere Versionen, wähle eine aus und achte auf eine Polygonzahl, die dein Spiel verkraftet, vor allem auf dem Smartphone.",
+    "Exportiere in ein Format, das deine Engine liest, etwa FBX oder GLB, und prüfe Größe, Texturen und Animation in Unity oder Unreal Engine.",
+    "Prüfe vor der Veröffentlichung die Lizenz und nutze für die Spiellogik einen Coding-Assistenten."
+  ],
+  "faq": [
+    {
+      "q": "Kann eine KI ein ganzes Spiel für mich machen?",
+      "a": "Diese Tools nicht. Meshy, Tripo AI und Leonardo AI erstellen Modelle, Texturen und Bilder. Zusammenbauen musst du das Spiel in einer Engine, und beim Code hilft ein Coding-Assistent wie Claude Code."
+    },
+    {
+      "q": "Darf ich KI-Assets in einem Spiel verwenden, das ich verkaufe?",
+      "a": "Oft ja, aber es hängt vom Tool und vom Plan ab. Meshy erlaubt es im kostenlosen Plan mit Namensnennung, Tripo AI kennzeichnet Modelle aus dem kostenlosen Plan als nicht kommerziell, dort brauchst du also einen bezahlten Plan. Lies die aktuelle Lizenz und lade keine Bilder hoch, an denen du keine Rechte hast."
+    }
+  ],
+  "query": "Ich brauche Low-Poly-3D-Figuren und Objekte für mein Handyspiel in Unity"
+}

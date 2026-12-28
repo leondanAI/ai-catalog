@@ -1,0 +1,63 @@
+{
+  "title": "Mejor IA para crear assets de videojuegos",
+  "tile": "Crear modelos 3D y arte para un juego",
+  "meta_desc": "Crea assets para tu juego con IA: Meshy y Tripo AI generan modelos 3D para Unity y Unreal Engine, y Leonardo AI, arte 2D. Son recursos, no un juego completo.",
+  "answer": "Elige <b>Meshy</b> para pasar de una descripción o una foto a un modelo 3D con texturas, esqueleto y animación, <b>Tripo AI</b> cuando necesites mallas limpias y ligeras para un motor de juego, y <b>Leonardo AI</b> para arte 2D y bocetos conceptuales. Estas herramientas crean assets, no un juego terminado: para el código necesitas un asistente de programación.",
+  "picks": [
+    {
+      "slug": "meshy",
+      "label": "De la idea al modelo animado",
+      "why": "Describe un objeto o personaje, o sube una foto, un boceto o un concept art, y Meshy crea un modelo 3D al que puedes añadir texturas, esqueleto y animación. Puede generar una versión low-poly para juegos, y sus plugins llevan los modelos a Unity, Unreal Engine, Godot y Roblox Studio. Los personajes principales con mucho detalle pueden necesitar retoques en un editor 3D como Blender."
+    },
+    {
+      "slug": "tripo",
+      "label": "Mallas limpias para motores de juego",
+      "why": "Tripo AI convierte texto o imágenes en modelos 3D y tiene un modelo aparte para juegos que crea mallas limpias de quads, más fáciles de editar y animar. Puede preparar varias versiones de un mismo asset con distinto nivel de detalle y se conecta con Unity, Unreal Engine, Godot y Blender. Los modelos del plan gratuito son públicos y no comerciales, así que para un juego que vendas necesitas un plan de pago."
+    },
+    {
+      "slug": "leonardo-ai",
+      "label": "Arte 2D con un mismo estilo",
+      "why": "Leonardo AI crea imágenes para desarrolladores de juegos y artistas conceptuales: personajes, objetos, escenas. Puedes partir de un boceto rápido o entrenar un modelo propio con tus imágenes para mantener el estilo o el personaje en toda una serie. La variedad de modelos y ajustes lleva tiempo de aprender, y en el plan gratuito todo lo que creas es público."
+    }
+  ],
+  "choose": [
+    {
+      "icon": "🧍",
+      "text": "Necesitas personajes u objetos con texturas, esqueleto y animaciones listas",
+      "slug": "meshy"
+    },
+    {
+      "icon": "🧱",
+      "text": "Necesitas modelos ligeros y ordenados, o varios niveles de detalle del mismo asset",
+      "slug": "tripo"
+    },
+    {
+      "icon": "🎨",
+      "text": "Necesitas arte 2D, conceptos o una serie de imágenes con un mismo estilo",
+      "slug": "leonardo-ai"
+    },
+    {
+      "icon": "💻",
+      "text": "Necesitas el código del juego, no solo los assets",
+      "slug": "claude-code"
+    }
+  ],
+  "steps": [
+    "Haz una lista de los assets que necesitas y define un estilo, con una descripción breve o algunas imágenes de referencia.",
+    "Crea primero conceptos 2D y usa el mejor como base para el modelo 3D.",
+    "Genera varias versiones, elige una y ajusta el número de polígonos a lo que tu juego pueda soportar, sobre todo en móviles.",
+    "Exporta a un formato que lea tu motor, como FBX o GLB, y comprueba la escala, las texturas y la animación en Unity o Unreal Engine.",
+    "Revisa la licencia antes de publicar y usa un asistente de programación para la lógica del juego."
+  ],
+  "faq": [
+    {
+      "q": "¿La IA puede hacer un juego completo por mí?",
+      "a": "Estas herramientas, no. Meshy, Tripo AI y Leonardo AI crean modelos, texturas e imágenes. El juego hay que montarlo en un motor, y un asistente de programación como Claude Code puede ayudarte con el código."
+    },
+    {
+      "q": "¿Puedo usar assets hechos con IA en un juego que vendo?",
+      "a": "A menudo sí, pero depende de la herramienta y del plan. Meshy lo permite en el plan gratuito si citas a Meshy; Tripo AI marca los modelos del plan gratuito como no comerciales, así que con Tripo necesitas un plan de pago. Lee la licencia vigente y no subas imágenes sobre las que no tengas derechos."
+    }
+  ],
+  "query": "Necesito personajes y objetos 3D low-poly para mi juego móvil en Unity"
+}

@@ -221,13 +221,15 @@ CATEGORY_LABELS = {
     'nocode':        'No-Code App Builders',
     'education':     'Education & Learning',
     'presentations': 'Presentations & Slides',
+    'jobs':          'Jobs & Resume',
+    'business-investment': 'Business & Investment',
 }
 
 CATEGORY_ICONS = {
     'chat': '💬', 'agents': '🤖', 'code': '💻', 'writing': '✍️',
     'marketing': '📈', 'image': '🎨', 'video': '🎬', 'design': '🖌️',
     'voice': '🎙️', 'productivity': '⚡', 'research': '🔬',
-    'data': '📊', 'nocode': '🏗️', 'education': '🎓', 'presentations': '🖥️',
+    'data': '📊', 'nocode': '🏗️', 'education': '🎓', 'presentations': '🖥️', 'jobs': '💼', 'business-investment': '💰',
 }
 
 BADGE_LABELS = {'free': 'Free', 'freemium': 'Freemium', 'paid': 'Paid'}

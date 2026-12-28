@@ -46,7 +46,6 @@ COMPARISONS = [
     {'slug': 'n8n-vs-copilot-studio',                'a': 'n8n',                    'b': 'microsoft-copilot-studio','cat': 'agents',  'label': 'n8n vs Copilot Studio'},
     {'slug': 'make-vs-copilot-studio',               'a': 'make',                   'b': 'microsoft-copilot-studio','cat': 'agents',  'label': 'Make vs Copilot Studio'},
     {'slug': 'lindy-vs-copilot-studio',              'a': 'lindy',                  'b': 'microsoft-copilot-studio','cat': 'agents',  'label': 'Lindy vs Copilot Studio'},
-    {'slug': 'relevance-ai-vs-copilot-studio',       'a': 'relevance-ai',           'b': 'microsoft-copilot-studio','cat': 'agents',  'label': 'Relevance AI vs Copilot Studio'},
     {'slug': 'devin-vs-copilot-studio',              'a': 'devin',                  'b': 'microsoft-copilot-studio','cat': 'agents',  'label': 'Devin vs Copilot Studio'},
     {'slug': 'make-vs-n8n',                          'a': 'make',                   'b': 'n8n',                   'cat': 'agents',   'label': 'Make vs n8n'},
     # ── Code (leader: GitHub Copilot, #2: Cursor) ────────────────────────────
@@ -57,7 +56,6 @@ COMPARISONS = [
     {'slug': 'bolt-new-vs-cursor',                   'a': 'bolt-new',               'b': 'cursor',                'cat': 'code',     'label': 'Bolt.new vs Cursor'},
     {'slug': 'v0-by-vercel-vs-cursor',               'a': 'v0-by-vercel',           'b': 'cursor',                'cat': 'code',     'label': 'v0 by Vercel vs Cursor'},
     {'slug': 'cline-vs-github-copilot',              'a': 'cline',                  'b': 'github-copilot',        'cat': 'code',     'label': 'Cline vs GitHub Copilot'},
-    {'slug': 'aider-vs-github-copilot',              'a': 'aider',                  'b': 'github-copilot',        'cat': 'code',     'label': 'Aider vs GitHub Copilot'},
     {'slug': 'windsurf-vs-github-copilot',           'a': 'windsurf',               'b': 'github-copilot',        'cat': 'code',     'label': 'Devin Desktop (Windsurf) vs GitHub Copilot'},
     # ── Writing (leader: DeepL, #2: Grammarly) ───────────────────────────────
     {'slug': 'deepl-vs-grammarly',                   'a': 'deepl',                  'b': 'grammarly',             'cat': 'writing',  'label': 'DeepL vs Grammarly'},
@@ -66,11 +64,7 @@ COMPARISONS = [
     {'slug': 'writesonic-vs-grammarly',              'a': 'writesonic',             'b': 'grammarly',             'cat': 'writing',  'label': 'Writesonic vs Grammarly'},
     {'slug': 'hemingway-editor-vs-grammarly',        'a': 'hemingway-editor',       'b': 'grammarly',             'cat': 'writing',  'label': 'Hemingway Editor vs Grammarly'},
     # ── Marketing (leader: Semrush, #2: Copy.ai) ─────────────────────────────
-    {'slug': 'semrush-vs-copy-ai',                   'a': 'semrush',                'b': 'copy-ai',               'cat': 'marketing','label': 'Semrush vs Copy.ai'},
     {'slug': 'surferseo-vs-semrush',                 'a': 'surferseo',              'b': 'semrush',               'cat': 'marketing','label': 'SurferSEO vs Semrush'},
-    {'slug': 'frase-vs-semrush',                     'a': 'frase',                  'b': 'semrush',               'cat': 'marketing','label': 'Frase vs Semrush'},
-    {'slug': 'clearscope-vs-surferseo',              'a': 'clearscope',             'b': 'surferseo',             'cat': 'marketing','label': 'Clearscope vs SurferSEO'},
-    {'slug': 'copy-ai-vs-jasper',                    'a': 'copy-ai',                'b': 'jasper',                'cat': 'marketing','label': 'Copy.ai vs Jasper'},
     # ── Image (leader: Midjourney, #2: Stable Diffusion) ─────────────────────
     {'slug': 'midjourney-vs-flux',                   'a': 'midjourney',             'b': 'flux',                  'cat': 'image',    'label': 'Midjourney vs Flux'},
     {'slug': 'midjourney-vs-stable-diffusion',       'a': 'midjourney',             'b': 'stable-diffusion',      'cat': 'image',    'label': 'Midjourney vs Stable Diffusion'},
@@ -84,20 +78,15 @@ COMPARISONS = [
     {'slug': 'capcut-vs-kling-ai',                   'a': 'capcut',                 'b': 'kling-ai',              'cat': 'video',    'label': 'CapCut vs Kling AI'},
     {'slug': 'runway-vs-capcut',                     'a': 'runway',                 'b': 'capcut',                'cat': 'video',    'label': 'Runway vs CapCut'},
     {'slug': 'heygen-vs-synthesia',                  'a': 'heygen',                 'b': 'synthesia',             'cat': 'video',    'label': 'HeyGen vs Synthesia'},
-    {'slug': 'pika-vs-kling-ai',                     'a': 'pika',                   'b': 'kling-ai',              'cat': 'video',    'label': 'Pika vs Kling AI'},
-    {'slug': 'luma-ai-vs-runway',                    'a': 'luma-ai',                'b': 'runway',                'cat': 'video',    'label': 'Luma AI vs Runway'},
-    {'slug': 'google-veo-3-vs-runway',               'a': 'google-veo-3',           'b': 'runway',                'cat': 'video',    'label': 'Google Veo 3 vs Runway'},
+    {'slug': 'google-veo-3-vs-runway',               'a': 'google-veo-3',           'b': 'runway',                'cat': 'video',    'label': 'Google Flow (Veo) vs Runway'},
     # ── Design (leader: Canva AI, #2: Figma AI) ──────────────────────────────
     {'slug': 'canva-ai-vs-figma-ai',                 'a': 'canva-ai',               'b': 'figma-ai',              'cat': 'design',   'label': 'Canva AI vs Figma AI'},
     {'slug': 'figma-ai-vs-canva-ai',                 'a': 'figma-ai',               'b': 'canva-ai',              'cat': 'design',   'label': 'Figma AI vs Canva AI'},
     {'slug': 'framer-ai-vs-canva-ai',                'a': 'framer-ai',              'b': 'canva-ai',              'cat': 'design',   'label': 'Framer AI vs Canva AI'},
     {'slug': 'looka-vs-canva-ai',                    'a': 'looka',                  'b': 'canva-ai',              'cat': 'design',   'label': 'Looka vs Canva AI'},
-    {'slug': 'uizard-vs-figma-ai',                   'a': 'uizard',                 'b': 'figma-ai',              'cat': 'design',   'label': 'Uizard vs Figma AI'},
     {'slug': 'uxpilot-vs-figma-ai',                  'a': 'uxpilot',                'b': 'figma-ai',              'cat': 'design',   'label': 'UXPilot vs Figma AI'},
-    {'slug': 'relume-vs-framer-ai',                  'a': 'relume',                 'b': 'framer-ai',             'cat': 'design',   'label': 'Relume vs Framer AI'},
     {'slug': 'whimsical-ai-vs-figma-ai',             'a': 'whimsical-ai',           'b': 'figma-ai',              'cat': 'design',   'label': 'Whimsical AI vs Figma AI'},
     # ── Voice (leader: Speechify, #2: ElevenLabs) ────────────────────────────
-    {'slug': 'suno-vs-udio',                         'a': 'suno',                   'b': 'udio',                  'cat': 'music',    'label': 'Suno vs Udio'},
     {'slug': 'speechify-vs-elevenlabs',              'a': 'speechify',              'b': 'elevenlabs',            'cat': 'voice',    'label': 'Speechify vs ElevenLabs'},
     {'slug': 'elevenlabs-vs-murf-ai',                'a': 'elevenlabs',             'b': 'murf-ai',               'cat': 'voice',    'label': 'ElevenLabs vs Murf AI'},
     {'slug': 'elevenlabs-vs-playht',                 'a': 'elevenlabs',             'b': 'playht',                'cat': 'voice',    'label': 'ElevenLabs vs PlayHT'},
@@ -107,13 +96,11 @@ COMPARISONS = [
     {'slug': 'notion-ai-vs-zapier-ai',               'a': 'notion-ai',              'b': 'zapier-ai',             'cat': 'productivity','label': 'Notion AI vs Zapier AI'},
     {'slug': 'gamma-vs-notion-ai',                   'a': 'gamma',                  'b': 'notion-ai',             'cat': 'productivity','label': 'Gamma vs Notion AI'},
     {'slug': 'otter-ai-vs-fireflies-ai',             'a': 'otter-ai',               'b': 'fireflies-ai',          'cat': 'productivity','label': 'Otter.ai vs Fireflies.ai'},
-    {'slug': 'motion-vs-reclaim-ai',                 'a': 'motion',                 'b': 'reclaim-ai',            'cat': 'productivity','label': 'Motion vs Reclaim.ai'},
     {'slug': 'zapier-ai-vs-make',                    'a': 'zapier-ai',              'b': 'make',                  'cat': 'productivity','label': 'Zapier AI vs Make'},
     # ── Research (leader: Perplexity, #2: NotebookLM) ────────────────────────
     {'slug': 'perplexity-vs-notebooklm',             'a': 'perplexity',             'b': 'notebooklm',            'cat': 'research',  'label': 'Perplexity vs Gemini Notebook (NotebookLM)'},
     {'slug': 'elicit-vs-consensus',                  'a': 'elicit',                 'b': 'consensus',             'cat': 'research',  'label': 'Elicit vs Consensus'},
     {'slug': 'consensus-vs-perplexity',              'a': 'consensus',              'b': 'perplexity',            'cat': 'research',  'label': 'Consensus vs Perplexity'},
-    {'slug': 'notebooklm-vs-humata',                 'a': 'notebooklm',             'b': 'humata',                'cat': 'research',  'label': 'Gemini Notebook (NotebookLM) vs Humata'},
     {'slug': 'scite-vs-semantic-scholar',            'a': 'scite',                  'b': 'semantic-scholar',      'cat': 'research',  'label': 'Scite vs Semantic Scholar'},
     # ── Data (leader: Looker Studio, #2: Tableau AI) ─────────────────────────
     {'slug': 'looker-studio-vs-tableau-ai',          'a': 'looker-studio',          'b': 'tableau-ai',            'cat': 'data',      'label': 'Data Studio (Looker Studio) vs Tableau AI'},
@@ -132,8 +119,6 @@ COMPARISONS = [
     {'slug': 'photomath-vs-duolingo-max',            'a': 'photomath',              'b': 'duolingo-max',          'cat': 'education', 'label': 'Photomath vs Duolingo Super'},
     {'slug': 'khanmigo-vs-photomath',                'a': 'khanmigo',               'b': 'photomath',             'cat': 'education', 'label': 'Khanmigo vs Photomath'},
     {'slug': 'duolingo-max-vs-khanmigo',             'a': 'duolingo-max',           'b': 'khanmigo',              'cat': 'education', 'label': 'Duolingo Super vs Khanmigo'},
-    {'slug': 'youlearn-vs-notebooklm',               'a': 'youlearn',               'b': 'notebooklm',            'cat': 'education', 'label': 'YouLearn vs Gemini Notebook (NotebookLM)'},
-    {'slug': 'synthesis-vs-khanmigo',                'a': 'synthesis',              'b': 'khanmigo',              'cat': 'education', 'label': 'Synthesis vs Khanmigo'},
     # ── Presentations (leader: Gamma, #2: Slidesgo) ──────────────────────────
     {'slug': 'gamma-vs-beautiful-ai',                'a': 'gamma',                  'b': 'beautiful-ai',          'cat': 'presentations','label': 'Gamma vs Beautiful.ai'},
     {'slug': 'gamma-vs-pitch',                       'a': 'gamma',                  'b': 'pitch',                 'cat': 'presentations','label': 'Gamma vs Pitch'},
@@ -144,7 +129,6 @@ COMPARISONS = [
     {'slug': 'tradingview-vs-fiscal-ai',             'a': 'tradingview',            'b': 'fiscal-ai',               'cat': 'business',      'label': 'TradingView vs Fiscal.ai'},
     {'slug': 'koyfin-vs-tradingview',                'a': 'koyfin',                 'b': 'tradingview',           'cat': 'business',      'label': 'Koyfin vs TradingView'},
     {'slug': 'fiscal-ai-vs-koyfin',                  'a': 'fiscal-ai',                'b': 'koyfin',                'cat': 'business',      'label': 'Fiscal.ai vs Koyfin'},
-    {'slug': 'tickeron-vs-tradingview',              'a': 'tickeron',               'b': 'tradingview',           'cat': 'business',      'label': 'Tickeron vs TradingView'},
     {'slug': 'uptrends-ai-vs-koyfin',               'a': 'uptrends-ai',            'b': 'koyfin',                'cat': 'business',      'label': 'Uptrends.ai vs Koyfin'},
     # ── Code (new) ────────────────────────────────────────────────────────────
     {'slug': 'kiro-vs-github-copilot',              'a': 'kiro',                   'b': 'github-copilot',        'cat': 'code',          'label': 'Kiro vs GitHub Copilot'},
@@ -171,7 +155,6 @@ COMPARISONS = [
     # ── Marketing (new) ───────────────────────────────────────────────────────
     {'slug': 'adcreative-ai-vs-canva-ai',           'a': 'adcreative-ai',          'b': 'canva-ai',              'cat': 'marketing',     'label': 'AdCreative.ai vs Canva AI'},
     # ── Data (new) ────────────────────────────────────────────────────────────
-    {'slug': 'akkio-vs-julius-ai',                  'a': 'akkio',                  'b': 'julius-ai',             'cat': 'data',          'label': 'Akkio vs Julius AI'},
     # ── Новые инструменты по популярности, 2026-10-25 ─────────────────────────
     {'slug': 'openai-codex-vs-claude-code', 'a': 'openai-codex', 'b': 'claude-code', 'cat': 'code', 'label': "OpenAI Codex vs Claude Code"},
     {'slug': 'openai-codex-vs-github-copilot', 'a': 'openai-codex', 'b': 'github-copilot', 'cat': 'code', 'label': "OpenAI Codex vs GitHub Copilot"},
@@ -183,11 +166,25 @@ COMPARISONS = [
     {'slug': 'quizlet-vs-khanmigo', 'a': 'quizlet', 'b': 'khanmigo', 'cat': 'education', 'label': "Quizlet vs Khanmigo"},
     {'slug': 'power-bi-vs-tableau-ai', 'a': 'power-bi', 'b': 'tableau-ai', 'cat': 'data', 'label': "Microsoft Power BI vs Tableau AI"},
     {'slug': 'power-bi-vs-looker-studio', 'a': 'power-bi', 'b': 'looker-studio', 'cat': 'data', 'label': "Microsoft Power BI vs Data Studio (Looker Studio)"},
+    # Глобальный обзор 2026-12-28
+    {'slug': 'ahrefs-vs-semrush', 'a': 'ahrefs', 'b': 'semrush', 'cat': 'marketing', 'label': "Ahrefs vs Semrush"},
+    {'slug': 'clickup-vs-notion-ai', 'a': 'clickup', 'b': 'notion-ai', 'cat': 'productivity', 'label': "ClickUp vs Notion AI"},
+    {'slug': 'jobright-vs-teal', 'a': 'jobright', 'b': 'teal', 'cat': 'jobs', 'label': "Jobright vs Teal"},
+    {'slug': 'kickresume-vs-enhancv', 'a': 'kickresume', 'b': 'enhancv', 'cat': 'jobs', 'label': "Kickresume vs Enhancv"},
+    {'slug': 'veed-vs-capcut', 'a': 'veed', 'b': 'capcut', 'cat': 'video', 'label': "VEED vs CapCut"},
+    {'slug': 'turboscribe-vs-otter-ai', 'a': 'turboscribe', 'b': 'otter-ai', 'cat': 'voice', 'label': "TurboScribe vs Otter.ai"},
+    {'slug': 'suno-vs-google-flow-music', 'a': 'suno', 'b': 'google-flow-music', 'cat': 'voice', 'label': "Suno vs Google Flow Music"},
+    {'slug': 'google-antigravity-vs-cursor', 'a': 'google-antigravity', 'b': 'cursor', 'cat': 'code', 'label': "Google Antigravity vs Grok Build (Cursor)"},
+    {'slug': 'meshy-vs-tripo', 'a': 'meshy', 'b': 'tripo', 'cat': 'design', 'label': "Meshy vs Tripo"},
+    {'slug': 'genially-vs-prezi', 'a': 'genially', 'b': 'prezi', 'cat': 'presentations', 'label': "Genially vs Prezi"},
+    {'slug': 'picsart-vs-canva-ai', 'a': 'picsart', 'b': 'canva-ai', 'cat': 'image', 'label': "Picsart vs Canva AI"},
+    {'slug': 'scispace-vs-elicit', 'a': 'scispace', 'b': 'elicit', 'cat': 'research', 'label': "SciSpace vs Elicit"},
+    {'slug': 'seeking-alpha-vs-tipranks', 'a': 'seeking-alpha', 'b': 'tipranks', 'cat': 'business-investment', 'label': "Seeking Alpha vs TipRanks"},
+    {'slug': 'gauth-vs-photomath', 'a': 'gauth', 'b': 'photomath', 'cat': 'education', 'label': "Gauth vs Photomath"},
     {'slug': 'base44-vs-lovable', 'a': 'base44', 'b': 'lovable', 'cat': 'nocode', 'label': "Base44 vs Lovable"},
     {'slug': 'freepik-vs-midjourney', 'a': 'freepik', 'b': 'midjourney', 'cat': 'image', 'label': "Magnific (formerly Freepik) vs Midjourney"},
     {'slug': 'higgsfield-vs-runway', 'a': 'higgsfield', 'b': 'runway', 'cat': 'video', 'label': "Higgsfield vs Runway"},
     # ── Agents (new) ──────────────────────────────────────────────────────────
-    {'slug': 'autogpt-vs-manus',                    'a': 'autogpt',                'b': 'manus',                 'cat': 'agents',        'label': 'AutoGPT vs Manus'},
     # ── Education (new) ───────────────────────────────────────────────────────
     {'slug': 'coursera-coach-vs-khanmigo',          'a': 'coursera-coach',         'b': 'khanmigo',              'cat': 'education',     'label': 'Coursera Coach vs Khanmigo'},
     {'slug': 'socratic-vs-khanmigo',                'a': 'socratic-by-google',     'b': 'khanmigo',              'cat': 'education',     'label': 'Socratic vs Khanmigo'},
@@ -345,6 +342,7 @@ CATEGORY_DESCS = {
         'education':     ['{a} vs {b} for AI learning: compare content quality, personalization and pricing in 2026.',
                           'Learning with AI? {a} vs {b} — compare teaching quality, subjects and cost.',
                           '{a} or {b} for education? Full comparison of features, curriculum and pricing.'],
+        'jobs':          ['{a} vs {b} for job search and resumes: compare features, free plans and pricing in 2026.'],
         'presentations': ['{a} vs {b} for AI presentations: compare design quality, templates and pricing in 2026.',
                           '{a} or {b} — which makes better slides? Full AI presentation tool comparison.',
                           '{a} vs {b}: slide quality, customization and pricing — best AI presentation tool 2026.'],
@@ -404,6 +402,7 @@ CATEGORY_DESCS = {
         'education':     ['{a} vs {b} для обучения: качество контента, персонализация и цены в 2026.',
                           'Учитесь с AI? {a} vs {b} — качество, предметы и стоимость.',
                           '{a} или {b} для образования? Полное сравнение функций и цен.'],
+        'jobs':          ['{a} vs {b} для резюме и поиска работы: возможности, бесплатный тариф и цены в 2026.'],
         'presentations': ['{a} vs {b} для презентаций: дизайн, шаблоны и цены в 2026.',
                           '{a} или {b} — кто делает слайды лучше? Полное сравнение AI-инструментов.',
                           '{a} vs {b}: качество слайдов, кастомизация и цена — лучший выбор 2026.'],
@@ -433,6 +432,7 @@ CATEGORY_DESCS = {
         'data':          ['{a} vs {b} para análisis de datos AI: capacidades, integraciones y precios 2026.'],
         'research':      ['{a} vs {b} para investigación AI: precisión, fuentes y precios en 2026.'],
         'education':     ['{a} vs {b} para aprendizaje AI: calidad, personalización y precios 2026.'],
+        'jobs':          ['{a} vs {b} para buscar empleo y crear el currículum: funciones, plan gratis y precios 2026.'],
         'presentations': ['{a} vs {b} para presentaciones AI: diseño, plantillas y precios 2026.'],
     },
     'fr': {
@@ -460,6 +460,7 @@ CATEGORY_DESCS = {
         'data':          ['{a} vs {b} pour l\'analyse de données AI : capacités, intégrations et prix 2026.'],
         'research':      ['{a} vs {b} pour la recherche AI : précision, sources et prix en 2026.'],
         'education':     ['{a} vs {b} pour l\'apprentissage AI : qualité, personnalisation et prix 2026.'],
+        'jobs':          ['{a} vs {b} pour le CV et la recherche d’emploi : fonctions, offre gratuite et prix 2026.'],
         'presentations': ['{a} vs {b} pour les présentations AI : design, templates et prix 2026.'],
     },
     'de': {
@@ -486,6 +487,7 @@ CATEGORY_DESCS = {
         'data':          ['{a} vs {b} für KI-Datenanalyse: Funktionen, Integrationen und Preise 2026.'],
         'research':      ['{a} vs {b} für KI-Recherche: Genauigkeit, Quellen und Preise 2026.'],
         'education':     ['{a} vs {b} für KI-Lernen: Qualität, Personalisierung und Preise 2026.'],
+        'jobs':          ['{a} vs {b} für Lebenslauf und Jobsuche: Funktionen, Gratis-Tarif und Preise 2026.'],
         'presentations': ['{a} vs {b} für KI-Präsentationen: Design, Vorlagen und Preise 2026.'],
     },
     'pt': {
@@ -512,6 +514,7 @@ CATEGORY_DESCS = {
         'data':          ['{a} vs {b} para análise de dados AI: capacidades, integrações e preços 2026.'],
         'research':      ['{a} vs {b} para pesquisa AI: precisão, fontes e preços em 2026.'],
         'education':     ['{a} vs {b} para aprendizado AI: qualidade, personalização e preços 2026.'],
+        'jobs':          ['{a} vs {b} para currículo e busca de emprego: recursos, plano grátis e preços 2026.'],
         'presentations': ['{a} vs {b} para apresentações AI: design, templates e preços 2026.'],
     },
     'ua': {
@@ -538,6 +541,7 @@ CATEGORY_DESCS = {
         'data':          ['{a} vs {b} для аналізу даних AI: можливості, інтеграції та ціни 2026.'],
         'research':      ['{a} vs {b} для досліджень AI: точність, джерела та ціни 2026.'],
         'education':     ['{a} vs {b} для навчання AI: якість, персоналізація та ціни 2026.'],
+        'jobs':          ['{a} vs {b} для резюме та пошуку роботи: можливості, безкоштовний тариф і ціни 2026.'],
         'presentations': ['{a} vs {b} для презентацій AI: дизайн, шаблони та ціни 2026.'],
     },
     'he': {
@@ -564,6 +568,7 @@ CATEGORY_DESCS = {
         'data':          ['{a} vs {b} לניתוח נתונים AI: יכולות, אינטגרציות ומחירים 2026.'],
         'research':      ['{a} vs {b} למחקר AI: דיוק, מקורות ומחירים ב-2026.'],
         'education':     ['{a} vs {b} ללמידה AI: איכות, התאמה אישית ומחירים 2026.'],
+        'jobs':          ['{a} vs {b} לקורות חיים וחיפוש עבודה: יכולות, תוכנית חינמית ומחירים 2026.'],
         'presentations': ['{a} vs {b} למצגות AI: עיצוב, תבניות ומחירים 2026.'],
     },
 }

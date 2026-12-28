@@ -28,6 +28,7 @@ CATEGORIES = [
     ('nocode',        'No-Code App Builders',    '🏗️', '#457b9d'),
     ('education',     'Education & Learning',    '🎓', '#2a9d8f'),
     ('presentations', 'Presentations & Slides',  '🖥️', '#8338ec'),
+    ('jobs',          'Jobs & Resume',           '💼', '#0ea5e9'),
     # Категория отсутствовала в этом списке, из-за чего 5 опубликованных
     # инструментов (Fiscal.ai, Koyfin, Tickeron, TradingView, Uptrends.ai)
     # молча выпадали из статического каталога на всех 8 языках — 40 страниц

@@ -1,0 +1,63 @@
+{
+ "title": "Mejor IA para hacer un currículum",
+ "tile": "Crear un CV y una carta de presentación",
+ "meta_desc": "Crea o mejora tu currículum y tu carta de presentación con Kickresume, Enhancv y ChatGPT: borrador rápido, diseño adaptado a la oferta y mejor redacción.",
+ "answer": "Empieza con <b>Kickresume</b> si aún no tienes currículum y quieres una plantilla con un borrador hecho por IA, elige <b>Enhancv</b> si buscas un CV con buen diseño y adaptado a una oferta concreta, y usa <b>ChatGPT</b> para redactar mejor tu experiencia o preparar la carta de presentación.",
+ "picks": [
+  {
+   "slug": "kickresume",
+   "label": "Lo más rápido desde cero",
+   "why": "Escribes un puesto y Kickresume prepara un borrador del currículum que editas sección por sección en una plantilla. También redacta cartas de presentación, adapta el CV a una oferta y lo traduce, y tiene apps para iPhone y Android. La revisión para ATS, el software con el que las empresas ordenan las candidaturas, y la mayoría de las funciones de IA requieren un plan de pago."
+  },
+  {
+   "slug": "enhancv",
+   "label": "Buen diseño y adaptado a la oferta",
+   "why": "Enhancv combina plantillas cuidadas con una IA que redacta resúmenes y logros. Añades una oferta y te propone cambios que tú apruebas, mientras su Resume Checker revisa el contenido, el diseño, la gramática y las palabras clave. La versión gratuita es solo una prueba corta: después puedes abrir tu CV, pero no editarlo sin pagar."
+  },
+  {
+   "slug": "chatgpt",
+   "label": "Ideal para redactar textos y cartas",
+   "why": "Pega tu currículum actual y la oferta, y pide a ChatGPT que reformule tu experiencia, la acorte o redacte una carta con el tono que quieras. Puedes seguir puliendo el texto en la misma conversación. Es un asistente general, no un creador de currículums, y puede equivocarse con total seguridad, así que revisa cada línea."
+  }
+ ],
+ "choose": [
+  {
+   "icon": "📄",
+   "text": "Aún no tienes currículum y quieres un borrador decente hoy mismo",
+   "slug": "kickresume"
+  },
+  {
+   "icon": "🎯",
+   "text": "Tienes experiencia y quieres un CV con buen diseño que encaje con una oferta concreta",
+   "slug": "enhancv"
+  },
+  {
+   "icon": "✍️",
+   "text": "Ya tienes currículum y solo necesitas mejorar la redacción o escribir una carta",
+   "slug": "chatgpt"
+  },
+  {
+   "icon": "📋",
+   "text": "Te postulas a muchas ofertas y pierdes la cuenta de cómo va cada una",
+   "slug": "teal"
+  }
+ ],
+ "steps": [
+  "Reúne primero los datos: empleos, fechas, tareas y resultados que puedas demostrar.",
+  "Elige una oferta concreta y anota las habilidades y palabras que se repiten.",
+  "Pide un borrador a la IA o pega tu currículum actual para que lo adapte a esa oferta.",
+  "Revisa cada línea: quita lo que no hayas hecho y corrige fechas, cargos y exageraciones.",
+  "Guarda el archivo, léelo una vez más como si fueras la empresa y escribe una carta breve para ese mismo puesto."
+ ],
+ "faq": [
+  {
+   "q": "¿Se nota si un currículum está hecho con IA?",
+   "a": "Pueden sospecharlo si el texto es genérico. Deja que la IA escriba el borrador y luego añade tus propios ejemplos, resultados reales y frases que podrías repetir en una entrevista."
+  },
+  {
+   "q": "¿Qué es un ATS y mi currículum tiene que superarlo?",
+   "a": "Un ATS es un software que muchas empresas usan para recibir y ordenar candidaturas. Una estructura sencilla y las palabras de la oferta le facilitan la lectura. Kickresume y Enhancv incluyen su propia revisión, pero una buena puntuación no garantiza una entrevista."
+  }
+ ],
+ "query": "Ayúdame a adaptar mi currículum a un puesto de responsable de marketing y a escribir la carta de presentación"
+}

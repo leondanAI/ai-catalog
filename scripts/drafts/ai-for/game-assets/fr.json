@@ -1,0 +1,63 @@
+{
+  "title": "Meilleure IA pour créer des assets de jeu",
+  "tile": "Créer des modèles 3D et visuels de jeu",
+  "meta_desc": "Créez des assets de jeu avec l'IA : Meshy et Tripo AI pour les modèles 3D (Unity, Unreal Engine), Leonardo AI pour la 2D. Des assets, pas un jeu complet.",
+  "answer": "Choisissez <b>Meshy</b> pour passer d'une description ou d'une photo à un modèle 3D texturé, riggé et animé, <b>Tripo AI</b> quand il vous faut des maillages propres et légers pour un moteur de jeu, et <b>Leonardo AI</b> pour les visuels 2D et les concepts. Ces outils créent des assets, pas un jeu terminé : pour le code, il vous faut un assistant de programmation.",
+  "picks": [
+    {
+      "slug": "meshy",
+      "label": "De l'idée au modèle animé",
+      "why": "Décrivez un objet ou un personnage, ou importez une photo, un croquis ou un concept art, et Meshy construit un modèle 3D que vous pouvez texturer, rigger et animer. Il peut créer une version low-poly pour les jeux, et ses plugins envoient les modèles vers Unity, Unreal Engine, Godot et Roblox Studio. Les personnages principaux très détaillés peuvent demander des retouches dans un éditeur 3D comme Blender."
+    },
+    {
+      "slug": "tripo",
+      "label": "Des maillages propres pour les moteurs",
+      "why": "Tripo AI transforme un texte ou des images en modèles 3D et dispose d'un modèle dédié aux jeux, qui construit des maillages propres en quads, plus faciles à modifier, à rigger et à animer. Il peut préparer plusieurs versions d'un même asset avec différents niveaux de détail et se connecte à Unity, Unreal Engine, Godot et Blender. Les modèles créés avec la formule gratuite sont publics et non commerciaux : pour un jeu que vous vendez, il faut une formule payante."
+    },
+    {
+      "slug": "leonardo-ai",
+      "label": "Des visuels 2D dans un même style",
+      "why": "Leonardo AI crée des images pour les développeurs de jeux et les concept artists : personnages, objets, scènes. Vous pouvez partir d'un croquis, ou entraîner un modèle personnel sur vos images pour garder le même style ou le même personnage dans toute une série. Les nombreux modèles et réglages demandent un temps d'apprentissage, et avec la formule gratuite, tout ce que vous créez est public."
+    }
+  ],
+  "choose": [
+    {
+      "icon": "🧍",
+      "text": "Il vous faut des personnages ou des objets avec textures, squelette et animations prêtes",
+      "slug": "meshy"
+    },
+    {
+      "icon": "🧱",
+      "text": "Il vous faut des modèles légers et propres, ou plusieurs niveaux de détail du même asset",
+      "slug": "tripo"
+    },
+    {
+      "icon": "🎨",
+      "text": "Il vous faut des visuels 2D, des concepts ou une série d'images dans un même style",
+      "slug": "leonardo-ai"
+    },
+    {
+      "icon": "💻",
+      "text": "Il vous faut le code du jeu, pas seulement les assets",
+      "slug": "claude-code"
+    }
+  ],
+  "steps": [
+    "Listez les assets nécessaires et fixez un style, avec une courte description ou quelques images de référence.",
+    "Créez d'abord des concepts 2D, puis utilisez le meilleur comme base du modèle 3D.",
+    "Générez plusieurs versions, choisissez-en une et adaptez le nombre de polygones à ce que votre jeu peut supporter, surtout sur mobile.",
+    "Exportez dans un format lu par votre moteur, comme FBX ou GLB, et vérifiez l'échelle, les textures et l'animation dans Unity ou Unreal Engine.",
+    "Vérifiez la licence avant la sortie, et utilisez un assistant de programmation pour la logique du jeu."
+  ],
+  "faq": [
+    {
+      "q": "L'IA peut-elle créer un jeu entier à ma place ?",
+      "a": "Pas ces outils. Meshy, Tripo AI et Leonardo AI créent des modèles, des textures et des images. Il faut encore assembler le jeu dans un moteur, et un assistant de programmation comme Claude Code peut vous aider pour le code."
+    },
+    {
+      "q": "Puis-je utiliser des assets créés par IA dans un jeu que je vends ?",
+      "a": "Souvent oui, mais cela dépend de l'outil et de la formule. Meshy l'autorise avec la formule gratuite si vous le créditez ; Tripo AI réserve les modèles de sa formule gratuite à un usage non commercial, il y faut donc une formule payante. Lisez la licence en vigueur et n'importez pas d'images dont vous n'avez pas les droits."
+    }
+  ],
+  "query": "J'ai besoin de personnages et d'objets 3D low-poly pour mon jeu mobile sous Unity"
+}

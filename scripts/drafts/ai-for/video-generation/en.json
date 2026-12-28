@@ -1,8 +1,8 @@
 {
  "title": "Best AI to generate videos",
  "tile": "Make a video from text or a photo",
- "meta_desc": "Turn text or a photo into video clips and ads. See why Kling AI, Google Veo and Higgsfield fit this task, from cinematic shots to multi-model ad workflows.",
- "answer": "Pick <b>Kling AI</b> for polished short clips you build shot by shot, <b>Google Veo</b> when you need audio generated along with the video, and <b>Higgsfield</b> if you want to test several video models, including both, inside one ad-focused workspace.",
+ "meta_desc": "Turn text or a photo into video clips and ads. See why Kling AI, Google Flow (Veo) and Higgsfield fit this task, from cinematic shots to ad workflows.",
+ "answer": "Pick <b>Kling AI</b> for polished short clips you build shot by shot, <b>Google Flow (Veo)</b> when you want short clips with spoken dialogue and an easy way to join them into scenes, and <b>Higgsfield</b> if you want to test several video models, including Kling and Veo, inside one ad-focused workspace.",
  "picks": [
   {
    "slug": "kling-ai",
@@ -11,13 +11,13 @@
   },
   {
    "slug": "google-veo-3",
-   "label": "Short clips with built-in audio",
-   "why": "Google Veo creates short clips from a text prompt or a single photo, and generates matching audio, like dialogue, effects and ambience, in the same step, so you don't add sound separately. It lives inside Google Flow and the Gemini app, and developers can call it through an API with clear per-use pricing. The main trade-off is that each clip is short, so longer ads need several generations stitched together."
+   "label": "Short clips with dialogue",
+   "why": "Google Flow (Veo) is Google's studio for short video clips. You start from text, your own images or an existing video, and it can create characters who speak with matching lip movement. Its agent helps plan scenes and make variations, and you can join clips into a longer video. Each clip is short, and the service isn't available in every country."
   },
   {
    "slug": "higgsfield",
    "label": "One subscription, many video models",
-   "why": "Higgsfield is a workspace where you pick a model, including Kling and Google Veo, for each job, rather than subscribing to each one separately. It adds ready-made tools for ads, product placement and AI presenters, so you can go from a brief to a finished ad without leaving the platform. Costs run on credits that vary by model and resolution, so it takes a bit of planning to keep a budget steady."
+   "why": "Higgsfield is a workspace where you pick a model, including Kling and Veo, for each job, rather than subscribing to each one separately. It adds ready-made tools for ads, product placement and AI presenters, so you can go from a brief to a finished ad without leaving the platform. Costs run on credits that vary by model and resolution, so it takes a bit of planning to keep a budget steady."
   }
  ],
  "choose": [
@@ -27,8 +27,8 @@
    "slug": "kling-ai"
   },
   {
-   "icon": "🔊",
-   "text": "You need the clip to come with matching sound already built in",
+   "icon": "💬",
+   "text": "You want a short clip where characters speak, or help with planning the scenes",
    "slug": "google-veo-3"
   },
   {
@@ -52,11 +52,11 @@
  "faq": [
   {
    "q": "Can I turn a single photo into a moving video?",
-   "a": "Yes. Kling AI, Google Veo and Higgsfield all support image-to-video, so you upload a still photo and the tool animates it into a short clip based on your prompt."
+   "a": "Yes. Kling AI, Google Flow (Veo) and Higgsfield all support image-to-video, so you upload a still photo and the tool animates it into a short clip based on your prompt."
   },
   {
    "q": "Will the clip come with sound, or do I need to add it separately?",
-   "a": "Google Veo generates audio in the same step as the video. Kling AI also produces audio with its clips. On Higgsfield, whether you get built-in audio depends on which underlying model you pick for the job."
+   "a": "Kling AI generates audio together with its clips. Google Flow (Veo) can create clips with spoken dialogue. On Higgsfield, whether you get built-in audio depends on which underlying model you pick for the job."
   }
  ],
  "query": "I need to turn a product photo into a short video ad with sound"

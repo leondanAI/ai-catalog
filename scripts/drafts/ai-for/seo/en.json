@@ -1,8 +1,8 @@
 {
  "title": "Best AI for SEO",
  "tile": "Grow traffic from Google and AI",
- "meta_desc": "Grow your site in Google search and AI answers with Semrush, Surfer SEO and Frase — tools for SEO data, content scoring and AI visibility tracking.",
- "answer": "Use <b>Semrush</b> if you want one platform for keyword research, rankings and AI-answer tracking together, pick <b>Surfer SEO</b> to write pages graded against both ranking pages and AI answer engines, and choose <b>Frase</b> if you want an agent that researches, drafts and publishes content scored for both SEO and AI citation.",
+ "meta_desc": "Grow your site in Google search and AI answers with Semrush, Ahrefs and Surfer SEO: keyword and backlink data, content scoring and AI visibility tracking.",
+ "answer": "Use <b>Semrush</b> if you want keyword research, site audits and AI-answer tracking on one platform, pick <b>Ahrefs</b> if backlinks and competitor research matter most, and choose <b>Surfer SEO</b> if you mainly write pages and want them scored against what already ranks.",
  "picks": [
   {
    "slug": "semrush",
@@ -10,14 +10,14 @@
    "why": "Semrush gives you keyword research, rank tracking, backlink data and site audits alongside a toolkit that watches how your brand shows up in AI answers. You set up a project, pull a site audit, build keyword lists, then check the AI visibility reports to see where you're mentioned. It covers a lot of ground, so expect some time to learn where everything lives."
   },
   {
+   "slug": "ahrefs",
+   "label": "Backlinks and competitor research",
+   "why": "Ahrefs brings together backlink data, keyword research, competitor analysis, rank tracking and technical site audits. You study who links to your competitors, find topics worth covering, then compare your draft with top-ranking pages in AI Content Helper; Brand Radar shows whether AI answers mention your brand. The extended AI tools are sold as add-ons, so check what your plan includes."
+  },
+  {
    "slug": "surferseo",
    "label": "Write pages, track AI mentions",
    "why": "Surfer SEO pairs its Content Editor, which scores your draft against pages already ranking, with tracking of brand mentions inside AI answer engines. You write or edit inside the editor to hit the on-page targets, then check the AI visibility reports to see if your pages get cited. AI-answer tracking is still a new field, so treat the numbers as a guide, not a final verdict."
-  },
-  {
-   "slug": "frase",
-   "label": "Agent drafts and publishes content",
-   "why": "Frase runs an agent that researches a topic, drafts the article, scores it for both SEO and AI-citation potential, and can publish it straight to your site. You give it a topic, let it build the piece, then review the dual score before it goes live. Article and page limits per plan mean heavy publishers may need to watch their usage."
   }
  ],
  "choose": [
@@ -27,19 +27,19 @@
    "slug": "semrush"
   },
   {
+   "icon": "🔗",
+   "text": "You want to know who links to you and your competitors",
+   "slug": "ahrefs"
+  },
+  {
    "icon": "✍️",
    "text": "You're writing pages and want a score against ranking competitors",
    "slug": "surferseo"
   },
   {
-   "icon": "🤖",
-   "text": "You want an agent to research, draft and publish content for you",
-   "slug": "frase"
-  },
-  {
-   "icon": "📊",
-   "text": "You already manage a content inventory and want LLM visibility added to it",
-   "slug": "clearscope"
+   "icon": "📝",
+   "text": "You want long, researched articles drafted for you, plus tracking of your brand in AI answers",
+   "slug": "writesonic"
   }
  ],
  "steps": [

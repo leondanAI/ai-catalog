@@ -499,6 +499,10 @@ def generate_lang_page(html, lang, page, title, desc):
     }
     if lang in PLACEHOLDER_TR:
         html = html.replace('E.g. I need to transcribe a 2-hour meeting into key points…', PLACEHOLDER_TR[lang])
+        # Подсказка на кнопке подборщика — её же читает экранный диктор.
+        FIND_TR = {'ru': 'Подобрать инструменты', 'es': 'Buscar herramientas', 'fr': 'Trouver des outils', 'de': 'Tools finden',
+                   'pt': 'Encontrar ferramentas', 'ua': 'Підібрати інструменти', 'he': 'חיפוש כלים'}
+        html = html.replace('onclick="tfFind()" title="Find tools"', f'onclick="tfFind()" title="{FIND_TR[lang]}"')
 
     # Translate "Show all" button in directory
     SHOW_ALL = {

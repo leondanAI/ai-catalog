@@ -21,7 +21,7 @@ DRAFTS = os.path.join(HERE, 'drafts', 'categories')
 STALE = re.compile(r'[$€£₪]|\b\d+[.,]\d+\b|\b20\d\d\b|\b\d+\s?(M|K|B)\+|\b\d+\s?%|\bv\d', re.I)
 # порядок — как в каталоге (generate-static-content.py CATEGORIES)
 ORDER = ['chat', 'agents', 'code', 'writing', 'marketing', 'image', 'video', 'design', 'voice',
-         'productivity', 'research', 'data', 'nocode', 'education', 'presentations', 'business-investment']
+         'productivity', 'research', 'data', 'nocode', 'education', 'presentations', 'jobs', 'business-investment']
 
 CREATE = """CREATE TABLE IF NOT EXISTS categories (
   slug text NOT NULL,

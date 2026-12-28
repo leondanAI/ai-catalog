@@ -1,8 +1,8 @@
 {
  "title": "Beste KI für SEO",
  "tile": "Mehr Traffic aus Google und KI",
- "meta_desc": "Mehr Sichtbarkeit bei Google und in KI-Antworten mit Semrush, Surfer SEO und Frase — Tools für SEO-Daten, Content-Scoring und KI-Sichtbarkeits-Tracking.",
- "answer": "Nutze <b>Semrush</b>, wenn du eine einzige Plattform für Keyword-Recherche, Rankings und KI-Antworten-Tracking möchtest, wähle <b>Surfer SEO</b>, um Texte zu schreiben, die sowohl gegen rankende Seiten als auch gegen KI-Antwortmaschinen bewertet werden, und entscheide dich für <b>Frase</b>, wenn du einen Agenten willst, der Inhalte recherchiert, verfasst und veröffentlicht, die sowohl für SEO als auch für KI-Zitierungen bewertet werden.",
+ "meta_desc": "Mehr Sichtbarkeit bei Google und in KI-Antworten mit Semrush, Ahrefs und Surfer SEO: Keywords, Backlinks, Content-Bewertung und KI-Tracking im Überblick.",
+ "answer": "Nutze <b>Semrush</b>, wenn du Keyword-Recherche, Website-Audits und das Tracking von KI-Antworten auf einer Plattform willst, nimm <b>Ahrefs</b>, wenn dir Backlinks und Wettbewerbsanalyse am wichtigsten sind, und wähle <b>Surfer SEO</b>, wenn du vor allem Seiten schreibst und sie mit bereits rankenden Seiten vergleichen willst.",
  "picks": [
   {
    "slug": "semrush",
@@ -10,14 +10,14 @@
    "why": "Semrush bietet dir Keyword-Recherche, Rank-Tracking, Backlink-Daten und Website-Audits sowie ein Toolkit, das beobachtet, wie deine Marke in KI-Antworten auftaucht. Du legst ein Projekt an, führst ein Site-Audit durch, erstellst Keyword-Listen und prüfst dann die KI-Sichtbarkeitsberichte, um zu sehen, wo du erwähnt wirst. Das Tool deckt sehr viel ab, daher solltest du etwas Zeit einplanen, um dich zurechtzufinden."
   },
   {
+   "slug": "ahrefs",
+   "label": "Backlinks und Wettbewerbsanalyse",
+   "why": "Ahrefs vereint Backlink-Daten, Keyword-Recherche, Wettbewerbsanalyse, Rank-Tracking und technische Website-Audits. Du siehst dir an, wer auf deine Mitbewerber verlinkt, findest lohnende Themen und vergleichst deinen Entwurf im AI Content Helper mit den bestplatzierten Seiten; Brand Radar zeigt, ob KI-Antworten deine Marke erwähnen. Die erweiterten KI-Tools werden als Add-ons verkauft, prüfe also, was dein Plan enthält."
+  },
+  {
    "slug": "surferseo",
    "label": "Texte schreiben, KI-Erwähnungen verfolgen",
    "why": "Surfer SEO kombiniert seinen Content Editor, der deinen Entwurf mit bereits rankenden Seiten vergleicht, mit dem Tracking von Markenerwähnungen in KI-Antwortmaschinen. Du schreibst oder bearbeitest im Editor, um die On-Page-Vorgaben zu erfüllen, und prüfst danach die KI-Sichtbarkeitsberichte, um zu sehen, ob deine Seiten zitiert werden. Das Tracking von KI-Antworten ist noch ein junges Feld, behandle die Zahlen also eher als Orientierung denn als endgültiges Urteil."
-  },
-  {
-   "slug": "frase",
-   "label": "Agent verfasst und veröffentlicht Inhalte",
-   "why": "Frase betreibt einen Agenten, der ein Thema recherchiert, den Artikel verfasst, ihn sowohl für SEO als auch für das Zitierpotenzial in KI-Antworten bewertet und ihn direkt auf deiner Website veröffentlichen kann. Du gibst ein Thema vor, lässt den Text erstellen und prüfst dann die doppelte Bewertung, bevor er live geht. Begrenzungen bei Artikeln und Seiten je nach Plan bedeuten, dass Vielpublisher ihren Verbrauch im Blick behalten sollten."
   }
  ],
  "choose": [
@@ -27,19 +27,19 @@
    "slug": "semrush"
   },
   {
+   "icon": "🔗",
+   "text": "Du willst wissen, wer auf dich und deine Mitbewerber verlinkt",
+   "slug": "ahrefs"
+  },
+  {
    "icon": "✍️",
    "text": "Du schreibst Seiten und willst eine Bewertung im Vergleich zu rankenden Mitbewerbern",
    "slug": "surferseo"
   },
   {
-   "icon": "🤖",
-   "text": "Du willst einen Agenten, der Inhalte für dich recherchiert, verfasst und veröffentlicht",
-   "slug": "frase"
-  },
-  {
-   "icon": "📊",
-   "text": "Du verwaltest bereits ein Content-Inventar und willst LLM-Sichtbarkeit ergänzen",
-   "slug": "clearscope"
+   "icon": "📝",
+   "text": "Du willst dir lange, recherchierte Artikel entwerfen lassen und deine Marke in KI-Antworten verfolgen",
+   "slug": "writesonic"
   }
  ],
  "steps": [

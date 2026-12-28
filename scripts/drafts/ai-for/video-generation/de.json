@@ -1,8 +1,8 @@
 {
  "title": "Beste KI, um Videos zu erstellen",
  "tile": "Video aus Text oder Foto erstellen",
- "meta_desc": "Text oder Foto in Videoclips und Werbespots verwandeln. Kling AI, Google Veo und Higgsfield im Vergleich, von Kinoaufnahmen bis zu Multi-Modell-Workflows.",
- "answer": "Wähle <b>Kling AI</b> für ausgefeilte kurze Clips, die du Einstellung für Einstellung aufbaust, <b>Google Veo</b>, wenn du Audio direkt mitgeneriert haben willst, und <b>Higgsfield</b>, wenn du mehrere Video-Modelle, einschließlich beider, in einem auf Werbung ausgerichteten Arbeitsbereich testen möchtest.",
+ "meta_desc": "Text oder Foto in Videoclips und Werbespots verwandeln: Kling AI, Google Flow (Veo) und Higgsfield im Vergleich, von Kinoaufnahmen bis zu Werbe-Workflows.",
+ "answer": "Wähle <b>Kling AI</b> für ausgefeilte kurze Clips, die du Einstellung für Einstellung aufbaust, <b>Google Flow (Veo)</b>, wenn du kurze Clips mit gesprochenen Dialogen willst, die sich leicht zu Szenen verbinden lassen, und <b>Higgsfield</b>, wenn du mehrere Video-Modelle, darunter Kling und Veo, in einem auf Werbung ausgerichteten Arbeitsbereich testen möchtest.",
  "picks": [
   {
    "slug": "kling-ai",
@@ -11,13 +11,13 @@
   },
   {
    "slug": "google-veo-3",
-   "label": "Kurze Clips mit eingebautem Ton",
-   "why": "Google Veo erstellt kurze Clips aus einem Text-Prompt oder einem einzelnen Foto und erzeugt dazu passenden Ton, etwa Dialoge, Effekte und Atmosphäre, im selben Schritt, sodass du den Ton nicht separat hinzufügen musst. Es ist in Google Flow und der Gemini-App integriert, und Entwickler können es über eine API mit klarer Abrechnung pro Nutzung ansteuern. Der Nachteil: Jeder Clip ist kurz, längere Werbespots müssen aus mehreren Generierungen zusammengesetzt werden."
+   "label": "Kurze Clips mit Dialogen",
+   "why": "Google Flow (Veo) ist Googles Studio für kurze Videoclips. Du startest mit Text, eigenen Bildern oder einem vorhandenen Video, und es kann Figuren erzeugen, die lippensynchron sprechen. Ein Agent hilft beim Planen von Szenen und bei Varianten, und du kannst Clips zu einem längeren Video verbinden. Jeder einzelne Clip ist kurz, und der Dienst ist nicht in jedem Land verfügbar."
   },
   {
    "slug": "higgsfield",
    "label": "Ein Abo, viele Video-Modelle",
-   "why": "Higgsfield ist ein Arbeitsbereich, in dem du für jeden Job ein Modell auswählst, darunter Kling und Google Veo, statt jedes einzeln zu abonnieren. Es bietet fertige Tools für Werbung, Produktplatzierung und KI-Präsentatoren, sodass du vom Briefing bis zum fertigen Spot alles auf einer Plattform erledigst. Die Kosten laufen über Credits, die je nach Modell und Auflösung variieren, weshalb etwas Planung nötig ist, um das Budget im Griff zu behalten."
+   "why": "Higgsfield ist ein Arbeitsbereich, in dem du für jeden Job ein Modell auswählst, darunter Kling und Veo, statt jedes einzeln zu abonnieren. Es bietet fertige Tools für Werbung, Produktplatzierung und KI-Präsentatoren, sodass du vom Briefing bis zum fertigen Spot alles auf einer Plattform erledigst. Die Kosten laufen über Credits, die je nach Modell und Auflösung variieren, weshalb etwas Planung nötig ist, um das Budget im Griff zu behalten."
   }
  ],
  "choose": [
@@ -27,8 +27,8 @@
    "slug": "kling-ai"
   },
   {
-   "icon": "🔊",
-   "text": "Der Clip soll bereits mit passendem Ton geliefert werden",
+   "icon": "💬",
+   "text": "Du willst einen kurzen Clip, in dem Figuren sprechen, oder Hilfe beim Planen der Szenen",
    "slug": "google-veo-3"
   },
   {
@@ -52,11 +52,11 @@
  "faq": [
   {
    "q": "Kann ich ein einzelnes Foto in ein bewegtes Video verwandeln?",
-   "a": "Ja. Kling AI, Google Veo und Higgsfield unterstützen alle Image-to-Video: Du lädst ein Standbild hoch, und das Tool animiert es basierend auf deinem Prompt zu einem kurzen Clip."
+   "a": "Ja. Kling AI, Google Flow (Veo) und Higgsfield unterstützen alle Image-to-Video: Du lädst ein Standbild hoch, und das Tool animiert es basierend auf deinem Prompt zu einem kurzen Clip."
   },
   {
    "q": "Wird der Clip mit Ton geliefert, oder muss ich ihn separat hinzufügen?",
-   "a": "Google Veo erzeugt Audio im selben Schritt wie das Video. Auch Kling AI liefert Ton direkt mit den Clips. Bei Higgsfield hängt es davon ab, welches zugrunde liegende Modell du für den jeweiligen Job auswählst."
+   "a": "Kling AI erzeugt den Ton zusammen mit den Clips. Google Flow (Veo) kann Clips mit gesprochenen Dialogen erstellen. Bei Higgsfield hängt es davon ab, welches zugrunde liegende Modell du für den jeweiligen Job auswählst."
   }
  ],
  "query": "Ich möchte ein Produktfoto in einen kurzen Werbe-Videoclip mit Ton verwandeln"

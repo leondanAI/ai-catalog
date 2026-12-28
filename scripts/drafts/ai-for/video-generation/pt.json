@@ -1,8 +1,8 @@
 {
  "title": "Melhor IA para gerar vídeos",
  "tile": "Criar um vídeo a partir de texto ou foto",
- "meta_desc": "Transforme texto ou foto em vídeos e anúncios. Veja por que Kling AI, Google Veo e Higgsfield se destacam, de cenas cinematográficas a fluxos multimodelo.",
- "answer": "Escolha <b>Kling AI</b> para clipes curtos e bem acabados que você monta cena por cena, <b>Google Veo</b> quando precisar de áudio gerado junto com o vídeo, e <b>Higgsfield</b> se quiser testar vários modelos de vídeo, incluindo os dois anteriores, dentro de um só workspace focado em anúncios.",
+ "meta_desc": "Transforme texto ou foto em vídeos e anúncios com Kling AI, Google Flow (Veo) e Higgsfield: de cenas cinematográficas a vários modelos em um só lugar.",
+ "answer": "Escolha <b>Kling AI</b> para clipes curtos e bem acabados que você monta cena por cena, <b>Google Flow (Veo)</b> quando quiser clipes curtos com diálogos, fáceis de juntar em cenas, e <b>Higgsfield</b> se quiser testar vários modelos de vídeo, incluindo Kling e Veo, dentro de um só workspace focado em anúncios.",
  "picks": [
   {
    "slug": "kling-ai",
@@ -11,13 +11,13 @@
   },
   {
    "slug": "google-veo-3",
-   "label": "Clipes curtos com áudio incluído",
-   "why": "O Google Veo cria clipes curtos a partir de um prompt de texto ou de uma única foto, e gera o áudio correspondente, como diálogos, efeitos e ambientação, na mesma etapa, então você não precisa adicionar som separadamente. Ele funciona dentro do Google Flow e do app Gemini, e desenvolvedores podem acessá-lo por API com preços claros por uso. A principal desvantagem é que cada clipe é curto, então anúncios mais longos exigem várias gerações combinadas."
+   "label": "Clipes curtos com diálogos",
+   "why": "O Google Flow (Veo) é o estúdio do Google para clipes de vídeo curtos. Você parte de um texto, das suas próprias imagens ou de um vídeo existente, e ele pode criar personagens que falam com os lábios sincronizados. O agente ajuda a planejar cenas e a criar variações, e dá para juntar os clipes em um vídeo mais longo. Cada clipe é curto, e o serviço não está disponível em todos os países."
   },
   {
    "slug": "higgsfield",
    "label": "Uma assinatura, vários modelos de vídeo",
-   "why": "O Higgsfield é um workspace onde você escolhe um modelo, incluindo Kling e Google Veo, para cada tarefa, em vez de assinar cada um separadamente. Ele traz ferramentas prontas para anúncios, inserção de produtos e apresentadores de IA, então dá para ir do briefing ao anúncio finalizado sem sair da plataforma. Os custos funcionam por créditos que variam conforme o modelo e a resolução, então exige um pouco de planejamento para manter o orçamento sob controle."
+   "why": "O Higgsfield é um workspace onde você escolhe um modelo, incluindo Kling e Veo, para cada tarefa, em vez de assinar cada um separadamente. Ele traz ferramentas prontas para anúncios, inserção de produtos e apresentadores de IA, então dá para ir do briefing ao anúncio finalizado sem sair da plataforma. Os custos funcionam por créditos que variam conforme o modelo e a resolução, então exige um pouco de planejamento para manter o orçamento sob controle."
   }
  ],
  "choose": [
@@ -27,8 +27,8 @@
    "slug": "kling-ai"
   },
   {
-   "icon": "🔊",
-   "text": "Você precisa que o clipe já venha com som correspondente incluído",
+   "icon": "💬",
+   "text": "Você quer um clipe curto em que os personagens falem, ou ajuda para planejar as cenas",
    "slug": "google-veo-3"
   },
   {
@@ -52,11 +52,11 @@
  "faq": [
   {
    "q": "Posso transformar uma única foto em um vídeo em movimento?",
-   "a": "Sim. Kling AI, Google Veo e Higgsfield oferecem a função de imagem para vídeo, então você envia uma foto estática e a ferramenta a anima em um clipe curto com base no seu prompt."
+   "a": "Sim. Kling AI, Google Flow (Veo) e Higgsfield oferecem a função de imagem para vídeo, então você envia uma foto estática e a ferramenta a anima em um clipe curto com base no seu prompt."
   },
   {
    "q": "O clipe já vem com som ou preciso adicionar separadamente?",
-   "a": "O Google Veo gera áudio na mesma etapa do vídeo. O Kling AI também produz áudio junto com seus clipes. No Higgsfield, ter ou não áudio incluído depende de qual modelo subjacente você escolher para a tarefa."
+   "a": "O Kling AI gera o áudio junto com seus clipes. O Google Flow (Veo) pode criar clipes com diálogos falados. No Higgsfield, ter ou não áudio incluído depende de qual modelo subjacente você escolher para a tarefa."
   }
  ],
  "query": "Preciso transformar a foto de um produto em um anúncio em vídeo curto com som"

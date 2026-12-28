@@ -1,0 +1,63 @@
+{
+ "title": "Melhor IA para fazer currículo",
+ "tile": "Criar currículo e carta de apresentação",
+ "meta_desc": "Crie ou melhore seu currículo e sua carta de apresentação com Kickresume, Enhancv e ChatGPT: rascunho rápido, design alinhado à vaga e textos melhores.",
+ "answer": "Comece pelo <b>Kickresume</b> se você ainda não tem currículo e quer um modelo com um rascunho feito por IA, escolha o <b>Enhancv</b> se quer um currículo com bom design e adaptado a uma vaga específica, e use o <b>ChatGPT</b> para descrever melhor sua experiência ou escrever a carta de apresentação.",
+ "picks": [
+  {
+   "slug": "kickresume",
+   "label": "O mais rápido do zero",
+   "why": "Você informa um cargo e o Kickresume monta um rascunho de currículo, que você edita seção por seção em um modelo pronto. Ele também escreve cartas de apresentação, adapta o currículo a uma vaga e o traduz, e tem apps para iPhone e Android. A verificação para ATS, o software que as empresas usam para organizar candidaturas, e a maioria dos recursos de IA exigem um plano pago."
+  },
+  {
+   "slug": "enhancv",
+   "label": "Bom design e alinhado à vaga",
+   "why": "O Enhancv combina modelos caprichados com uma IA que escreve o resumo e os tópicos sobre sua experiência. Você adiciona uma vaga e recebe sugestões de mudanças para aprovar, enquanto o Resume Checker analisa conteúdo, layout, gramática e palavras-chave. A versão gratuita é só um teste curto: depois dele, dá para abrir o currículo, mas não editar sem pagar."
+  },
+  {
+   "slug": "chatgpt",
+   "label": "Ideal para textos e cartas",
+   "why": "Cole seu currículo atual e a descrição da vaga e peça ao ChatGPT para reescrever sua experiência, encurtar o texto ou redigir uma carta no tom que você quiser. Dá para continuar ajustando na mesma conversa. Ele é um assistente geral, não um criador de currículos, e pode errar com muita confiança, então confira cada linha."
+  }
+ ],
+ "choose": [
+  {
+   "icon": "📄",
+   "text": "Você ainda não tem currículo e quer um bom rascunho hoje",
+   "slug": "kickresume"
+  },
+  {
+   "icon": "🎯",
+   "text": "Você tem experiência e quer um currículo com bom design para uma vaga específica",
+   "slug": "enhancv"
+  },
+  {
+   "icon": "✍️",
+   "text": "Você já tem currículo e só precisa melhorar o texto ou escrever uma carta",
+   "slug": "chatgpt"
+  },
+  {
+   "icon": "📋",
+   "text": "Você se candidata a muitas vagas e perde o controle de como está cada uma",
+   "slug": "teal"
+  }
+ ],
+ "steps": [
+  "Reúna primeiro os fatos: empregos, datas, tarefas e resultados que você pode comprovar.",
+  "Escolha uma vaga específica e anote as habilidades e palavras que se repetem.",
+  "Peça um rascunho à IA ou cole seu currículo atual para ela adaptar a essa vaga.",
+  "Confira cada linha: tire o que você não fez e corrija datas, cargos e exageros.",
+  "Salve o arquivo, leia mais uma vez com os olhos do recrutador e escreva uma carta curta para a mesma vaga."
+ ],
+ "faq": [
+  {
+   "q": "Dá para perceber que um currículo foi feito com IA?",
+   "a": "O recrutador pode desconfiar se o texto for genérico. Deixe a IA escrever o rascunho e depois inclua seus próprios exemplos, resultados reais e frases que você repetiria em uma entrevista."
+  },
+  {
+   "q": "O que é ATS e meu currículo precisa passar por ele?",
+   "a": "ATS é um software que muitas empresas usam para receber e organizar candidaturas. Uma estrutura simples e as palavras da vaga facilitam a leitura do currículo. O Kickresume e o Enhancv têm verificação própria, mas uma boa nota não garante entrevista."
+  }
+ ],
+ "query": "Me ajude a adaptar meu currículo para uma vaga de gerente de marketing e escrever a carta de apresentação"
+}

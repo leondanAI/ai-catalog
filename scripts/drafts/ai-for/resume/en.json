@@ -1,0 +1,63 @@
+{
+ "title": "Best AI for resume writing",
+ "tile": "Write a resume and cover letter",
+ "meta_desc": "Write or improve a resume and cover letter with Kickresume, Enhancv and ChatGPT: a quick first draft, a design matched to the job ad, and better wording.",
+ "answer": "Start with <b>Kickresume</b> if you have no resume yet and want a template with an AI draft inside, choose <b>Enhancv</b> if you want a designed resume matched to a specific job ad, and use <b>ChatGPT</b> to reword your experience or draft a cover letter.",
+ "picks": [
+  {
+   "slug": "kickresume",
+   "label": "Fastest from a blank page",
+   "why": "Enter a job title and Kickresume drafts a resume that you edit section by section in a ready template. It can also write a cover letter, tailor the resume to a job ad and translate it, and it has apps for iPhone and Android. The check for ATS, the software employers use to sort applications, and most of the AI features need a paid plan."
+  },
+  {
+   "slug": "enhancv",
+   "label": "Designed and matched to the job",
+   "why": "Enhancv combines polished templates with AI that writes summaries and bullet points. Add a job ad and it suggests changes for you to approve, while its Resume Checker reviews content, layout, grammar and keywords. The free version is only a short trial: after that you can open your resume but not edit it without paying."
+  },
+  {
+   "slug": "chatgpt",
+   "label": "Best for wording and letters",
+   "why": "Paste your current resume and the job ad, then ask ChatGPT to reword your experience, shorten it or draft a cover letter in the tone you want. You can keep refining the text in the same conversation. It is a general assistant, not a resume builder, and it can sound confident while being wrong, so check every line."
+  }
+ ],
+ "choose": [
+  {
+   "icon": "📄",
+   "text": "You have no resume yet and want a decent draft today",
+   "slug": "kickresume"
+  },
+  {
+   "icon": "🎯",
+   "text": "You have solid experience and want a designed resume that fits a specific job ad",
+   "slug": "enhancv"
+  },
+  {
+   "icon": "✍️",
+   "text": "You already have a resume and only need better wording or a cover letter",
+   "slug": "chatgpt"
+  },
+  {
+   "icon": "📋",
+   "text": "You apply to many jobs and lose track of where each one stands",
+   "slug": "teal"
+  }
+ ],
+ "steps": [
+  "Collect the facts first: your jobs, dates, duties and results you can back up.",
+  "Pick a specific job ad and note the skills and words it repeats.",
+  "Ask the AI for a draft, or paste your current resume and have it reworked for that ad.",
+  "Check every line: remove anything you didn't do, and correct dates, job titles and exaggerated claims.",
+  "Save the file, read it once more as an employer would, and write a short cover letter for the same job."
+ ],
+ "faq": [
+  {
+   "q": "Can employers tell that a resume was written by AI?",
+   "a": "They may suspect it when the text is generic. Let AI write the draft, then add your own examples, real results and wording you could repeat in an interview."
+  },
+  {
+   "q": "What is an ATS, and does my resume need to pass it?",
+   "a": "An ATS is software that many employers use to collect and sort applications. A simple structure and words from the job ad make a resume easier for it to read. Kickresume and Enhancv have built-in checks, but a good score doesn't guarantee an interview."
+  }
+ ],
+ "query": "Help me rewrite my resume for a marketing manager job and write a cover letter"
+}

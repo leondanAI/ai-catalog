@@ -1,0 +1,63 @@
+{
+ "title": "Meilleure IA pour faire un CV",
+ "tile": "Rédiger un CV et une lettre",
+ "meta_desc": "Créez ou améliorez votre CV et votre lettre de motivation avec Kickresume, Enhancv et ChatGPT : brouillon rapide, design adapté à l'offre, textes soignés.",
+ "answer": "Commencez par <b>Kickresume</b> si vous n'avez pas encore de CV et voulez un modèle avec un brouillon rédigé par l'IA, choisissez <b>Enhancv</b> pour un CV au design soigné et adapté à une offre précise, et utilisez <b>ChatGPT</b> pour mieux formuler votre expérience ou préparer une lettre de motivation.",
+ "picks": [
+  {
+   "slug": "kickresume",
+   "label": "Le plus rapide en partant de zéro",
+   "why": "Indiquez un poste, et Kickresume prépare un brouillon de CV que vous modifiez section par section dans un modèle prêt à l'emploi. Il rédige aussi des lettres de motivation, adapte le CV à une offre et le traduit, avec des applis pour iPhone et Android. La vérification ATS (le logiciel qui trie les candidatures chez les employeurs) et la plupart des fonctions d'IA demandent une formule payante."
+  },
+  {
+   "slug": "enhancv",
+   "label": "Un beau design adapté à l'offre",
+   "why": "Enhancv associe des modèles soignés à une IA qui rédige l'accroche et les points clés de votre parcours. Ajoutez une offre d'emploi : l'outil propose des changements que vous validez, et son Resume Checker examine le contenu, la mise en page, la grammaire et les mots-clés. La version gratuite n'est qu'un court essai : ensuite, vous pouvez ouvrir votre CV, mais plus le modifier sans payer."
+  },
+  {
+   "slug": "chatgpt",
+   "label": "Idéal pour les textes et les lettres",
+   "why": "Collez votre CV et l'offre d'emploi, puis demandez à ChatGPT de reformuler votre expérience, de la raccourcir ou de rédiger une lettre dans le ton voulu. Vous pouvez continuer à améliorer le texte dans la même conversation. C'est un assistant généraliste, pas un créateur de CV, et il peut se tromper avec assurance : vérifiez chaque ligne."
+  }
+ ],
+ "choose": [
+  {
+   "icon": "📄",
+   "text": "Vous n'avez pas encore de CV et voulez un brouillon correct dès aujourd'hui",
+   "slug": "kickresume"
+  },
+  {
+   "icon": "🎯",
+   "text": "Vous avez de l'expérience et voulez un CV au design soigné pour une offre précise",
+   "slug": "enhancv"
+  },
+  {
+   "icon": "✍️",
+   "text": "Vous avez déjà un CV et voulez juste de meilleures formulations ou une lettre",
+   "slug": "chatgpt"
+  },
+  {
+   "icon": "📋",
+   "text": "Vous postulez à beaucoup d'offres et ne savez plus où en est chacune",
+   "slug": "teal"
+  }
+ ],
+ "steps": [
+  "Rassemblez d'abord les faits : postes, dates, missions et résultats que vous pouvez justifier.",
+  "Choisissez une offre précise et notez les compétences et les mots qui reviennent.",
+  "Demandez un brouillon à l'IA, ou collez votre CV actuel pour qu'elle l'adapte à cette offre.",
+  "Vérifiez chaque ligne : retirez ce que vous n'avez pas fait et corrigez les dates, les intitulés et les exagérations.",
+  "Enregistrez le fichier, relisez-le avec l'œil d'un employeur et rédigez une courte lettre pour le même poste."
+ ],
+ "faq": [
+  {
+   "q": "Un employeur peut-il voir qu'un CV a été écrit par une IA ?",
+   "a": "Il peut s'en douter si le texte est trop générique. Laissez l'IA écrire le brouillon, puis ajoutez vos propres exemples, de vrais résultats et des formulations que vous pourriez reprendre en entretien."
+  },
+  {
+   "q": "Qu'est-ce qu'un ATS, et mon CV doit-il passer ce filtre ?",
+   "a": "Un ATS est un logiciel que beaucoup d'employeurs utilisent pour recevoir et trier les candidatures. Une structure simple et les mots de l'offre l'aident à lire votre CV. Kickresume et Enhancv proposent une vérification intégrée, mais un bon score ne garantit pas un entretien."
+  }
+ ],
+ "query": "Aide-moi à adapter mon CV à un poste de responsable marketing et à écrire une lettre de motivation"
+}

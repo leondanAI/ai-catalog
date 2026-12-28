@@ -1,111 +1,107 @@
 {
-  "_about": "Порядок внутри категории на странице «Лучшие AI-инструменты» — по популярности (Similarweb сентябрь 2026, данные компаний, опросы JetBrains/Stack Overflow); первые три видны сразу. Обоснование и цифры: scripts/category_order.md. Пересматривать раз в месяц.",
+  "_about": "Порядок внутри категории на странице «Лучшие AI-инструменты»: сначала пользователи и посещаемость (Similarweb/Semrush, ноябрь 2026), затем отзывы людей (G2, Trustpilot, App Store), опросы 2026. Первые три видны сразу. Обоснование и цифры: scripts/category_order.md (обзор 2026-12-28). Пересматривать раз в квартал.",
   "chat": [
     "chatgpt",
     "gemini",
     "claude",
     "deepseek",
-    "meta-ai",
     "grok",
-    "perplexity",
+    "meta-ai",
     "microsoft-copilot",
-    "character-ai",
-    "mistral-le-chat"
+    "perplexity",
+    "mistral-le-chat",
+    "character-ai"
   ],
   "code": [
     "claude-code",
     "github-copilot",
     "openai-codex",
     "cursor",
-    "replit",
+    "google-antigravity",
     "opencode",
     "windsurf",
-    "cline",
+    "zed",
     "kiro",
-    "bolt-new",
-    "v0-by-vercel",
-    "aider",
-    "zed"
+    "cline"
   ],
   "agents": [
     "n8n",
-    "microsoft-copilot-studio",
     "manus",
-    "devin",
+    "zapier-ai",
+    "muse",
     "make",
-    "lindy",
-    "relevance-ai",
-    "autogpt"
+    "microsoft-copilot-studio",
+    "devin",
+    "lindy"
   ],
   "image": [
     "chatgpt-images",
     "nano-banana",
     "freepik",
     "midjourney",
-    "comfyui",
-    "flux",
-    "stable-diffusion",
+    "picsart",
     "leonardo-ai",
     "krea-ai",
+    "comfyui",
+    "flux",
+    "recraft-ai",
     "ideogram",
-    "recraft-ai"
+    "stable-diffusion"
   ],
   "video": [
     "capcut",
-    "kling-ai",
-    "higgsfield",
     "google-veo-3",
+    "higgsfield",
+    "kling-ai",
     "heygen",
-    "synthesia",
     "seedance-2-0",
+    "veed",
+    "opusclip",
     "runway",
-    "luma-ai",
-    "pika"
+    "synthesia"
   ],
   "voice": [
     "elevenlabs",
     "suno",
-    "descript",
-    "whisper",
     "speechify",
-    "murf-ai",
+    "turboscribe",
     "adobe-podcast",
-    "udio"
+    "descript",
+    "google-flow-music",
+    "whisper",
+    "murf-ai"
   ],
   "design": [
     "canva-ai",
     "figma-ai",
     "adobe-firefly",
     "photoroom",
+    "meshy",
+    "tripo",
     "google-stitch",
-    "framer-ai",
     "claude-design",
     "whimsical-ai",
     "looka",
-    "uxpilot",
-    "uizard",
-    "relume",
-    "remove-bg"
+    "uxpilot"
   ],
   "writing": [
     "deepl",
     "grammarly",
     "quillbot",
-    "hemingway-editor",
-    "jasper",
-    "writesonic"
+    "prowritingaid",
+    "hemingway-editor"
   ],
   "productivity": [
     "notion-ai",
+    "clickup",
     "otter-ai",
     "granola",
-    "zapier-ai",
     "fireflies-ai",
-    "reclaim-ai",
-    "motion"
+    "reclaim-ai"
   ],
   "presentations": [
     "gamma",
+    "genially",
     "prezi",
     "slidesgo",
     "pitch",
@@ -115,49 +111,61 @@
     "notebooklm",
     "semantic-scholar",
     "consensus",
+    "scispace",
     "elicit",
-    "scite",
-    "humata"
+    "scite"
   ],
   "data": [
     "power-bi",
     "looker-studio",
     "tableau-ai",
-    "retool-ai",
     "hex",
-    "julius-ai",
-    "akkio"
+    "julius-ai"
   ],
   "nocode": [
     "lovable",
     "base44",
+    "replit",
     "webflow",
-    "bubble",
+    "v0-by-vercel",
+    "bolt-new",
+    "framer-ai",
     "flutterflow",
-    "glide",
-    "softr"
+    "bubble",
+    "retool-ai",
+    "softr",
+    "glide"
   ],
   "marketing": [
     "semrush",
-    "copy-ai",
+    "ahrefs",
+    "buffer",
     "adcreative-ai",
     "surferseo",
-    "frase",
-    "clearscope"
+    "jasper",
+    "writesonic"
   ],
   "education": [
     "duolingo-max",
     "quizlet",
     "coursera-coach",
+    "gauth",
     "photomath",
-    "youlearn",
-    "khanmigo",
-    "synthesis"
+    "magicschool",
+    "khanmigo"
   ],
   "business-investment": [
     "tradingview",
+    "seeking-alpha",
+    "tipranks",
     "koyfin",
-    "fiscal-ai",
-    "tickeron"
+    "fiscal-ai"
+  ],
+  "jobs": [
+    "kickresume",
+    "enhancv",
+    "jobright",
+    "teal",
+    "simplify"
   ]
 }
