@@ -547,7 +547,7 @@ function renderToolCard(tool, color) {
       <div class="tool-footer">
         <span class="tool-domain">${domain}</span>
         <div style="display:flex;align-items:center;gap:6px">
-          <a class="tool-review" href="${reviewUrl}" onclick="event.stopPropagation()">${t('tool.review')}</a>
+          <a class="tool-review" href="${reviewUrl}" onclick="event.stopPropagation()">${t('tool.review').replace('{name}', tool.name)}</a>
           <a class="tool-aff" href="${tool.aff || tool.url}" target="_blank" rel="noopener sponsored" onclick="event.stopPropagation()">${t('tool.open')}</a>
         </div>
       </div>
