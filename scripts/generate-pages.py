@@ -357,7 +357,7 @@ def render_page(tool, all_tools, rating_data=None):
 
     cat_label = CATEGORY_LABELS.get(category, category.title())
     cat_icon  = CATEGORY_ICONS.get(category, '🤖')
-    is_price  = bool(users and (users.startswith('Free') or users.startswith('from $')))
+    is_price  = bool(users and '$' in users)
     badge_lbl = users if (badge == 'paid' and is_price) else BADGE_LABELS.get(badge, badge.title())
 
     pros_html = '\n'.join(f'        <li>{esc(p)}</li>' for p in pros)

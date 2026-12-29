@@ -237,8 +237,8 @@
 </footer>
 
 <script src="js/i18n.js"></script>
-<script src="js/translations.js?v=23118157"></script>
-<script src="js/data.js?v=e5c83237"></script>
+<script src="js/translations.js?v=e01e21cf"></script>
+<script src="js/data.js?v=b234cc5c"></script>
 <script src="js/main.js"></script>
 <script>
 const SB_URL  = 'https://lbjdwkvkkndvofysyssy.supabase.co';
@@ -267,11 +267,11 @@ function listHtml(arr, color, icon) {
 }
 
 function priceBadge(badge, users) {
-  const isPrice = users && (users.startsWith('Free') || users.startsWith('from $'));
+  const isPrice = users && users.includes('$');
   return (badge === 'paid' && isPrice) ? localizePrice(users) : badgeLabel(badge);
 }
 function usersDisplay(users) {
-  const isPrice = users && (users.startsWith('Free') || users.startsWith('from $'));
+  const isPrice = users && users.includes('$');
   return (!users || isPrice) ? (t('compare.noData') || 'No data') : users;
 }
 

@@ -22,6 +22,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 sys.path.insert(0, HERE)
+from nav_i18n import users_text
 import sbread
 import compare_links
 
@@ -309,7 +310,7 @@ def task_page(d, lang, T, tasks, comp_label, header, footer, alternates):
     for i, x in enumerate(d['picks'], 1):
         t = T[x['slug']]
         bcls = f"badge-{t['badge']}" if t['badge'] in u['badge'] else ''
-        users = f'<span class="chip">👥 {esc(t["users"])}</span>' if t.get('users') else ''
+        users = f'<span class="chip">👥 {esc(t["users"])}</span>' if users_text(t.get('users')) else ''
         first = re.split(r'(?<=[.!?])\s', t['description'] or '', maxsplit=1)[0]
         cards.append(f'''
   <section class="pick">

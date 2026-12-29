@@ -91,8 +91,8 @@
 
 <div class="article-wrap">
   <nav class="breadcrumb">
-    <a href="/he/">Home</a> <span>&#8250;</span>
-    <a href="/he/news.html">News</a> <span>&#8250;</span>
+    <a href="/he/">ראשי</a> <span>&#8250;</span>
+    <a href="/he/news.html">חדשות</a> <span>&#8250;</span>
     <a href="/he/news.html">מחקר</a> <span>&#8250;</span>
     <span>מנהל מוצר ללא הכשרה באסטרונומיה השתמש ב-Claude Cod…</span>
   </nav>
@@ -100,7 +100,7 @@
   <h1 class="article-title">מנהל מוצר ללא הכשרה באסטרונומיה השתמש ב-Claude Code כדי לאתר כוכב לכת אפשרי. טלסקופ של נאס&quot;א יבדוק בנובמבר</h1>
   <div class="article-meta">
     <span class="news-tag" style="background:#4aaef522;color:#4aaef5;border:1px solid #4aaef544">מחקר</span>
-    <span>Oct 14, 2026</span><span class="article-meta-dot">&middot;</span><span><a href="https://gizmodo.com/did-claude-help-an-amateur-astronomer-discover-a-new-planet-2000824393" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Gizmodo</a></span>
+    <span>14 באוק׳ 2026</span><span class="article-meta-dot">&middot;</span><span><a href="https://gizmodo.com/did-claude-help-an-amateur-astronomer-discover-a-new-planet-2000824393" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Gizmodo</a></span>
   </div>
   <div class="article-body">
     <p>לפאבל רבצביץ' אין תואר באסטרונומיה ואין טלסקופ. הוא מנהל מוצר בן 28 מטרגונה, ספרד. מה שכן היה לו זה חיבור לאינטרנט, כמה מנויי AI וגישה חופשית לנתונים מ-<strong>TESS</strong>, טלסקופ החלל של נאס"א שצופה בשמיים בחיפוש אחר כוכבי לכת מאז 2018. בספטמבר הוא השתמש בסוכני קידוד מבוססי AI כדי לחפור בנתונים האלה, ומצא אות שעשוי להיות כוכב לכת שאיש לא שם לב אליו קודם.</p><h2>איך הוא עשה את זה</h2><p>TESS מאתר כוכבי לכת על ידי מדידת בהירות הכוכבים. כאשר כוכב לכת עובר מול כוכבו, הכוכב מתעמעם מעט, ואם הירידה הזו חוזרת על עצמה במרווחים קבועים, ייתכן שמדובר בכוכב לכת שמקיף אותו. רבצביץ' לקח את הנתונים מתקופת צפייה אחת של TESS, שנמשכה מנובמבר אשתקד עד תחילת ינואר וכללה, לפי ספירתו, יותר מ-126,000 כוכבים.</p><p>הוא מסר את אותם הנתונים לשלושה כלי AI: <strong>Claude Code</strong> של Anthropic, <strong>Codex</strong> של OpenAI, ו-<strong>Jev</strong> של TypeSafe. אלו אינם צ'אטבוטים אלא סוכנים: הם כותבים ומריצים קוד משלהם, מורידים נתונים וחוזרים על הניתוח עד שהוא עובד. רבצביץ' ביקש מהם לחפש ירידות קבועות בבהירות, לצמצם את רשימת המועמדים ולשפר את השיטות שלהם בעצמם, ולאחר מכן השווה בין הממצאים של המודלים השונים.</p><p>החלוקה הייתה ברורה. ה-AI כתב והריץ את הניתוח. רבצביץ' החליט אילו בדיקות להריץ, האם תוצאה משכנעת, ומה לשמור.</p><h2>מה הוא מצא</h2><p>המועמד החזק ביותר נמצא סביב הכוכב <strong>TIC 4206066</strong>, ננס מסוג K קטן מעט מהשמש, במרחק של כ-116 שנות אור. כל <strong>3.18 ימים</strong> הכוכב מתעמעם, מה שמתאים לכוכב לכת בגודל של כ-<strong>1.4 פעמים כדור הארץ</strong>, עם שנה שאורכה מעט יותר משלושה ימים וטמפרטורת פני שטח המוערכת בסביבות 1,000 מעלות פרנהייט (כ-540 מעלות צלזיוס). אות שני, חלש יותר, חוזר על עצמו כל 11.13 ימים ועשוי להיות כוכב לכת שני, אך רבצביץ' עצמו מכנה אותו מעורר ספק יותר.</p><p>לאחר מכן הוא ניסה להוכיח שהוא טועה. באמצעות Claude Code הוא הריץ <strong>74 בדיקות</strong> שנועדו להפריך את ההשערה. באחת מהן, הסוכן השתמש בשני סטים של תצפיות על הכוכב, כולל נתוני ארכיון מ-2018 ומ-2020, כדי לחזות מתי הוא אמור להתעמעם בסט שלישי. התחזיות התקיימו בכל שלושת המקרים.</p><h2>מבחן שנכתב לפני שהתשובה קיימת</h2><p>הצעד הזהיר ביותר מבחינה מדעית הגיע אחר כך. ב-6 באוקטובר פרסם רבצביץ' פרוטוקול ב-Zenodo, ארכיון המחקר הפתוח, שמפרט בדיוק מה אמור לקרות כאשר TESS יצפה שוב בכוכב, בתקופת הצפייה 110, מ-<strong>31 באוקטובר עד 26 בנובמבר</strong>, תוך מדידת בהירותו כל שתי דקות. המסמך נותן תשע תחזיות להתעממות עבור האות הראשי ושלוש עבור האות השני, כל אחת עם מרווח טעות של כארבע דקות.</p><p>מכיוון שהתחזיות נקבעו עוד לפני שהנתונים החדשים קיימים, אף אחד לא יכול להתאים את התשובה בדיעבד. הפרוטוקול גם קובע מראש ארבע תוצאות אפשריות: האות אושר מחדש, לא עקבי, נשלל, או שאין מספיק נתונים. רבצביץ' נזהר לגבי המשמעות של הצלחה: גם אם הכוכב יתעמעם בלוח הזמנים, זה לבדו לא יוכיח שמדובר בכוכב לכת. לפי Gizmodo, בקשתו ל-MIT, המפעיל את מערך הפעולה של TESS, למדוד את הכוכב בקצב הזה של כל שתי דקות, אושרה.</p><h2>מה אומרים המדענים</h2><p>קווין הרדגרי-אולמן, מדען מחקר במכון נאס"א לחקר כוכבי לכת חוץ-שמשיים, אמר ל-Gizmodo כי מציאת אות היא החלק הקל יחסית. החלק הקשה הוא לשלול אזעקות שווא, כמו למשל שני כוכבים המקיפים זה את זה, שיכולים לייצר ירידות דומות בבהירות. לדעתו, כלי AI לא בהכרח יסייעו בשלב האימות הזה.</p><p>רבצביץ' מסכים שהתאמה לא מוכיחה את הגורם. הוא אמר ל-Gizmodo שאם הכוכב יתעמעם בזמן בנובמבר, "זה הופך להיות הרבה יותר רציני." עד כה תועדו יותר מ-6,400 כוכבי לכת חוץ-שמשיים, ומועמדים של TESS הובילו לאישור של יותר מאלף כוכבי לכת, אך כל אחד מהם דרש אסטרונומים מקצועיים ותצפיות נוספות.</p><h2>מה זה אומר אם אתם משתמשים ב-AI עבור הנתונים שלכם</h2><p><strong>בחרו סוכן, לא צ'אט, לעבודה אמיתית עם נתונים.</strong> צ'אטבוט יכול להסביר שיטה. סוכן כמו <a href="/he/tools/claude-code.html">Claude Code</a> או Codex של OpenAI יכול להוריד אלפי קבצים, לכתוב את הניתוח, להריץ אותו, לראות את השגיאה ולתקן אותה. זה מה שאפשר לאדם אחד לעבד נתונים על 126,000 כוכבים.</p><p><strong>בדקו מודל אחד מול אחר.</strong> רבצביץ' מסר את אותם הנתונים לשלושה כלים והשווה בין התשובות שלהם. כאשר שני מודלים עצמאיים מגיעים לאותה תוצאה, זהו אות חזק יותר מאשר מודל אחד שבטוח בעצמו.</p><p><strong>בקשו מה-AI להוכיח שאתם טועים.</strong> 74 הבדיקות נועדו להפריך את הרעיון, לא לאשר אותו. אותה גישה עובדת גם לתחזית עסקית או לניתוח שוק.</p><p><strong>כתבו את התחזית שלכם לפני שאתם מסתכלים.</strong> פרסום התחזיות מראש הוא ההרגל הערכי ביותר בסיפור הזה, והוא עובד עם כל AI: הוא הופך את זה לבלתי אפשרי להתאים בשקט את התשובה כך שתתאים לציפיות.</p><p>נדווח מה TESS יראה לאחר 26 בנובמבר.</p>
@@ -111,32 +111,32 @@
       <a class="related-card" href="https://aitoolfit.ai/he/news/developer-ai-coding-tools-survey-2026.html">
         <div class="related-cat" style="color:#4aaef5">מחקר</div>
         <div class="related-name">Claude Code עוקף את GitHub Copilot: באילו כלי קידוד בינה מלאכותית משתמשים מפתחים ב-2026, ומדוע</div>
-        <div class="related-date">Oct 14, 2026</div>
+        <div class="related-date">14 באוק׳ 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/he/news/claude-agents-fake-police-tip-anthropic-report.html">
         <div class="related-cat" style="color:#4aaef5">מחקר</div>
         <div class="related-name">Claude שלח למשטרה דיווח כוזב על רצח במהלך בדיקה. Anthropic מסבירה מדוע סוכני AI לא עוצרים</div>
-        <div class="related-date">Oct 9, 2026</div>
+        <div class="related-date">9 באוק׳ 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/he/news/ai-agents-korean-banks-artex.html">
         <div class="related-cat" style="color:#4aaef5">מחקר</div>
         <div class="related-name">תוקף השתמש בסוכן AI לפריצה נגד בנקים דרום קוריאנים, והשאיר את יומני הצ&#x27;אט גלויים ברשת</div>
-        <div class="related-date">Oct 7, 2026</div>
+        <div class="related-date">7 באוק׳ 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/he/news/ai-agents-papercut-campaign.html">
         <div class="related-cat" style="color:#4aaef5">מחקר</div>
         <div class="related-name">תוקף בודד, מאות סוכני בינה מלאכותית, 395 ארגונים ב-48 מדינות</div>
-        <div class="related-date">Sep 11, 2026</div>
+        <div class="related-date">11 בספט׳ 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/he/news/anthropic-threat-intelligence-sept-2026.html">
         <div class="related-cat" style="color:#4aaef5">מחקר</div>
         <div class="related-name">Anthropic מדווחת על סיכול גורמי איום שניסו לנצל לרעה את Claude</div>
-        <div class="related-date">Sep 10, 2026</div>
+        <div class="related-date">10 בספט׳ 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/he/news/anthropic-model-hardware-standard.html">
         <div class="related-cat" style="color:#4aaef5">מחקר</div>
         <div class="related-name">Anthropic חושפת תקן חומרה למודלים עבור סוכני AI המפעילים מכשירים פיזיים</div>
-        <div class="related-date">Aug 27, 2026</div>
+        <div class="related-date">27 באוג׳ 2026</div>
       </a>
     </div>
 </div>
@@ -145,30 +145,30 @@
   <div class="footer-inner" style="grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px">
     <div>
       <div class="logo"><svg class="logo-mark" width="26" height="26" viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="#7c6af7"/><text x="13" y="18" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="14">AI</text></svg>AItoolFit</div>
-      <p class="footer-desc">Your AI tool finder.<br>Updated daily.</p>
+      <p class="footer-desc">מנוע החיפוש שלך לכלי AI.<br>מתעדכן יומית.</p>
     </div>
     <div>
-      <div class="footer-col-title">PRODUCT</div>
+      <div class="footer-col-title">מוצר</div>
       <div class="footer-col-links">
-        <a href="/he/">Find AI</a>
-        <a href="/he/directory.html">Best AI Tools</a>
-        <a href="/he/compare.html">Compare</a>
-        <a href="/he/news.html">News</a>
-        <a href="/he/newsletter.html">Newsletter</a>
+        <a href="/he/">מצא AI</a>
+        <a href="/he/directory.html">כלי AI הטובים ביותר</a>
+        <a href="/he/compare.html">השוואה</a>
+        <a href="/he/news.html">חדשות</a>
+        <a href="/he/newsletter.html">ניוזלטר</a>
       </div>
     </div>
     <div>
-      <div class="footer-col-title">NEWS CATEGORIES</div>
+      <div class="footer-col-title">קטגוריות חדשות</div>
       <div class="footer-col-links">
-        <a href="/he/news.html#models">Models</a>
-        <a href="/he/news.html#tools">Tools</a>
-        <a href="/he/news.html#business">Business</a>
-        <a href="/he/news.html#research">Research</a>
-        <a href="/he/news.html#regulation">Regulation</a>
+        <a href="/he/news.html#models">מודלים</a>
+        <a href="/he/news.html#tools">כלים</a>
+        <a href="/he/news.html#business">עסקים</a>
+        <a href="/he/news.html#research">מחקר</a>
+        <a href="/he/news.html#regulation">רגולציה</a>
       </div>
     </div>
     <div>
-      <div class="footer-col-title">LANGUAGES</div>
+      <div class="footer-col-title">שפות</div>
       <div class="footer-col-links">
         <a href="/">&#127468;&#127463; English</a>
         <a href="/es/">&#127466;&#127480; Espa&ntilde;ol</a>
@@ -182,11 +182,11 @@
     </div>
   </div>
   <div style="text-align:center;font-size:12px;color:rgba(255,255,255,0.45);padding:16px 1.5rem;margin-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08)">
-    Built by humans, curated with AI. No paid placements &mdash; recommendations ranked by relevance and community reviews.
+    נבנה על ידי בני אדם, נאצר עם AI. ללא מיקומים בתשלום — המלצות מדורגות לפי רלוונטיות וביקורות.
   </div>
   <div class="footer-bottom" style="flex-direction:column;gap:6px;align-items:flex-start">
     <div style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:8px">
-      <div style="display:flex;gap:16px;font-size:12px"><a href="/he/privacy.html" style="color:var(--text3)">Privacy</a><a href="/he/terms.html" style="color:var(--text3)">Terms</a><a href="/he/contact.html" style="color:var(--text3)">Contact</a></div>
+      <div style="display:flex;gap:16px;font-size:12px"><a href="/he/privacy.html" style="color:var(--text3)">פרטיות</a><a href="/he/terms.html" style="color:var(--text3)">תנאים</a><a href="/he/contact.html" style="color:var(--text3)">צור קשר</a></div>
       <span style="font-size:12px;color:var(--text3)">&copy; 2026 AItoolFit.ai</span>
     </div>
     <span style="font-size:11px;color:var(--text3);opacity:0.6">Made with &hearts; by Leondan &amp; Claude</span>

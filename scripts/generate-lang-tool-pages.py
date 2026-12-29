@@ -293,7 +293,7 @@ def render_page(tool, all_tools, lang, L, trans, ratings):
     cat_label  = CATEGORY_LABELS.get(lang, {}).get(category, category.title())
     cat_icon   = CATEGORY_ICONS.get(category, '🤖')
     badge_lbl  = BADGE_LABELS.get(lang, {}).get(badge, badge.title())
-    is_price   = bool(users and (users.startswith('Free') or users.startswith('from $')))
+    is_price   = bool(users and '$' in users)
     if badge == 'paid' and is_price:
         FROM = {'ru':'от','es':'desde','de':'ab','ua':'від','he':'מ-','fr':'dès','pt':'a partir de'}
         MO   = {'ru':'/мес','es':'/mes','de':'/Mo.','ua':'/міс','he':"/חו'",'fr':'/mois','pt':'/mês'}
@@ -579,7 +579,7 @@ def render_page(tool, all_tools, lang, L, trans, ratings):
         )
         compare_footer = (
             f'<div>'
-            f'<div class="footer-col-title">Compare</div>'
+            f'<div class="footer-col-title">{cmp_word}</div>'
             f'<div class="footer-col-links">'
             f'<a href="{base}/compare/{esc(cmp_slug)}.html">{esc(name)} vs {esc(cmp_other)}</a>'
             f'<a href="{base}/compare.html">{lbl_all}</a>'

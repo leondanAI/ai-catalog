@@ -21,6 +21,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 sys.path.insert(0, HERE)
+from nav_i18n import users_text
 import sbread
 import compare_links
 import prices_links
@@ -129,7 +130,7 @@ def category_page(c, lang, tools, cats, labels, comps, tasks, header, footer, al
     cards = []
     for i, t in enumerate(tools, 1):
         bcls = f"badge-{t['badge']}" if t['badge'] in a['badge'] else ''
-        users = f'<span class="chip">👥 {esc(t["users"])}</span>' if t.get('users') else ''
+        users = f'<span class="chip">👥 {esc(t["users"])}</span>' if users_text(t.get('users')) else ''
         cards.append(f'''
   <section class="pick">
     <div class="pick-head">

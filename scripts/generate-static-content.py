@@ -7,6 +7,9 @@ Run: python3 scripts/generate-static-content.py
 
 import urllib.request, json, os, re
 from datetime import datetime
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from nav_i18n import price_label
 
 SB_URL  = 'https://lbjdwkvkkndvofysyssy.supabase.co'
 SB_ANON = 'sb_publishable_tdDKX99tgBeQxM5OjDK_NQ_yQVavNUG'
@@ -107,8 +110,8 @@ def render_tool_card(tool, color, lang='en', tr=None):
     sl     = tool.get('slug') or slug(name)
     lbl_review = tr.get('tool.review') or 'More info →'
     lbl_open   = tr.get('tool.open') or 'Open →'
-    is_price   = users and (users.startswith('Free') or users.startswith('from $'))
-    badge_lbl  = users if (badge == 'paid' and is_price) else BADGE_LABELS.get(badge, badge.title())
+    is_price   = users and '$' in users
+    badge_lbl  = price_label(users, lang) if (badge == 'paid' and is_price) else BADGE_LABELS.get(badge, badge.title())
     users_html = f'<span class="tool-users">👥 {esc(users)}</span>' if (users and not is_price) else ''
     return f'''
     <div class="tool-card fade-up" data-cat="{esc(tool.get('category',''))}" data-name="{esc(name.lower())}">

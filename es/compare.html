@@ -193,8 +193,8 @@
     <div>
       <div class="footer-col-title">PRODUCTO</div>
       <div class="footer-col-links">
-        <a href="/es/">Find AI</a>
-        <a href="/es/directory.html">Best AI Tools</a>
+        <a href="/es/">Buscar IA</a>
+        <a href="/es/directory.html">Mejores herramientas IA</a>
         <a href="/es/compare.html">Comparar</a>
         <a href="/es/news.html">Noticias</a>
         <a href="/es/newsletter.html">Newsletter</a>
@@ -238,8 +238,8 @@
 
 <script>localStorage.setItem("lang","es");document.addEventListener("DOMContentLoaded",function(){if(typeof I18N!=="undefined")I18N.set("es");});</script>
 <script src="/js/i18n.js"></script>
-<script src="/js/translations.js?v=23118157"></script>
-<script src="/js/data.js?v=e5c83237"></script>
+<script src="/js/translations.js?v=e01e21cf"></script>
+<script src="/js/data.js?v=b234cc5c"></script>
 <script src="/js/main.js"></script>
 <script>
 const SB_URL  = 'https://lbjdwkvkkndvofysyssy.supabase.co';
@@ -268,11 +268,11 @@ function listHtml(arr, color, icon) {
 }
 
 function priceBadge(badge, users) {
-  const isPrice = users && (users.startsWith('Free') || users.startsWith('from $'));
+  const isPrice = users && users.includes('$');
   return (badge === 'paid' && isPrice) ? localizePrice(users) : badgeLabel(badge);
 }
 function usersDisplay(users) {
-  const isPrice = users && (users.startsWith('Free') || users.startsWith('from $'));
+  const isPrice = users && users.includes('$');
   return (!users || isPrice) ? (t('compare.noData') || 'No data') : users;
 }
 

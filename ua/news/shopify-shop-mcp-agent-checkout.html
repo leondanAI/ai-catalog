@@ -91,15 +91,15 @@
 
 <div class="article-wrap">
   <nav class="breadcrumb">
-    <a href="/ua/">Home</a> <span>&#8250;</span>
-    <a href="/ua/news.html">News</a> <span>&#8250;</span>
+    <a href="/ua/">Головна</a> <span>&#8250;</span>
+    <a href="/ua/news.html">Новини</a> <span>&#8250;</span>
     <a href="/ua/news.html">Інструменти</a> <span>&#8250;</span>
     <span>Shopify запускає Shop MCP: будь-який ШІ-агент змож…</span>
   </nav>
   <h1 class="article-title">Shopify запускає Shop MCP: будь-який ШІ-агент зможе шукати серед понад 1 мільярда товарів і оформлювати покупку через Shop Pay</h1>
   <div class="article-meta">
     <span class="news-tag" style="background:#2dd4a022;color:#2dd4a0;border:1px solid #2dd4a044">Інструменти</span>
-    <span>Oct 13, 2026</span><span class="article-meta-dot">&middot;</span><span><a href="https://shopify.dev/changelog/add-shopping-and-shop-pay-checkout-to-any-agent-with-shop-mcp" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Shopify</a></span>
+    <span>13 жовт. 2026</span><span class="article-meta-dot">&middot;</span><span><a href="https://shopify.dev/changelog/add-shopping-and-shop-pay-checkout-to-any-agent-with-shop-mcp" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Shopify</a></span>
   </div>
   <div class="article-body">
     <p>Shopify оголосила про запуск <strong>Shop MCP</strong> 13 жовтня. Це єдине MCP-з'єднання, яке дає ШІ-агенту чи застосунку одразу три можливості: шукати в <strong>Shopify Catalog, де налічується понад 1 мільярд товарів</strong>, формувати кошики та завершувати оформлення замовлення через <strong>Shop Pay</strong>. MCP (Model Context Protocol) — це відкритий стандарт, який ШІ-асистенти використовують для підключення до зовнішніх інструментів.</p><h2>Як це працює</h2><p>Сервер являє собою віддалену кінцеву точку за адресою mcp.shop.com, і, за словами Shopify, підключитися до неї може будь-який MCP-клієнт, а також власний код розробників. Опис навичок, який агенти можуть самостійно зчитувати, опубліковано за адресою mcp.shop.com/skill.md. Сервер надає 17 інструментів, зокрема пошук і перегляд товарів, інструменти для роботи з кошиком і оформленням замовлення, статус оформлення замовлення та пошук замовлень із відстеженням для покупців, які увійшли в систему.</p><p><strong>Для пошуку не потрібен API-ключ.</strong> Кошики та оформлення замовлення також працюють без входу в систему. Щоб оплатити через Shop Pay, покупець має увійти через Shop, що дозволяє використовувати під час оформлення замовлення збережені адреси та Shop Pay. За даними Shopify, MCP-клієнти, такі як Claude і ChatGPT, самі здійснюють цей вхід у систему, а власний код може використовувати так званий device flow.</p><h2>Хто натискає "купити"</h2><p>За замовчуванням покупець оплачує товар на власній сторінці оформлення замовлення продавця за посиланням, яке передає агент. Покупець, який увійшов у систему, натомість може дозволити агенту завершити покупку, але лише після того, як підтвердить суму та спосіб оплати. Кожне оформлення замовлення належить одному продавцю, тож товари з трьох магазинів означають три окремі оформлення замовлень.</p><p>Для продавців замовлення, здійснені через агента, з'являються в адмін-панелі Shopify так само, як і будь-яке інше замовлення. На момент запуску вебхуків немає, тому розробникам доводиться опитувати систему щодо статусу оформлення замовлення. Наявні інтеграції з Catalog API продовжують працювати без змін. Shopify також випустила інструмент командного рядка @shopify/shop для пошуку з терміналу.</p><h2>Що це означає для тих, хто купує або розробляє на основі ШІ-агентів</h2><p><strong>Якщо ви користуєтеся ШІ-асистентом для повсякденних завдань</strong>, покупки стають одним із них. <a href="/ua/tools/claude.html">Claude</a> і <a href="/ua/tools/chatgpt.html">ChatGPT</a> — це клієнти, які Shopify називає такими, що здійснюють вхід через Shop. Перш ніж дозволити агенту завершити покупку, перевірте суму, магазин і спосіб оплати, які він вам показує, адже саме це підтвердження є вбудованим запобіжником у цьому процесі.</p><p><strong>Якщо ви обираєте, яким асистентом користуватися</strong>, підтримка конекторів тепер є реальним фактором поряд із якістю відповідей. Порівняння цих двох асистентів дивіться у статті <a href="/ua/compare/chatgpt-vs-claude.html">ChatGPT vs Claude</a>.</p><p><strong>Якщо ви розробляєте агентів</strong>, Shop MCP — це спосіб додати пошук товарів із мінімальними зусиллями: для початку не потрібні ні ключ, ні інтеграція з продавцем, а оформлення замовлення можна додати пізніше.</p>
@@ -110,32 +110,32 @@
       <a class="related-card" href="https://aitoolfit.ai/ua/news/chatgpt-gpt6-intelligent-ui.html">
         <div class="related-cat" style="color:#2dd4a0">Інструменти</div>
         <div class="related-name">ChatGPT тепер відповідає графіками, мапами й міні-застосунками, а тарифи Pro зросли до $500</div>
-        <div class="related-date">Oct 7, 2026</div>
+        <div class="related-date">7 жовт. 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/ua/news/windows-copilot-local-agents-sandbox.html">
         <div class="related-cat" style="color:#2dd4a0">Інструменти</div>
         <div class="related-name">Copilot у Windows зможе діяти на вашому ПК, а ШІ-агенти отримують власні «пісочниці»</div>
-        <div class="related-date">Oct 7, 2026</div>
+        <div class="related-date">7 жовт. 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/ua/news/gamma-5-launch.html">
         <div class="related-cat" style="color:#2dd4a0">Інструменти</div>
         <div class="related-name">Gamma 5: компанія Gamma переробляє свій ШІ-інструмент для презентацій, додавши вільний редактор і нового агента</div>
-        <div class="related-date">Oct 6, 2026</div>
+        <div class="related-date">6 жовт. 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/ua/news/chatgpt-visual-ads-image-generation.html">
         <div class="related-cat" style="color:#2dd4a0">Інструменти</div>
         <div class="related-name">ChatGPT почне показувати графічну рекламу поруч із згенерованими зображеннями</div>
-        <div class="related-date">Oct 5, 2026</div>
+        <div class="related-date">5 жовт. 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/ua/news/apple-macos-full-disk-access-ai-agents.html">
         <div class="related-cat" style="color:#2dd4a0">Інструменти</div>
         <div class="related-name">Apple посилить контроль за Full Disk Access у macOS через ризики ШІ-агентів</div>
-        <div class="related-date">Oct 2, 2026</div>
+        <div class="related-date">2 жовт. 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/ua/news/cognition-devin-price-cut.html">
         <div class="related-cat" style="color:#2dd4a0">Інструменти</div>
         <div class="related-name">Завдання Devin подешевшали на 30–70 відсотків, і він очолив бенчмарк з кодування</div>
-        <div class="related-date">Sep 28, 2026</div>
+        <div class="related-date">28 вер. 2026</div>
       </a>
     </div>
 </div>
@@ -144,30 +144,30 @@
   <div class="footer-inner" style="grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px">
     <div>
       <div class="logo"><svg class="logo-mark" width="26" height="26" viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="#7c6af7"/><text x="13" y="18" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="14">AI</text></svg>AItoolFit</div>
-      <p class="footer-desc">Your AI tool finder.<br>Updated daily.</p>
+      <p class="footer-desc">Ваш ШІ-помічник з вибору інструментів.<br>Оновлюється щодня.</p>
     </div>
     <div>
-      <div class="footer-col-title">PRODUCT</div>
+      <div class="footer-col-title">ПРОДУКТ</div>
       <div class="footer-col-links">
-        <a href="/ua/">Find AI</a>
-        <a href="/ua/directory.html">Best AI Tools</a>
-        <a href="/ua/compare.html">Compare</a>
-        <a href="/ua/news.html">News</a>
-        <a href="/ua/newsletter.html">Newsletter</a>
+        <a href="/ua/">Знайти ШІ</a>
+        <a href="/ua/directory.html">Кращі AI-інструменти</a>
+        <a href="/ua/compare.html">Порівняння</a>
+        <a href="/ua/news.html">Новини</a>
+        <a href="/ua/newsletter.html">Розсилка</a>
       </div>
     </div>
     <div>
-      <div class="footer-col-title">NEWS CATEGORIES</div>
+      <div class="footer-col-title">КАТЕГОРІЇ НОВИН</div>
       <div class="footer-col-links">
-        <a href="/ua/news.html#models">Models</a>
-        <a href="/ua/news.html#tools">Tools</a>
-        <a href="/ua/news.html#business">Business</a>
-        <a href="/ua/news.html#research">Research</a>
-        <a href="/ua/news.html#regulation">Regulation</a>
+        <a href="/ua/news.html#models">Моделі</a>
+        <a href="/ua/news.html#tools">Інструменти</a>
+        <a href="/ua/news.html#business">Бізнес</a>
+        <a href="/ua/news.html#research">Дослідження</a>
+        <a href="/ua/news.html#regulation">Регуляція</a>
       </div>
     </div>
     <div>
-      <div class="footer-col-title">LANGUAGES</div>
+      <div class="footer-col-title">МОВИ</div>
       <div class="footer-col-links">
         <a href="/">&#127468;&#127463; English</a>
         <a href="/es/">&#127466;&#127480; Espa&ntilde;ol</a>
@@ -181,11 +181,11 @@
     </div>
   </div>
   <div style="text-align:center;font-size:12px;color:rgba(255,255,255,0.45);padding:16px 1.5rem;margin-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08)">
-    Built by humans, curated with AI. No paid placements &mdash; recommendations ranked by relevance and community reviews.
+    Створено людьми, курується за допомогою ШІ. Без платних розміщень — рекомендації за релевантністю та відгуками.
   </div>
   <div class="footer-bottom" style="flex-direction:column;gap:6px;align-items:flex-start">
     <div style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:8px">
-      <div style="display:flex;gap:16px;font-size:12px"><a href="/ua/privacy.html" style="color:var(--text3)">Privacy</a><a href="/ua/terms.html" style="color:var(--text3)">Terms</a><a href="/ua/contact.html" style="color:var(--text3)">Contact</a></div>
+      <div style="display:flex;gap:16px;font-size:12px"><a href="/ua/privacy.html" style="color:var(--text3)">Конфіденційність</a><a href="/ua/terms.html" style="color:var(--text3)">Умови</a><a href="/ua/contact.html" style="color:var(--text3)">Контакт</a></div>
       <span style="font-size:12px;color:var(--text3)">&copy; 2026 AItoolFit.ai</span>
     </div>
     <span style="font-size:11px;color:var(--text3);opacity:0.6">Made with &hearts; by Leondan &amp; Claude</span>

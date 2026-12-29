@@ -91,15 +91,15 @@
 
 <div class="article-wrap">
   <nav class="breadcrumb">
-    <a href="/he/">Home</a> <span>&#8250;</span>
-    <a href="/he/news.html">News</a> <span>&#8250;</span>
+    <a href="/he/">ראשי</a> <span>&#8250;</span>
+    <a href="/he/news.html">חדשות</a> <span>&#8250;</span>
     <a href="/he/news.html">מודלים</a> <span>&#8250;</span>
     <span>FLUX 3 Image Klein: Black Forest Labs משיקה מודל ת…</span>
   </nav>
   <h1 class="article-title">FLUX 3 Image Klein: Black Forest Labs משיקה מודל תמונות בקוד פתוח עם 5.6 מיליארד פרמטרים שרץ על GPU עם 8GB</h1>
   <div class="article-meta">
     <span class="news-tag" style="background:#7c6af722;color:#7c6af7;border:1px solid #7c6af744">מודלים</span>
-    <span>Oct 15, 2026</span><span class="article-meta-dot">&middot;</span><span><a href="https://bfl.ai/blog/flux-3-image-klein" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Black Forest Labs</a></span>
+    <span>15 באוק׳ 2026</span><span class="article-meta-dot">&middot;</span><span><a href="https://bfl.ai/blog/flux-3-image-klein" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Black Forest Labs</a></span>
   </div>
   <div class="article-body">
     <p>Black Forest Labs, החברה שמאחורי FLUX, השיקה ב-15 באוקטובר את <strong>FLUX 3 Image Klein</strong>. זהו מודל קוד פתוח עם <strong>5.6 מיליארד פרמטרים</strong> שמטפל ביצירת תמונות מטקסט, בעריכת תמונות וביצירה מרובת-רפרנסים עם עד 10 תמונות רפרנס במודל אחד.</p><h2>מה הוא יכול לעשות</h2><p>Black Forest Labs מציינת יצירה טבעית ברזולוציית 4K, עריכה מדויקת, ותיבות תיחום (bounding boxes) השולטות היכן ממוקם אלמנט או שומרות על עריכה בתוך אזור נבחר. בהערכות של החברה עצמה, Klein מדורג ראשון בין המודלים הפתוחים שהושוו עבור יצירה מטקסט לתמונה, יצירה מרובת-רפרנסים ועריכה. לעומת הגרסה הקודמת FLUX.2 [klein] 9B הוא משיג שיפור של 91 נקודות Elo ביצירה מטקסט לתמונה ו-70 נקודות בעריכה, עם 38% פחות פרמטרים.</p><h2>חומרה: מספיק GPU רגיל לגיימינג</h2><p>המודל מגיע במספר גרסאות: מודל בסיס לכוונון עדין (fine-tuning), מודל מזוקק-צעדים (step-distilled) ליצירה מהירה, וגרסאות FP8, INT8 ו-NVFP4 שפותחו יחד עם NVIDIA. המחולל דורש כ-11.2GB זיכרון ב-BF16 ו-5.6GB ב-FP8. <strong>גרסת ה-INT8 רצה על כרטיסי NVIDIA GeForce RTX עם 8GB VRAM בלבד</strong>. עם המודל המזוקק ו-INT8, יצירת תמונה במגה-פיקסל אחד אורכת כ-4 שניות על RTX 5090 ופחות מ-9 שניות על RTX 4070 ב-ComfyUI.</p><p>ComfyUI ו-Hugging Face Diffusers תומכים בו מהיום הראשון, ואימון LoRA נתמך ב-AI Toolkit של Ostris וב-NVIDIA NeMo AutoModel. המשקלים זמינים ב-Hugging Face כמודל בסיס וכמודל מזוקק.</p><h2>רישיון ומחיר</h2><p>המשקלים משוחררים תחת <strong>FLUX Kommunity License</strong>, המאפשר שימוש מסחרי חינם ליחידים ולחברות עם <strong>הכנסה שנתית מתחת ל-5 מיליון דולר</strong>, וכן שימוש מחקרי ולא-מסחרי. ארגונים גדולים יותר זקוקים לרישיון self-hosted או ל-API.</p><p>ב-API, המודל המזוקק נקרא flux-3-image-klein. התמחור הוא לפי תמונה בהתאם לרזולוציית הפלט, ועריכה עולה כמו יצירה: <strong>0.008$</strong> ב-768×768, <strong>0.009$</strong> ב-1K, 0.011$ ב-1.5K, 0.014$ ב-2K ו-0.036$ ב-4K.</p><h2>מה המשמעות עבור מי שיוצר תמונות</h2><p><strong>אם אתם רוצים להריץ יצירת תמונות על המחשב שלכם</strong>, גרסת ה-INT8 של Klein מתאימה לכרטיס גיימינג עם 8GB, והמשקלים חינמיים לרוב היחידים והעסקים הקטנים. הדרך הקלה ביותר היא דרך <a href="/he/tools/comfyui.html">ComfyUI</a>, שתומך בו מהיום הראשון.</p><p><strong>אם אתם כבר משתמשים ב-FLUX דרך אפליקציה או API</strong>, Klein הוא אפשרות זולה במשפחת <a href="/he/tools/flux.html">FLUX</a>: בפחות מסנט לתמונה ב-1K, הוא מתאים לעבודה בנפח גבוה כמו צילומי מוצר או טיוטות.</p><p><strong>אם אתם בוחרים בין מודלים פתוחים לסגורים</strong>, בדקו את ההשוואה <a href="/he/compare/flux-vs-stable-diffusion.html">FLUX vs Stable Diffusion</a> לשימוש מקומי ואת <a href="/he/compare/midjourney-vs-flux.html">Midjourney vs FLUX</a> מבחינת סגנון וקלות שימוש. בדקו את הרישיון אם החברה שלכם מרוויחה יותר מ-5 מיליון דולר בשנה.</p>
@@ -110,32 +110,32 @@
       <a class="related-card" href="https://aitoolfit.ai/he/news/meta-muse-spark-open.html">
         <div class="related-cat" style="color:#7c6af7">מודלים</div>
         <div class="related-name">Meta משיקה את Muse Spark Open: מודל פתוח עם 816 מיליארד פרמטרים שרץ על שני Mac Studio</div>
-        <div class="related-date">Oct 15, 2026</div>
+        <div class="related-date">15 באוק׳ 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/he/news/gemini-4-argon-generally-available.html">
         <div class="related-cat" style="color:#7c6af7">מודלים</div>
         <div class="related-name">Gemini 4 Argon נפתח לכולם: מחיר API של $2/$10 עד 30 בנובמבר, וגם באפליקציית Gemini למנויי AI Pro ו-Ultra</div>
-        <div class="related-date">Oct 13, 2026</div>
+        <div class="related-date">13 באוק׳ 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/he/news/meta-muse-wonder-models.html">
         <div class="related-cat" style="color:#7c6af7">מודלים</div>
         <div class="related-name">Meta משיקה את Muse Wonder, הדגם המתקדם ביותר שלה עד כה, תחילה למפתחים</div>
-        <div class="related-date">Oct 12, 2026</div>
+        <div class="related-date">12 באוק׳ 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/he/news/claude-haiku-5-5-release.html">
         <div class="related-cat" style="color:#7c6af7">מודלים</div>
         <div class="related-name">Claude Haiku 5.5: המודל הזול והמהיר ביותר של Anthropic, זמין כעת גם בגרסה החינמית</div>
-        <div class="related-date">Oct 7, 2026</div>
+        <div class="related-date">7 באוק׳ 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/he/news/openai-anthropic-cheaper-models-same-week.html">
         <div class="related-cat" style="color:#7c6af7">מודלים</div>
         <div class="related-name">שבוע אחרי שקראו להאטה, OpenAI ו-Anthropic מוזילות מחירים</div>
-        <div class="related-date">Sep 22, 2026</div>
+        <div class="related-date">22 בספט׳ 2026</div>
       </a>
       <a class="related-card" href="https://aitoolfit.ai/he/news/gpt-image-25-cheaper-than-predecessors.html">
         <div class="related-cat" style="color:#7c6af7">מודלים</div>
         <div class="related-name">דגמי התמונה החדשים של OpenAI נצמדים למחיר קודמם ונותרים זולים מדורות ישנים יותר</div>
-        <div class="related-date">Sep 8, 2026</div>
+        <div class="related-date">8 בספט׳ 2026</div>
       </a>
     </div>
 </div>
@@ -144,30 +144,30 @@
   <div class="footer-inner" style="grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px">
     <div>
       <div class="logo"><svg class="logo-mark" width="26" height="26" viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="#7c6af7"/><text x="13" y="18" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="14">AI</text></svg>AItoolFit</div>
-      <p class="footer-desc">Your AI tool finder.<br>Updated daily.</p>
+      <p class="footer-desc">מנוע החיפוש שלך לכלי AI.<br>מתעדכן יומית.</p>
     </div>
     <div>
-      <div class="footer-col-title">PRODUCT</div>
+      <div class="footer-col-title">מוצר</div>
       <div class="footer-col-links">
-        <a href="/he/">Find AI</a>
-        <a href="/he/directory.html">Best AI Tools</a>
-        <a href="/he/compare.html">Compare</a>
-        <a href="/he/news.html">News</a>
-        <a href="/he/newsletter.html">Newsletter</a>
+        <a href="/he/">מצא AI</a>
+        <a href="/he/directory.html">כלי AI הטובים ביותר</a>
+        <a href="/he/compare.html">השוואה</a>
+        <a href="/he/news.html">חדשות</a>
+        <a href="/he/newsletter.html">ניוזלטר</a>
       </div>
     </div>
     <div>
-      <div class="footer-col-title">NEWS CATEGORIES</div>
+      <div class="footer-col-title">קטגוריות חדשות</div>
       <div class="footer-col-links">
-        <a href="/he/news.html#models">Models</a>
-        <a href="/he/news.html#tools">Tools</a>
-        <a href="/he/news.html#business">Business</a>
-        <a href="/he/news.html#research">Research</a>
-        <a href="/he/news.html#regulation">Regulation</a>
+        <a href="/he/news.html#models">מודלים</a>
+        <a href="/he/news.html#tools">כלים</a>
+        <a href="/he/news.html#business">עסקים</a>
+        <a href="/he/news.html#research">מחקר</a>
+        <a href="/he/news.html#regulation">רגולציה</a>
       </div>
     </div>
     <div>
-      <div class="footer-col-title">LANGUAGES</div>
+      <div class="footer-col-title">שפות</div>
       <div class="footer-col-links">
         <a href="/">&#127468;&#127463; English</a>
         <a href="/es/">&#127466;&#127480; Espa&ntilde;ol</a>
@@ -181,11 +181,11 @@
     </div>
   </div>
   <div style="text-align:center;font-size:12px;color:rgba(255,255,255,0.45);padding:16px 1.5rem;margin-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08)">
-    Built by humans, curated with AI. No paid placements &mdash; recommendations ranked by relevance and community reviews.
+    נבנה על ידי בני אדם, נאצר עם AI. ללא מיקומים בתשלום — המלצות מדורגות לפי רלוונטיות וביקורות.
   </div>
   <div class="footer-bottom" style="flex-direction:column;gap:6px;align-items:flex-start">
     <div style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:8px">
-      <div style="display:flex;gap:16px;font-size:12px"><a href="/he/privacy.html" style="color:var(--text3)">Privacy</a><a href="/he/terms.html" style="color:var(--text3)">Terms</a><a href="/he/contact.html" style="color:var(--text3)">Contact</a></div>
+      <div style="display:flex;gap:16px;font-size:12px"><a href="/he/privacy.html" style="color:var(--text3)">פרטיות</a><a href="/he/terms.html" style="color:var(--text3)">תנאים</a><a href="/he/contact.html" style="color:var(--text3)">צור קשר</a></div>
       <span style="font-size:12px;color:var(--text3)">&copy; 2026 AItoolFit.ai</span>
     </div>
     <span style="font-size:11px;color:var(--text3);opacity:0.6">Made with &hearts; by Leondan &amp; Claude</span>

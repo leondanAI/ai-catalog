@@ -85,7 +85,7 @@ const I18N = (() => {
       'nl.successTitle':   'You\'re in! 🎉',
       'nl.successText':    'Thanks for subscribing. First digest lands soon.',
       'nl.backHome':       '← Back to Home',
-      'nl.benefitsTitle':  "What you'll get",
+      'nl.benefitsTitle':  'What you\'ll get',
       'nl.b1t':            'New tools',
       'nl.b1d':            ' — be the first to know about useful AI services before everyone else does.',
       'nl.b2t':            'Model releases',
@@ -349,6 +349,7 @@ const I18N = (() => {
     },
 
     es: {
+      'hero.badge':       '✨ Gratis · Sin registro',
       'nav.home':         'Buscar IA',
       'nav.directory':    'Mejores herramientas IA',
       'nav.aifor':        'IA para…',
@@ -505,6 +506,9 @@ const I18N = (() => {
     },
 
     fr: {
+      'hero.badge':       '✨ Gratuit · Sans inscription',
+      'tool.reviewed':    '✓ Au catalogue',
+      'tool.external':    'Externe',
       'nav.home':         'Trouver IA',
       'nav.directory':    'Meilleurs outils IA',
       'nav.aifor':        'IA pour…',
@@ -638,7 +642,7 @@ const I18N = (() => {
       'cat.code':          'IA pour le Développement',
       'cat.writing':       'Texte et Copywriting',
       'cat.marketing':     'Marketing et SEO',
-      'cat.image':         "Génération d'Images",
+      'cat.image':         'Génération d\'Images',
       'cat.video':         'Génération de Vidéos',
       'cat.design':        'Design et UI/UX',
       'cat.voice':         'Voix et Audio',
@@ -650,7 +654,7 @@ const I18N = (() => {
       'cat.jobs':          'Emploi et CV',
       'cat.business-investment': 'Finance et investissement',
       'cat.presentations': 'Présentations',
-      'footer.desc':     "Votre moteur de recherche d'outils IA. Mis à jour quotidiennement.",
+      'footer.desc':     'Votre moteur de recherche d\'outils IA. Mis à jour quotidiennement.',
       'footer.nav':      'Navigation',
       'footer.cats':     'Catégories',
       'footer.madeWith': 'Fait avec ♥ par Leondan & Claude · Mis à jour quotidiennement',
@@ -659,6 +663,7 @@ const I18N = (() => {
     },
 
     de: {
+      'hero.badge':       '✨ Kostenlos · Ohne Anmeldung',
       'nav.home':         'KI finden',
       'nav.directory':    'Beste KI-Tools',
       'nav.aifor':        'KI für…',
@@ -815,6 +820,9 @@ const I18N = (() => {
     },
 
     pt: {
+      'hero.badge':       '✨ Grátis · Sem cadastro',
+      'tool.reviewed':    '✓ No catálogo',
+      'tool.external':    'Externo',
       'nav.home':         'Buscar IA',
       'nav.directory':    'Melhores ferramentas IA',
       'nav.aifor':        'IA para…',
@@ -2073,6 +2081,7 @@ const I18N = (() => {
     },
 
     ua: {
+      'hero.badge':       '✨ Безкоштовно · Без реєстрації',
       'nav.home':         'Знайти ШІ',
       'nav.directory':    'Кращі AI-інструменти',
       'nav.aifor':        'ШІ для…',

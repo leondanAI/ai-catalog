@@ -13,7 +13,7 @@ import urllib.request, urllib.parse, urllib.error
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import prices_links
-from nav_i18n import bake as bake_nav
+from nav_i18n import bake as bake_nav, bake_footer, users_text
 
 ROOT     = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 BASE_URL = 'https://aitoolfit.ai'
@@ -775,7 +775,7 @@ def comparison_table_html(a, b, lang):
     rows = [
         (L['ov'], esc(a.get('description') or '—'),       esc(b.get('description') or '—')),
         (L['pr'], badge_html(a.get('badge'), lang),       badge_html(b.get('badge'), lang)),
-        (L['us'], esc(a.get('users') or '—'),             esc(b.get('users') or '—')),
+        (L['us'], esc(users_text(a.get('users')) or '—'), esc(users_text(b.get('users')) or '—')),
         (L['ad'], list_html(a.get('pros'), '✅'),         list_html(b.get('pros'), '✅')),
         (L['ds'], list_html(a.get('cons'), '❌'),         list_html(b.get('cons'), '❌')),
         (L['wb'],
@@ -1107,7 +1107,7 @@ def main():
             html = build_page(cmp, lang, f'{BASE_URL}/{lang}/compare/{cmp["slug"]}.html', flag, label, rtl)
             if html:
                 with open(os.path.join(lang_dir, f'{cmp["slug"]}.html'), 'w', encoding='utf-8') as f:
-                    f.write(bake_nav(html, lang))
+                    f.write(bake_footer(bake_nav(html, lang), lang))
                 written.setdefault(lang_dir, set()).add(f'{cmp["slug"]}.html')
                 total += 1
             else:

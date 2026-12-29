@@ -6,7 +6,9 @@ Also injects hreflang tags into all English main pages.
 Run: python3 scripts/generate-lang-pages.py
 """
 
-import os, re
+import os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from nav_i18n import bake_footer
 
 BASE_URL = 'https://aitoolfit.ai'
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
@@ -319,6 +321,7 @@ def generate_lang_page(html, lang, page, title, desc):
 
     # Translate footer content (shared function)
     html = translate_footer(html, lang)
+    html = bake_footer(html, lang)
 
 
     # Translate prompt pills, placeholder and rotating phrases

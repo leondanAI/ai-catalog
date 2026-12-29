@@ -525,7 +525,7 @@ function renderToolCard(tool, color) {
   const c = color || tool.catColor || '#7c6af7';
   const domain = getDomain(tool.url);
   const faviconSrc = `https://www.google.com/s2/favicons?sz=64&domain=${domain}`;
-  const isPrice = tool.users && (tool.users.startsWith('Free') || tool.users.startsWith('from $'));
+  const isPrice = tool.users && tool.users.includes('$');
   const badgeLbl = (tool.badge === 'paid' && isPrice) ? localizePrice(tool.users) : badgeLabel(tool.badge);
   const usersHtml = (tool.users && !isPrice) ? `<span class="tool-users">👥 ${tool.users}</span>` : '';
   const slug = tool.slug || toSlug(tool.name);

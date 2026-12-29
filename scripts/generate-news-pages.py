@@ -14,7 +14,10 @@ import urllib.request, json, os, html as htmlmod, re
 from datetime import datetime
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from nav_i18n import bake as bake_nav
+import importlib
+from nav_i18n import bake as bake_nav, bake_footer
+_snapshot = importlib.import_module('generate-news-snapshot')
+_lang_pages = importlib.import_module('generate-lang-pages')
 
 SB_URL   = 'https://lbjdwkvkkndvofysyssy.supabase.co'
 SB_KEY   = 'sb_publishable_tdDKX99tgBeQxM5OjDK_NQ_yQVavNUG'
@@ -109,13 +112,21 @@ def fetch_news(lang):
     import sbread
     return sbread.get(f'news?lang=eq.{lang}&published=eq.true&order=date.desc,slug.asc&select={fields}')
 
-def format_date(date_str):
-    if not date_str:
-        return ''
-    if re.match(r'\d{4}-\d{2}-\d{2}', date_str):
-        dt = datetime.strptime(date_str[:10], '%Y-%m-%d')
-        return dt.strftime('%b %d, %Y').replace(' 0', ' ')
-    return date_str
+# Дата — на языке страницы, той же функцией, что в ленте новостей.
+format_date = _snapshot.format_date
+
+HOME = {'en': 'Home', 'es': 'Inicio', 'de': 'Startseite', 'ru': 'Главная',
+        'ua': 'Головна', 'he': 'ראשי', 'fr': 'Accueil', 'pt': 'Início'}
+NEWS = {'en': 'News', 'es': 'Noticias', 'de': 'Neuigkeiten', 'ru': 'Новости',
+        'ua': 'Новини', 'he': 'חדשות', 'fr': 'Actualités', 'pt': 'Notícias'}
+
+
+def localize(html, lang):
+    """Меню и подвал на языке страницы: раньше подвал всех новостей был английским."""
+    html = bake_footer(bake_nav(html, lang), lang)
+    head, sep, foot = html.partition('<footer')
+    return head + sep + _lang_pages.translate_footer(foot, lang) if sep else html
+
 
 # Индексируем только свежие новости. За 3 месяца (авг–ноя 2026) 1 240 страниц
 # новостей дали в Google 7 показов, а 1,4 тыс. адресов сайта висели в «обнаружено,
@@ -159,7 +170,7 @@ def generate_page(article, lang, all_articles_for_lang, all_slugs_by_lang):
     # Ссылки на карточки и сравнения пишутся в тексте один раз, как в EN
     # (href="/tools/x.html"); здесь они получают префикс языка страницы.
     body      = re.sub(r'href="/(tools|compare|news|ai-for|best)/', rf'href="{nav_prefix(lang)}/\1/', body)
-    date_str  = format_date(article.get('date', ''))
+    date_str  = format_date(article.get('date', ''), lang)
     source    = article.get('source', '')
     # Название источника — ссылка на первоисточник, если он записан.
     _src_url  = article.get('source_url') or ''
@@ -224,7 +235,7 @@ def generate_page(article, lang, all_articles_for_lang, all_slugs_by_lang):
       <a class="related-card" href="{r_url}">
         <div class="related-cat" style="color:{rc}">{esc(rl)}</div>
         <div class="related-name">{esc(r.get("title",""))}</div>
-        <div class="related-date">{esc(format_date(r.get("date","")))}</div>
+        <div class="related-date">{esc(format_date(r.get("date",""), lang))}</div>
       </a>'''
         related_html = f'''
     <hr class="article-divider">
@@ -350,8 +361,8 @@ def generate_page(article, lang, all_articles_for_lang, all_slugs_by_lang):
 
 <div class="article-wrap">
   <nav class="breadcrumb">
-    <a href="{base}/">Home</a> <span>&#8250;</span>
-    <a href="{base}/news.html">News</a> <span>&#8250;</span>
+    <a href="{base}/">{HOME[lang]}</a> <span>&#8250;</span>
+    <a href="{base}/news.html">{NEWS[lang]}</a> <span>&#8250;</span>
     <a href="{base}/news.html">{esc(cat_label)}</a> <span>&#8250;</span>
     <span>{esc(title_short)}</span>
   </nav>{image_html}
@@ -406,7 +417,7 @@ def generate_page(article, lang, all_articles_for_lang, all_slugs_by_lang):
     </div>
   </div>
   <div style="text-align:center;font-size:12px;color:rgba(255,255,255,0.45);padding:16px 1.5rem;margin-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08)">
-    Built by humans, curated with AI. No paid placements &mdash; recommendations ranked by relevance and community reviews.
+    Built by humans, curated with AI. No paid placements — recommendations ranked by relevance and community reviews.
   </div>
   <div class="footer-bottom" style="flex-direction:column;gap:6px;align-items:flex-start">
     <div style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:8px">
@@ -463,7 +474,7 @@ def main():
             html = generate_page(article, lang, articles, all_slugs_by_lang)
             path = os.path.join(news_dir, f'{slug}.html')
             with open(path, 'w', encoding='utf-8') as f:
-                f.write(bake_nav(html, lang))
+                f.write(localize(html, lang))
             lang_count += 1
             total += 1
 
